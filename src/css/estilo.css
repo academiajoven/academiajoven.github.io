@@ -46,7 +46,7 @@ nav li ul a:hover{background:var(--fondo)}
 .rejilla .s{display:block;color:var(--gris);font-size:.85rem;margin-top:4px}
 .lista li{border-bottom:1px solid var(--linea)}.lista a{padding:14px 0}.lista .t{margin:0}
 .anios{display:flex;flex-wrap:wrap;gap:8px 18px;margin-bottom:10px}
-.texto{max-width:780px}.texto img{height:auto;display:block;margin:24px auto}.texto .rejilla img{margin:0;height:auto}
+.texto{max-width:780px}.texto img{height:auto;width:auto;max-height:560px;display:block;margin:24px auto}.texto .rejilla img{margin:0;width:100%;height:auto;max-height:none}
 .texto iframe{width:100%;aspect-ratio:16/9;height:auto;border:0;margin:20px 0}
 .texto table{display:block;overflow-x:auto;border-collapse:collapse}.texto td,.texto th{border:1px solid var(--linea);padding:8px 12px}
 .texto h6{font-size:.9rem;font-weight:400;color:var(--gris)}

@@ -1,9 +1,18 @@
+import fs from 'node:fs';
 import MarkdownIt from 'markdown-it';
 export default function (cfg) {
   const md = new MarkdownIt({ html: true, linkify: false }).disable('code');
   cfg.setLibrary('md', md);
   cfg.addFilter('markdown', s => md.render(s || ''));
   cfg.addPassthroughCopy({ 'src/css': 'css', 'src/js': 'js', 'src/wp-content': 'wp-content', 'node_modules/@fontsource/open-sans/files/open-sans-latin-{400,600,700}-normal.woff2': 'fuentes' });
+  // Lo que aún no está en el repositorio se sirve desde la web original.
+  cfg.addTransform('archivos', function (html) {
+    if (!(this.page.outputPath || '').endsWith('.html')) return html;
+    return html.replace(/(["'(])(\/wp-content\/uploads\/[^"'()<>]+)/g, (t, a, r) => {
+      let f = r.split(/[?#]/)[0]; try { f = decodeURI(f); } catch {}
+      return fs.existsSync('src' + f) ? t : a + 'https://academiajoven.es' + r;
+    });
+  });
   cfg.addFilter('fecha', d => new Intl.DateTimeFormat('es-ES', { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' }).format(new Date(d)));
   cfg.addFilter('iso', d => new Date(d).toISOString().slice(0, 10));
   cfg.addFilter('destino', e => e.data.enlace || e.url);

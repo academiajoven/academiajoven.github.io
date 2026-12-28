@@ -1,1 +1,46 @@
-[{"de":"/eventos/","a":"/actividades/proximos-eventos/"},{"de":"/proximos/","a":"/actividades/proximos-eventos/"},{"de":"/inicio/","a":"/"},{"de":"/yo-academica/","a":"/actividades/yo-academica/"},{"de":"/grupos-de-trabajo/","a":"/grupos-trabajo/"}]
+[
+ {
+  "de": "/eventos/",
+  "a": "/actividades/proximos-eventos/"
+ },
+ {
+  "de": "/proximos/",
+  "a": "/actividades/proximos-eventos/"
+ },
+ {
+  "de": "/inicio/",
+  "a": "/"
+ },
+ {
+  "de": "/yo-academica/",
+  "a": "/actividades/yo-academica/"
+ },
+ {
+  "de": "/grupos-de-trabajo/",
+  "a": "/grupos-trabajo/"
+ },
+ {
+  "de": "/academicos/academicos-academicos/jorge-alegre/",
+  "a": "/academicos/academicos-correspondientes/jorge-alegre/"
+ },
+ {
+  "de": "/academicos/academicos-academicos/manuel-irimia/",
+  "a": "/academicos/academicos-correspondientes/manuel-irimia/"
+ },
+ {
+  "de": "/academicos/academicos-academicos/maria-llorens-martin/",
+  "a": "/academicos/academicos-correspondientes/maria-llorens-martin/"
+ },
+ {
+  "de": "/academicos/academicos-academicos/pablo-alonso-gonzalez/",
+  "a": "/academicos/academicos-correspondientes/pablo-alonso-gonzalez/"
+ },
+ {
+  "de": "/academicos/academicos-academicos/lino-camprubi-bueno/",
+  "a": "/academicos/academicos-correspondientes/lino-camprubi-bueno/"
+ },
+ {
+  "de": "/academicos/academicos-academicos/beatriz-pelaz/",
+  "a": "/academicos/academicos-correspondientes/beatriz-pelaz/"
+ }
+]

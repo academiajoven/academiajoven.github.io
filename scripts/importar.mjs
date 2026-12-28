@@ -6,13 +6,11 @@ import * as cheerio from 'cheerio';
 import Turndown from 'turndown';
 import { tables } from 'turndown-plugin-gfm';
 import matter from 'gray-matter';
-import sharp from 'sharp';
 
 const SITIO = 'https://academiajoven.es';
 const WP = (process.env.WP_URL || SITIO).replace(/\/$/, '');
 const RAIZ = path.resolve('src');
 const OMITIR = new Set(['/', '/inicio/', '/yo-academica/', '/grupos-de-trabajo/', '/elementor-1212/', '/ultimate-blog-landing/', '/corporate-3-news/', '/publicaciones/']);
-const FIJAS = ['2021/10/logo_10-1.png','2025/03/Diapositiva1.jpg','2025/03/Diapositiva3.jpg','2025/07/Diapositiva1.jpg','2025/07/Diapositiva2.jpg','2025/07/Diapositiva3.jpg','2025/07/Diapositiva4.jpg','2024/03/buzon-preview.png','2024/01/Ministerio.png','2024/11/IMG_20221027_165209-scaled.jpg','2022/06/logo-AJE-color.jpg','2025/12/Detectives-del-mar.png','2026/11/06_16_ERC-workshop.jpg','2026/05/Ciencia-y-musica-en-el-espacio.png','2022/05/AVISO-LEGAL.pdf','2022/05/POLITICAS-DE-PRIVACIDAD.pdf'];
 const listados = JSON.parse(await fs.readFile(path.join(RAIZ, '_data/listados.json')));
 const urlsListado = new Set(listados.map(l => l.url));
 const avisos = [];
@@ -42,12 +40,18 @@ async function enParalelo(lista, n, fn) {
   const cola = [...lista.entries()];
   await Promise.all(Array.from({ length: n }, async () => { while (cola.length) { const [i, x] = cola.shift(); await fn(x, i); } }));
 }
+function fechaDe(p) {
+  const d = new Date(p.date + 'Z');
+  if (!isNaN(d)) return d;
+  avisos.push(`Fecha no válida (${p.date}) en la entrada ${p.id}: ${p.link}`);
+  return new Date('2000-01-01T00:00:00Z');
+}
 const texto = html => cheerio.load(html || '', null, false).text().replace(/\s+/g, ' ').trim();
 const esPropio = u => /(^|\.)academiajoven\.es$/.test(u.hostname);
 function urlLocal(href) { // enlaces propios -> relativos a la raíz
   let u; try { u = new URL(href, SITIO + '/'); } catch { return href; }
   if (!/^https?:$/.test(u.protocol) || !esPropio(u)) return href;
-  return u.pathname + u.search + u.hash;
+  return u.pathname.replace(/^\/(test\/wordpress|web)\//, '/') + u.search + u.hash;
 }
 function registrar(href, ancho = 1600) {
   const l = urlLocal(href);
@@ -126,13 +130,15 @@ const entradas = await todo('posts', 'id,date,slug,link,title,excerpt,content,ca
 const paginas = await todo('pages', 'id,link,title,content');
 for (const d of ['entradas', 'paginas']) for (const f of await fs.readdir(path.join(RAIZ, d), { recursive: true })) if (f.endsWith('.md')) await fs.rm(path.join(RAIZ, d, f));
 const vistas = new Set();
+const rutasPagina = new Set(paginas.map(p => decodeURI(new URL(p.link, SITIO + '/').pathname)));
 
 await enParalelo(entradas, 4, async p => {
   let u; try { u = new URL(p.link, SITIO + '/'); } catch { avisos.push(`Enlace no válido en la entrada ${p.id}: ${p.link}`); }
-  const externa = !u || !esPropio(u) || u.pathname.startsWith('/wp-content/') || /^\/(test|web)\//.test(u.pathname) || u.pathname === '/';
+  const externa = !u || !esPropio(u) || u.pathname.startsWith('/wp-content/') || /^\/(test|web)\//.test(u.pathname) || u.pathname === '/' || rutasPagina.has(decodeURI(u.pathname)) || urlsListado.has(u.pathname);
+  if (!texto(p.title.rendered)) return void avisos.push(`Entrada ${p.id} sin título, omitida`);
   const m = medios.get(p.featured_media);
   const datos = {
-    title: texto(p.title.rendered), date: new Date(p.date + 'Z'), categorias: p.categories.map(c => cats.get(c)).filter(Boolean),
+    title: texto(p.title.rendered), date: fechaDe(p), categorias: p.categories.map(c => cats.get(c)).filter(Boolean),
     imagen: m ? registrar(m.source_url, externa ? 800 : 1200) : undefined, alt: m?.alt_text || undefined, extracto: texto(p.excerpt.rendered).replace(/\[vc_.*$/s, '').slice(0, 260)
   };
   let cuerpo = '';
@@ -145,7 +151,7 @@ await enParalelo(entradas, 4, async p => {
     if (/\[(vc_|nectar_)/.test(html)) html = await cuerpoPublico(u.pathname) ?? '';
     cuerpo = aMarkdown(html);
   }
-  await escribir(`entradas/${p.date.slice(0, 4)}/${p.slug.slice(0, 80)}-${p.id}.md`, datos, cuerpo);
+  await escribir(`entradas/${datos.date.getUTCFullYear()}/${p.slug.slice(0, 80)}-${p.id}.md`, datos, cuerpo);
 });
 
 const intros = {};
@@ -157,8 +163,9 @@ await enParalelo(paginas, 3, async p => {
   if (urlsListado.has(ruta)) {
     const $ = cheerio.load(html, null, false);
     $('.nectar-post-grid-item,article.post,.posts-container,.nectar-post-grid-wrap,.blog-recent,.post-area,.nectar-recent-posts-slider').remove();
+    $('.toggle').remove();
     const md = aMarkdown($.html());
-    if (md.replace(/[#\s*_-]/g, '').length > 60) { intros[ruta] = md; avisos.push(`Revisar texto de cabecera: ${ruta}`); }
+    if (texto(md).length > 60) { intros[ruta] = md; avisos.push(`Revisar texto de cabecera: ${ruta}`); }
     return;
   }
   vistas.add(ruta);
@@ -166,26 +173,6 @@ await enParalelo(paginas, 3, async p => {
 });
 await fs.writeFile(path.join(RAIZ, '_data/intros.json'), JSON.stringify(intros, null, 2) + '\n');
 
-FIJAS.forEach(f => registrar('/wp-content/uploads/' + f));
-let bytes = 0, fallos = 0;
-await enParalelo([...archivos], 6, async ([ruta, ancho]) => {
-  const dest = path.join(RAIZ, ruta);
-  if (!dest.startsWith(path.join(RAIZ, 'wp-content') + path.sep)) return;
-  try { bytes += (await fs.stat(dest)).size; return; } catch {}
-  const r = await pedir(WP + encodeURI(ruta));
-  if (!r.ok) { fallos++; avisos.push(`Archivo no disponible (${r.status}): ${ruta}`); return; }
-  let b = Buffer.from(await r.arrayBuffer());
-  if (/\.(jpe?g|png|webp)$/i.test(ruta)) {
-    try {
-      const s = sharp(b).rotate().resize({ width: ancho, withoutEnlargement: true });
-      const o = await (/\.png$/i.test(ruta) ? s.png({ compressionLevel: 9, palette: true }) : /\.webp$/i.test(ruta) ? s.webp({ quality: 80 }) : s.jpeg({ quality: 80, mozjpeg: true })).toBuffer();
-      if (o.length < b.length) b = o;
-    } catch (e) { avisos.push(`Imagen sin optimizar: ${ruta}`); }
-  }
-  if (b.length > 95e6) { avisos.push(`Supera el límite de GitHub: ${ruta}`); return; }
-  await fs.mkdir(path.dirname(dest), { recursive: true });
-  await fs.writeFile(dest, b); bytes += b.length;
-});
 await fs.mkdir('.cache', { recursive: true });
 await fs.writeFile('.cache/avisos.txt', avisos.join('\n') + '\n');
-console.log(`${entradas.length} entradas, ${paginas.length} páginas, ${archivos.size - fallos} archivos (${(bytes / 1e6).toFixed(0)} MB), ${avisos.length} avisos en .cache/avisos.txt`);
+console.log(`${entradas.length} entradas, ${paginas.length} páginas, ${avisos.length} avisos en .cache/avisos.txt`);

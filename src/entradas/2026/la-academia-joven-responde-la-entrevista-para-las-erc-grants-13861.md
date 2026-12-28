@@ -1,0 +1,23 @@
+---
+title: 'La Academia Joven responde: La entrevista para las ERC grants'
+date: 2026-10-01T04:28:00.000Z
+categorias:
+  - proximos
+imagen: /wp-content/uploads/2026/11/04_28_LAJR_-Entrevista-ERC-scaled.jpg
+extracto: >-
+  El 28 de abril a las 12:00 CET, la Academia Joven celebrará en formato online
+  este evento, centrado en responder a todas las preguntas que los asistentes
+  tengan sobre la entrevista para la concesión de las ayudas del European
+  Research Council.
+permalink: /proximos/la-academia-joven-responde-la-entrevista-para-las-erc-grants/
+---
+
+ONLINE.
+
+El 28 de abril a las 12:00 CET, la Academia Joven celebrará en formato online este evento, centrado en responder a todas las preguntas que los asistentes tengan sobre la entrevista para la concesión de las ayudas del European Research Council. 
+
+[**INSCRIPCIÓN AQUÍ**](https://docs.google.com/forms/d/e/1FAIpQLSfU1pXh9xeVwjICVJVUE4BdChu6wCVUHPRL0PTmVLFOrjx4pA/viewform?usp=header)
+
+El enlace para la conexión al evento se enviará el día antes, por favor, revisar las carpetas de spam.
+
+![](/wp-content/uploads/2026/11/04_28_LAJR_-Entrevista-ERC-700x350.jpg)
