@@ -1,4 +1,8 @@
 ---
+centro: 'Instituto de Agroquímica y Tecnología de los Alimentos (IATA), CSIC'
+ciudad: 'Valencia'
+temas: 'percepción de los alimentos; alimentación de las personas mayores; consumo'
+campos: 'alimentos'
 area: vida
 title: Laura Laguna
 date: 2021-07-02T16:39:27.000Z

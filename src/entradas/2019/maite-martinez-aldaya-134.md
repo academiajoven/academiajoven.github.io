@@ -1,4 +1,8 @@
 ---
+centro: 'Universidad Pública de Navarra, IS-FOOD'
+ciudad: 'Pamplona'
+temas: 'huella hídrica; uso del agua; sostenibilidad agroalimentaria'
+campos: 'clima alimentos'
 area: vida
 title: Maite Martínez Aldaya
 date: 2019-07-12T16:59:08.000Z

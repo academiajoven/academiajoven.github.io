@@ -1,4 +1,8 @@
 ---
+centro: 'Universidad de Alicante'
+ciudad: 'Alicante'
+temas: 'nanotecnología; energía; tecnologías emergentes; emprendimiento'
+campos: 'materiales clima'
 area: fisicas
 title: Javier García Martínez
 date: 2021-11-02T20:13:36.000Z

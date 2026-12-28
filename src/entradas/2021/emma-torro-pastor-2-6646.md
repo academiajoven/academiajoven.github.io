@@ -1,4 +1,8 @@
 ---
+centro: 'Instituto de Física Corpuscular (IFIC)'
+ciudad: 'Valencia'
+temas: 'física de partículas; CERN; búsqueda de nuevas partículas'
+campos: 'fisica'
 area: fisicas
 title: Emma Torró Pastor
 date: 2021-11-02T20:13:36.000Z

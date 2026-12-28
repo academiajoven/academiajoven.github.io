@@ -1,4 +1,8 @@
 ---
+centro: 'Instituto de Nanociencia y Materiales de Aragón (INMA)'
+ciudad: 'Zaragoza'
+temas: 'nanopartículas; biosensores; medicina regenerativa'
+campos: 'materiales salud'
 area: fisicas
 title: María Moros Caballero
 date: 2021-11-02T20:13:36.000Z

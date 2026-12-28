@@ -1,4 +1,8 @@
 ---
+centro: 'Centro Nacional de Investigaciones Cardiovasculares (CNIC)'
+ciudad: 'Madrid'
+temas: 'corazón; función muscular; proteínas'
+campos: 'salud'
 area: vida
 title: Jorge Alegre
 date: 2021-07-02T16:38:16.000Z

@@ -1,4 +1,8 @@
 ---
+centro: 'Instituto de Bioingeniería de Cataluña (IBEC)'
+ciudad: 'Barcelona'
+temas: 'nanorrobots; bioingeniería'
+campos: 'salud ingenieria'
 area: fisicas
 title: Samuel Sánchez Ordóñez
 date: 2020-07-21T15:56:26.000Z

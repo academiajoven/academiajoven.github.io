@@ -1,4 +1,8 @@
 ---
+centro: 'Universidad de Pensilvania'
+ciudad: 'Filadelfia'
+temas: 'antibióticos; enfermedades infecciosas; inteligencia artificial en medicina; diagnóstico rápido'
+campos: 'ia salud'
 area: vida
 title: César de la Fuente
 date: 2021-07-02T16:33:32.000Z

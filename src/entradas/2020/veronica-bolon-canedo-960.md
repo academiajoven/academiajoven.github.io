@@ -1,4 +1,8 @@
 ---
+centro: 'Universidade da Coruña, CITIC'
+ciudad: 'A Coruña'
+temas: 'inteligencia artificial sostenible; aprendizaje automático; diagnóstico médico con IA'
+campos: 'ia'
 area: fisicas
 title: Verónica Bolón Canedo
 date: 2020-07-08T15:44:20.000Z

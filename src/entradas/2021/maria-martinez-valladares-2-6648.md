@@ -1,4 +1,8 @@
 ---
+centro: 'Instituto de Ganadería de Montaña, CSIC-Universidad de León'
+ciudad: 'León'
+temas: 'parásitos; sanidad animal; resistencia a los antiparasitarios'
+campos: 'salud'
 area: vida
 title: María Martínez Valladares
 date: 2021-11-02T20:13:36.000Z

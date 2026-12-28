@@ -1,4 +1,8 @@
 ---
+centro: 'IMEDEA, CSIC'
+ciudad: 'Mallorca'
+temas: 'geotermia; almacenamiento de CO2; transición energética'
+campos: 'clima ingenieria'
 area: fisicas
 title: Víctor Vilarrasa Riaño
 date: 2020-07-01T15:47:25.000Z

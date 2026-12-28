@@ -1,4 +1,8 @@
 ---
+centro: 'Instituto de Productos Naturales y Agrobiología (IPNA), CSIC'
+ciudad: 'La Laguna'
+temas: 'patrimonio cultural; alimentación y desigualdad; conflictos en torno a los gatos'
+campos: 'sociedad cultura'
 area: sociales
 title: Pablo Alonso González
 date: 2021-07-15T17:00:00.000Z

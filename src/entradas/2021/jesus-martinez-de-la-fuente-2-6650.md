@@ -1,4 +1,8 @@
 ---
+centro: 'Instituto de Nanociencia y Materiales de Aragón (INMA)'
+ciudad: 'Zaragoza'
+temas: 'nanopartículas; biotecnología'
+campos: 'materiales salud'
 area: fisicas
 title: Jesús Martínez de la Fuente
 date: 2021-11-02T20:13:36.000Z

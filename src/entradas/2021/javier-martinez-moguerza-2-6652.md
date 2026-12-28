@@ -1,4 +1,8 @@
 ---
+centro: 'Universidad Rey Juan Carlos'
+ciudad: 'Madrid'
+temas: 'ciencia de datos; estadística; optimización'
+campos: 'ia'
 area: fisicas
 title: Javier Martínez Moguerza
 date: 2021-11-02T20:13:36.000Z

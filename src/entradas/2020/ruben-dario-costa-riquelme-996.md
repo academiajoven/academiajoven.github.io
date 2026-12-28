@@ -1,4 +1,8 @@
 ---
+centro: 'Universidad Técnica de Múnich'
+ciudad: 'Múnich'
+temas: 'iluminación sostenible; energía solar; materiales biogénicos'
+campos: 'materiales clima'
 area: fisicas
 title: Rubén Darío Costa Riquelme
 date: 2020-07-15T18:13:52.000Z

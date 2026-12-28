@@ -1,4 +1,8 @@
 ---
+centro: 'Centro de Regulación Genómica (CRG)'
+ciudad: 'Barcelona'
+temas: 'genómica; evolución; desarrollo de los vertebrados'
+campos: 'salud'
 area: vida
 title: Manuel Irimia
 date: 2021-07-02T16:40:30.000Z

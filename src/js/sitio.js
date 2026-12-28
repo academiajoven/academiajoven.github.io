@@ -67,15 +67,38 @@ document.addEventListener('click', e => {
   a.replaceWith(f); f.focus();
 });
 
-// Buscador de expertos
+// Buscador de expertos por temática
 const experto = document.getElementById('experto');
 if (experto) {
-  const llano = t => t.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase(), campo = document.getElementById('campo'), n = document.getElementById('cuantos-expertos');
-  const li = [...document.querySelectorAll('.expertos>li')].map(e => [e, llano(e.textContent)]);
+  const llano = t => t.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase(), n = document.getElementById('cuantos-expertos'), todas = document.getElementById('todos-expertos');
+  const li = [...document.querySelectorAll('.expertos>li')].map(e => [e, llano(e.textContent)]), botones = [...document.querySelectorAll('.tematicas button')];
+  let campo = '';
   const ver = () => {
     const q = llano(experto.value).split(/\s+/).filter(Boolean); let k = 0;
-    li.forEach(([e, t]) => { e.hidden = !(q.every(p => t.includes(p)) && (!campo.value || e.dataset.campos.split(' ').includes(campo.value))); if (!e.hidden) k++; });
-    n.textContent = k ? `${k} ${k === 1 ? 'persona' : 'personas'}` : 'No hay nadie con ese tema. Prueba con otra palabra o escríbenos.';
+    li.forEach(([e, t]) => { e.hidden = !(q.every(p => t.includes(p)) && (!campo || e.dataset.campos.split(' ').includes(campo))); if (!e.hidden) k++; });
+    botones.forEach(b => b.setAttribute('aria-pressed', b.dataset.campo === campo));
+    const activo = botones.find(b => b.dataset.campo === campo);
+    n.textContent = (activo ? activo.querySelector('b').textContent + ': ' : '') + (k ? `${k} ${k === 1 ? 'persona' : 'personas'}` : 'nadie con esa búsqueda');
+    todas.hidden = !campo && !q.length;
   };
-  experto.addEventListener('input', ver); campo.addEventListener('change', ver);
+  const elegir = c => { campo = c; ver(); history.replaceState(null, '', c ? '#' + c : location.pathname); };
+  botones.forEach(b => b.addEventListener('click', () => { elegir(campo === b.dataset.campo ? '' : b.dataset.campo); if (campo) document.querySelector('.barra-expertos').scrollIntoView({ block: 'start' }); }));
+  todas.addEventListener('click', () => { experto.value = ''; elegir(''); experto.focus(); });
+  experto.addEventListener('input', ver);
+  if (botones.some(b => '#' + b.dataset.campo === location.hash)) { campo = location.hash.slice(1); ver(); }
+}
+
+// Mapa: al pulsar una ciudad se ve a su gente junto al mapa
+const panel = document.getElementById('panel');
+if (panel) {
+  const nodos = [...document.querySelectorAll('.mapa a')];
+  const abrir = id => {
+    const s = document.getElementById(id); if (!s) return;
+    nodos.forEach(a => a.classList.toggle('activa', a.dataset.ciudad === id));
+    const h = document.createElement('h2'), u = s.querySelector('ul').cloneNode(true);
+    h.append(...s.querySelector('h3').cloneNode(true).childNodes);
+    u.querySelectorAll('img').forEach(i => { i.loading = 'eager'; }); panel.replaceChildren(h, u); panel.hidden = false;
+  };
+  nodos.forEach(a => a.addEventListener('click', e => { e.preventDefault(); abrir(a.dataset.ciudad); if (matchMedia('(max-width:1000px)').matches) panel.scrollIntoView({ block: 'nearest' }); }));
+  if (nodos.length && !matchMedia('(max-width:1000px)').matches) abrir(nodos[0].dataset.ciudad);
 }

@@ -66,9 +66,13 @@ export default function (cfg) {
   // Personas de número con los datos de su ficha: centro, ciudad, temas y campos
   const numero = es => es.filter(e => cats(e).includes('academicos-academicos')).sort((a, b) => a.data.title.localeCompare(b.data.title, 'es'));
   cfg.addFilter('numero', numero);
+  const todos = es => es.filter(e => cats(e).some(c => /^academicos-(academicos|correspondientes)$/.test(c)) && e.data.centro).sort((a, b) => a.data.title.localeCompare(b.data.title, 'es'));
+  cfg.addFilter('todos', todos);
+  cfg.addFilter('delCampo', (es, c) => todos(es).filter(e => (e.data.campos || '').split(' ').includes(c)));
+  cfg.addFilter('esCorrespondiente', e => cats(e).includes('academicos-correspondientes'));
   cfg.addFilter('trozos', (t, sep) => (t || '').split(sep).map(x => x.trim()).filter(Boolean));
   cfg.addFilter('ciudades', (entradas, mapa) => {
-    const m = new Map(); numero(entradas).forEach(e => { if (e.data.ciudad) m.set(e.data.ciudad, [...(m.get(e.data.ciudad) || []), e]); });
+    const m = new Map(); todos(entradas).forEach(e => { if (e.data.ciudad) m.set(e.data.ciudad, [...(m.get(e.data.ciudad) || []), e]); });
     return [...m].map(([ciudad, personas]) => { const f = mapa.fuera[ciudad], p = f || mapa.ciudades[ciudad]; if (!p) throw new Error(`Falta la ciudad «${ciudad}» en scripts/mapa.mjs`); return { ciudad, personas, fuera: !!f, ...p }; }).sort((a, b) => b.personas.length - a.personas.length || a.ciudad.localeCompare(b.ciudad, 'es'));
   });
   // Datos ERC: se cuentan en la lista de src/paginas/erc.md
@@ -91,8 +95,8 @@ export default function (cfg) {
     return html.replace('<!--resumen-erc-->', `<section class="datos-erc" aria-label="La Academia en datos ERC"><p class="gran"><b>${d.total}</b> ayudas ERC conseguidas por miembros de la Academia</p>${barras('Ayudas por modalidad', [['Starting Grant', d.mod.StG], ['Consolidator Grant', d.mod.CoG], ['Proof of Concept', d.mod.PoC], ['Synergy Grant', d.mod.SyG]])}${barras('Ayudas por área', d.area.map(([a, b]) => [nom[a] || a, b]).sort((a, b) => b[1] - a[1]))}<p class="nota">Las Proof of Concept no se reparten por área.</p></section>`);
   });
   cfg.addFilter('cifras', (entradas, mapa) => {
-    const n = numero(entradas), c = new Set(n.map(e => e.data.ciudad));
-    return { numero: n.length, erc: datosErc().total, premio: n.filter(e => e.data.premio_nacional).length, ciudades: c.size, paises: new Set([...c].map(x => (mapa.fuera[x] || mapa.ciudades[x] || {}).pais)).size };
+    const n = numero(entradas), t = todos(entradas), c = new Set(t.map(e => e.data.ciudad));
+    return { numero: n.length, todos: t.length, erc: datosErc().total, premio: n.filter(e => e.data.premio_nacional).length, ciudades: c.size, paises: new Set([...c].map(x => (mapa.fuera[x] || mapa.ciudades[x] || {}).pais)).size };
   });
   cfg.addFilter('sesiones', entradas => {
     const M = ['enero','febrero','marzo','abril','mayo','junio','julio','agosto','septiembre','octubre','noviembre','diciembre'];

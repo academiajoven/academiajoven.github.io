@@ -1,4 +1,8 @@
 ---
+centro: 'Universidad Complutense de Madrid'
+ciudad: 'Madrid'
+temas: 'agua potable; gestión del agua; cooperación al desarrollo'
+campos: 'clima ingenieria'
 area: fisicas
 title: Pedro Martínez Santos
 date: 2019-07-12T17:00:48.000Z

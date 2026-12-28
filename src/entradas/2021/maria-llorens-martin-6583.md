@@ -1,4 +1,8 @@
 ---
+centro: 'Centro de Biología Molecular Severo Ochoa, CSIC-UAM'
+ciudad: 'Madrid'
+temas: 'nacimiento de neuronas; hipocampo; enfermedades neurodegenerativas'
+campos: 'cerebro salud'
 area: vida
 title: María Llorens Martín
 date: 2021-07-02T16:41:52.000Z

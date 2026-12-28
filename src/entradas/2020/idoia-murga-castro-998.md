@@ -1,4 +1,8 @@
 ---
+centro: 'Instituto de Historia, CSIC'
+ciudad: 'Madrid'
+temas: 'historia de la danza; historia del arte; patrimonio'
+campos: 'cultura historia'
 area: sociales
 title: Idoia Murga Castro
 date: 2020-07-15T18:15:00.000Z

@@ -1,4 +1,8 @@
 ---
+centro: 'Barcelona Supercomputing Center e IRB Barcelona'
+ciudad: 'Barcelona'
+temas: 'genómica; bioinformática; evolución'
+campos: 'salud'
 area: vida
 title: Toni Gabaldón
 date: 2019-07-12T16:54:58.000Z

@@ -1,4 +1,8 @@
 ---
+centro: 'Instituto de Investigación para el Desarrollo (IRD)'
+ciudad: 'Grenoble'
+temas: 'biodiversidad; cambio climático; montaña; sostenibilidad'
+campos: 'clima'
 area: vida
 title: Ignacio Palomo
 date: 2019-07-12T16:59:58.000Z

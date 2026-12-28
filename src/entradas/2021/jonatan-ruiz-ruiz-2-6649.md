@@ -1,4 +1,8 @@
 ---
+centro: 'Universidad de Granada'
+ciudad: 'Granada'
+temas: 'ejercicio físico; obesidad; salud cardiovascular'
+campos: 'salud'
 area: vida
 title: Jonatan Ruiz Ruiz
 date: 2021-11-02T20:13:36.000Z

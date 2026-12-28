@@ -1,4 +1,8 @@
 ---
+centro: 'CiQUS, Universidade de Santiago de Compostela'
+ciudad: 'Santiago de Compostela'
+temas: 'materiales inteligentes; bionanotecnología'
+campos: 'materiales salud'
 area: fisicas
 title: Beatriz Pelaz
 date: 2021-07-02T16:32:18.000Z

@@ -1,4 +1,8 @@
 ---
+centro: 'Universidad de Castilla-La Mancha'
+ciudad: 'Ciudad Real'
+temas: 'turismo inteligente; marketing; nuevas tecnologías'
+campos: 'sociedad'
 area: sociales
 title: Estrella Díaz
 date: 2021-07-02T16:36:57.000Z

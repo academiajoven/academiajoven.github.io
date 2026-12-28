@@ -1,4 +1,8 @@
 ---
+centro: 'Universidade da Coruña'
+ciudad: 'A Coruña'
+temas: 'integración europea; libre circulación de personas; historia contemporánea'
+campos: 'historia sociedad'
 area: sociales
 title: Cristina Blanco Sío-López
 date: 2020-07-21T15:53:17.000Z
