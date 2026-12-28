@@ -9,11 +9,7 @@ date: 2022-07-13T15:33:12.000Z
 categorias:
   - academicos-academicos
 imagen: /wp-content/uploads/2022/09/BorjaFrancoLlopis.jpeg
-extracto: >-
-  Fecha de toma de posesión: 2 de julio de 2020. Profesor Titular de Universidad
-  en la Facultad de Ciencias del Deporte de la Universidad de Granada (España).
-  Doctor en Fisiología del Ejercicio por la Universidad de Granada y Doctor en
-  Ciencias Médicas por el Ka
+extracto: 'Borja Franco Llopis (Valencia, 1982) es profesor titular del Departamento de Historia del Arte de la UNED. Su investigación está dedicada a la representación de los musulmanes y moriscos en la península ibérica. Tras recibir el…'
 permalink: /academicos/academicos-academicos/borja-franco-llopis/
 ---
 

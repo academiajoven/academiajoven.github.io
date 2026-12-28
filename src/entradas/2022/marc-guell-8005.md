@@ -10,11 +10,7 @@ date: 2022-07-13T15:40:54.000Z
 categorias:
   - academicos-academicos
 imagen: /wp-content/uploads/2022/07/MarcGuell-bio-scaled.jpg
-extracto: >-
-  Fecha de toma de posesión: 2 de julio de 2020. Profesor Titular de Universidad
-  en la Facultad de Ciencias del Deporte de la Universidad de Granada (España).
-  Doctor en Fisiología del Ejercicio por la Universidad de Granada y Doctor en
-  Ciencias Médicas por el Ka
+extracto: 'Marc Güell es profesor ICREA y dirige el Laboratorio de Biología Sintética Traslacional (UPF-PRBB, Barcelona; http://synbio.upf.edu). Su trabajo incluye varios avances en biología sintética (el mayor número de ediciones CRISPR…'
 permalink: /academicos/academicos-academicos/marc-guell/
 ---
 

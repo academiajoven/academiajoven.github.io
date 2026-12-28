@@ -9,11 +9,7 @@ date: 2022-07-13T15:31:12.000Z
 categorias:
   - academicos-academicos
 imagen: /wp-content/uploads/2022/07/Foto_ArnauBusquets-1-scaled.jpg
-extracto: >-
-  Fecha de toma de posesión: 2 de julio de 2020. Profesor Titular de Universidad
-  en la Facultad de Ciencias del Deporte de la Universidad de Granada (España).
-  Doctor en Fisiología del Ejercicio por la Universidad de Granada y Doctor en
-  Ciencias Médicas por el Ka
+extracto: 'Arnau Busquets-García es investigador Ramon y Cajal en el “Institut Hospital del Mar d´Investigacions Mèdiques (IMIM)” del Parc de Recerca Biomedica de Barcelona (PRBB) dónde dirige el grupo “Mecanismos celulares en conducta…'
 permalink: /academicos/academicos-academicos/arnau-busquets-garcia/
 ---
 

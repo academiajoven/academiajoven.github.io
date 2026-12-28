@@ -9,11 +9,7 @@ date: 2022-07-13T15:42:06.000Z
 categorias:
   - academicos-academicos
 imagen: /wp-content/uploads/2022/07/Foto_MariaCuartero.jpeg
-extracto: >-
-  Fecha de toma de posesión: 2 de julio de 2020. Profesor Titular de Universidad
-  en la Facultad de Ciencias del Deporte de la Universidad de Granada (España).
-  Doctor en Fisiología del Ejercicio por la Universidad de Granada y Doctor en
-  Ciencias Médicas por el Ka
+extracto: 'María Cuartero es Profesora Catedrática en UCAM (Murcia, España), donde lidera la unidad UCAM-SENS (https://ucam-sens.ucam.edu), Profesora Docente en KTH (Estocolmo, Suecia), donde es líder del grupo «Chemical Sensors»…'
 permalink: /academicos/academicos-academicos/maria-cuartero/
 ---
 

@@ -9,11 +9,7 @@ date: 2022-07-13T15:36:23.000Z
 categorias:
   - academicos-academicos
 imagen: /wp-content/uploads/2022/07/Foto_IreneValenzuela-scaled.jpg
-extracto: >-
-  Fecha de toma de posesión: 2 de julio de 2020. Profesor Titular de Universidad
-  en la Facultad de Ciencias del Deporte de la Universidad de Granada (España).
-  Doctor en Fisiología del Ejercicio por la Universidad de Granada y Doctor en
-  Ciencias Médicas por el Ka
+extracto: 'Irene Valenzuela es investigadora «Ramón y Cajal» de la Universidad Autónoma de Madrid, así como personal investigador en la División Teórica del CERN en Suiza. Se doctoró en física por la Universidad Autónoma de Madrid en 2015.…'
 permalink: /academicos/academicos-academicos/irene-valenzuela/
 ---
 

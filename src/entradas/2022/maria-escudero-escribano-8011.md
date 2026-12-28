@@ -9,11 +9,7 @@ date: 2022-07-13T15:43:41.000Z
 categorias:
   - academicos-academicos
 imagen: /wp-content/uploads/2022/07/Foto_MariaEscudero-scaled.jpg
-extracto: >-
-  Fecha de toma de posesión: 2 de julio de 2020. Profesor Titular de Universidad
-  en la Facultad de Ciencias del Deporte de la Universidad de Granada (España).
-  Doctor en Fisiología del Ejercicio por la Universidad de Granada y Doctor en
-  Ciencias Médicas por el Ka
+extracto: 'María Escudero Escribano (Cáceres, 1983) es Catedrática de Investigación ICREA en el Instituto Catalán de Nanociencia y Nanotecnología (ICN2) en Barcelona, donde dirige el grupo de investigación de NanoElectrocatálisis y Química…'
 permalink: /academicos/academicos-academicos/maria-escudero-escribano/
 ---
 

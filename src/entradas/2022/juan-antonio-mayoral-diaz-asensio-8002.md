@@ -9,11 +9,7 @@ date: 2022-07-13T15:39:22.000Z
 categorias:
   - academicos-academicos
 imagen: /wp-content/uploads/2022/07/Foto_JuanAMayoral-scaled.jpg
-extracto: >-
-  Fecha de toma de posesión: 2 de julio de 2020. Profesor Titular de Universidad
-  en la Facultad de Ciencias del Deporte de la Universidad de Granada (España).
-  Doctor en Fisiología del Ejercicio por la Universidad de Granada y Doctor en
-  Ciencias Médicas por el Ka
+extracto: 'Juan Antonio Mayoral Díaz-Asensio es Investigador Distinguido en el Departamento de Ciencias Sociales de la Universidad Carlos III de Madrid al que se incorporó en 2021 como investigador del programa Ramón y Cajal. Además,…'
 permalink: /academicos/academicos-academicos/juan-antonio-mayoral-diaz-asensio/
 ---
 

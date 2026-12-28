@@ -72,27 +72,27 @@ export default function (cfg) {
     return [...m].map(([ciudad, personas]) => { const f = mapa.fuera[ciudad], p = f || mapa.ciudades[ciudad]; if (!p) throw new Error(`Falta la ciudad «${ciudad}» en scripts/mapa.mjs`); return { ciudad, personas, fuera: !!f, ...p }; }).sort((a, b) => b.personas.length - a.personas.length || a.ciudad.localeCompare(b.ciudad, 'es'));
   });
   // Datos ERC: se cuentan en la lista de src/paginas/erc.md
-  const datosErc = entradas => {
-    const t = fs.readFileSync('src/paginas/erc.md', 'utf8').split('## Académicos con ayudas ERC')[1], mod = { StG: 0, CoG: 0, PoC: 0, SyG: 0 }, area = [], quien = new Set(); let s = '';
+  // Se cuentan ayudas: quien tiene «StG y CoG» suma dos
+  const datosErc = () => {
+    const t = fs.readFileSync('src/paginas/erc.md', 'utf8').split('## Académicos con ayudas ERC')[1], mod = { StG: 0, CoG: 0, PoC: 0, SyG: 0 }, area = {}; let s = '';
     for (const l of t.split('\n')) {
-      const h = l.match(/^### (.+)/); if (h) { s = h[1].trim(); if (!/Proof|Synergy/.test(s)) area.push([s, 0]); continue; }
-      const x = l.match(/^\d+\.\s+\[[^\]]+\]\(([^)]+)\)(.*)/); if (!x) continue;
-      quien.add(x[1]);
-      if (/Proof/.test(s)) mod.PoC++; else if (/Synergy/.test(s)) mod.SyG++; else { area.at(-1)[1]++; for (const k of ['StG', 'CoG']) if (x[2].split('_')[0].includes(k)) mod[k]++; }
+      const h = l.match(/^### (.+)/); if (h) { s = h[1].trim(); if (!/Proof|Synergy/.test(s)) area[s] = 0; continue; }
+      const x = l.match(/^\d+\.\s+\[[^\]]+\]\([^)]+\)(.*)/); if (!x) continue;
+      if (/Proof/.test(s)) mod.PoC++;
+      else if (/Synergy/.test(s)) { mod.SyG++; const a = x[1].replace(/^[:\s]+/, '').trim(); if (a in area) area[a]++; }
+      else for (const k of ['StG', 'CoG']) if (x[1].split('_')[0].includes(k)) { mod[k]++; area[s]++; }
     }
-    const n = numero(entradas);
-    return { total: quien.size, numero: n.length, numeroErc: n.filter(e => quien.has(e.url)).length, mod, area };
+    return { total: Object.values(mod).reduce((a, b) => a + b, 0), mod, area: Object.entries(area) };
   };
-  cfg.addFilter('datosErc', datosErc);
-  cfg.addFilter('resumenErc', (html, entradas) => {
+  cfg.addFilter('resumenErc', html => {
     if (!html || !html.includes('<!--resumen-erc-->')) return html;
-    const d = datosErc(entradas), nom = { 'Life Sciences': 'Ciencias de la vida', 'Social Sciences and Humanities': 'Ciencias sociales y humanidades', 'Physical Sciences and Engineering': 'Ciencias físicas e ingeniería' };
+    const d = datosErc(), nom = { 'Life Sciences': 'Ciencias de la vida', 'Social Sciences and Humanities': 'Ciencias sociales y humanidades', 'Physical Sciences and Engineering': 'Ciencias físicas e ingeniería' };
     const barras = (t, f) => { const mx = Math.max(...f.map(x => x[1])); return `<div><h3>${t}</h3><dl class="barras">${f.map(([a, b]) => `<dt>${a}</dt><dd><i style="width:${Math.round(b / mx * 100)}%"></i><b>${b}</b></dd>`).join('')}</dl></div>`; };
-    return html.replace('<!--resumen-erc-->', `<section class="datos-erc" aria-label="La Academia en datos ERC"><p class="gran"><b>${d.total}</b> académicas y académicos han conseguido una ayuda ERC</p><p class="gran"><b>${d.numeroErc} de ${d.numero}</b> miembros de número tienen o han tenido una</p>${barras('Por modalidad', [['Starting Grant', d.mod.StG], ['Consolidator Grant', d.mod.CoG], ['Proof of Concept', d.mod.PoC], ['Synergy Grant', d.mod.SyG]])}${barras('Por área', d.area.map(([a, b]) => [nom[a] || a, b]).sort((a, b) => b[1] - a[1]))}<p class="nota">Son personas, contadas en la lista de esta página. Quien ha tenido varias modalidades suma en cada una. Por área se cuentan las Starting y Consolidator.</p></section>`);
+    return html.replace('<!--resumen-erc-->', `<section class="datos-erc" aria-label="La Academia en datos ERC"><p class="gran"><b>${d.total}</b> ayudas ERC conseguidas por miembros de la Academia</p>${barras('Ayudas por modalidad', [['Starting Grant', d.mod.StG], ['Consolidator Grant', d.mod.CoG], ['Proof of Concept', d.mod.PoC], ['Synergy Grant', d.mod.SyG]])}${barras('Ayudas por área', d.area.map(([a, b]) => [nom[a] || a, b]).sort((a, b) => b[1] - a[1]))}<p class="nota">Las Proof of Concept no se reparten por área.</p></section>`);
   });
   cfg.addFilter('cifras', (entradas, mapa) => {
     const n = numero(entradas), c = new Set(n.map(e => e.data.ciudad));
-    return { numero: n.length, erc: datosErc(entradas).numeroErc, premio: n.filter(e => e.data.premio_nacional).length, ciudades: c.size, paises: new Set([...c].map(x => (mapa.fuera[x] || mapa.ciudades[x] || {}).pais)).size };
+    return { numero: n.length, erc: datosErc().total, premio: n.filter(e => e.data.premio_nacional).length, ciudades: c.size, paises: new Set([...c].map(x => (mapa.fuera[x] || mapa.ciudades[x] || {}).pais)).size };
   });
   cfg.addFilter('sesiones', entradas => {
     const M = ['enero','febrero','marzo','abril','mayo','junio','julio','agosto','septiembre','octubre','noviembre','diciembre'];

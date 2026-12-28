@@ -4,7 +4,8 @@ import fs from 'node:fs';
 import { feature } from 'topojson-client';
 import { geoConicConformal, geoPath } from 'd3-geo';
 const lee = f => JSON.parse(fs.readFileSync(`${process.env.GEO || 'node_modules'}/${f}`));
-const C = { Barcelona: [2.17, 41.39], Madrid: [-3.70, 40.42], Murcia: [-1.13, 37.99], Zaragoza: [-0.88, 41.65], 'Santiago de Compostela': [-8.54, 42.88], Granada: [-3.60, 37.18], Tarragona: [1.25, 41.12], Valencia: [-0.38, 39.47], 'San Sebastián': [-1.98, 43.32], Salamanca: [-5.66, 40.97], Pamplona: [-1.64, 42.81], Sevilla: [-5.99, 37.39] };
+// Alcalá va algo desplazada para que no la tape el círculo de Madrid
+const C = { 'Alcalá de Henares': [-3.05, 40.88], Barcelona: [2.17, 41.39], Madrid: [-3.70, 40.42], Murcia: [-1.13, 37.99], Zaragoza: [-0.88, 41.65], 'Santiago de Compostela': [-8.54, 42.88], Granada: [-3.60, 37.18], Tarragona: [1.25, 41.12], Valencia: [-0.38, 39.47], 'San Sebastián': [-1.98, 43.32], Salamanca: [-5.66, 40.97], Pamplona: [-1.64, 42.81], Sevilla: [-5.99, 37.39] };
 const X = { París: [2.35, 48.86, 'Francia'], Londres: [-0.13, 51.51, 'Reino Unido'], Oxford: [-1.26, 51.75, 'Reino Unido'], Potsdam: [13.06, 52.40, 'Alemania'], Heidelberg: [8.69, 49.41, 'Alemania'], 'Ann Arbor': [-83.74, 42.28, 'Estados Unidos'] };
 const corta = d => d.replace(/\d+\.\d+/g, n => (+n).toFixed(1));
 const es = lee('es-atlas/es/autonomous_regions.json'), reg = feature(es, es.objects.autonomous_regions);

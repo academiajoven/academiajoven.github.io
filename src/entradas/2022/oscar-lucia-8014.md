@@ -9,11 +9,7 @@ date: 2022-07-13T15:45:02.000Z
 categorias:
   - academicos-academicos
 imagen: /wp-content/uploads/2022/07/WhatsApp-Image-2026-09-17-at-16.46.29.png
-extracto: >-
-  Fecha de toma de posesión: 2 de julio de 2020. Profesor Titular de Universidad
-  en la Facultad de Ciencias del Deporte de la Universidad de Granada (España).
-  Doctor en Fisiología del Ejercicio por la Universidad de Granada y Doctor en
-  Ciencias Médicas por el Ka
+extracto: 'Óscar Lucía es Catedrático de Tecnología Electrónica en el Departamento de Ingeniería Electrónica y Comunicaciones de la Universidad de Zaragoza, miembro del Instituto de Investigación en Ingeniería de Aragón (I3A) e IEEE Fellow…'
 permalink: /academicos/academicos-academicos/oscar-lucia/
 ---
 
