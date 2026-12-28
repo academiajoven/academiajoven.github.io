@@ -3,6 +3,8 @@ title: >-
   Solemne sesión de imposición de medallas, insignias y diplomas: 26 de
   noviembre de 2026
 date: 2026-01-26T23:26:00.000Z
+evento: '2026-11-26'
+lugar: 'Paraninfo de la Universidad de Zaragoza'
 categorias:
   - proximos
   - tomas-de-posesion

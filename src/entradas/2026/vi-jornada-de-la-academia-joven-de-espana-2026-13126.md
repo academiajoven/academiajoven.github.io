@@ -1,6 +1,8 @@
 ---
 title: VI Jornada de la Academia Joven de España 2026
 date: 2026-01-26T23:27:00.000Z
+evento: '2026-11-27'
+lugar: 'Zaragoza'
 categorias:
   - proximos
 imagen: >-

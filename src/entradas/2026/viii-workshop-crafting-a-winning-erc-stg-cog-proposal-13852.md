@@ -1,6 +1,8 @@
 ---
 title: 'VIII Workshop: Crafting a Winning ERC-StG/CoG Proposal'
 date: 2026-10-01T06:16:00.000Z
+evento: '2027-06-16'
+lugar: 'En línea, 12:00'
 categorias:
   - proximos
 imagen: /wp-content/uploads/2026/11/06_16_ERC-banner-pequeno-scaled.jpg

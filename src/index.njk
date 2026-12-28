@@ -2,26 +2,41 @@
 permalink: /
 ---
 {% extends "base.njk" %}
-{% from "tarjeta.njk" import tarjeta %}
 {% block cuerpo %}
-<section class="portada" style="background-image:url(/wp-content/uploads/2024/11/IMG_20221027_165209-scaled.jpg)"><div class="ancho">
-  <h1>Somos la Academia Joven de España</h1><p>{{ sitio.descripcion }}</p>
+<section class="portada">
+  <div class="portada-texto"><h1>Somos la Academia Joven de España</h1><p>{{ sitio.descripcion }}</p>
+  <a class="boton claro" href="/conocenos/">Conoce la Academia</a></div>
+  <img src="/wp-content/uploads/2024/11/IMG_20221027_165209-scaled.jpg" alt="Medallas y diplomas de la Academia preparados para una toma de posesión">
+</section>
+<section class="convocatoria"><div class="ancho">
+  <div><h2>Convocatoria 2027: 10 plazas de académicas y académicos de número</h2><p>Candidaturas del 15 de noviembre de 2026 al 28 de febrero de 2027.</p></div>
+  <a class="boton" href="/academicos/convocatorias/convocatoria-2027-apertura-de-convocatoria-en-noviembre-de-2026/">Ver la convocatoria</a>
 </div></section>
 <div class="ancho">
-  <ul class="accesos">
-    <li><a href="/provision-de-plazas/"><img src="/wp-content/uploads/2022/06/logo-AJE-color.jpg" alt=""><b>Provisión de 10 plazas para la AJdE</b><span>Convocatoria abierta para formar parte de la Academia Joven de España.</span></a></li>
-    <li><a href="/rincones-cientificos-2/"><img src="/wp-content/uploads/2025/12/Detectives-del-mar.png" alt=""><b>Rincones científicos</b><span>Para estudiantes de primaria y secundaria</span></a></li>
-    <li><a href="/nuestrasercs/"><img src="/wp-content/uploads/2026/11/06_16_ERC-workshop.jpg" alt=""><b>Nuestras ERCs</b></a></li>
-    <li><a href="/anuario-2025/"><img src="/wp-content/uploads/2026/05/Ciencia-y-musica-en-el-espacio.png" alt=""><b>Anuario 2025</b><span>Conócenos</span></a></li>
-    <li><a href="/programas/mentor-aje/buzon-de-la-academia-joven-de-espana/"><img class="entera" src="/wp-content/uploads/2024/03/buzon-preview.png" alt=""><b>Buzón AJdE</b></a></li>
-  </ul>
-  <div class="titulo-fila"><h2>Últimas noticias</h2><a href="/noticias/">Ver todas</a></div>
-  <ul class="rejilla tarjetas">{% for e in collections.ultimas %}{{ tarjeta(e, "tarjetas") }}{% endfor %}</ul>
-  <h2>Boletín</h2>
-  <iframe class="boletin" src="https://academiajoven.ipzmarketing.com/f/7N2ykCbSwj0" title="Suscripción al boletín" loading="lazy"></iframe>
-  <h2>Colaboraciones especiales</h2>
-  <ul class="logos"><li><a href="https://www.uc3m.es/inicio"><img src="/wp-content/uploads/2025/03/Diapositiva1.jpg" alt="Universidad Carlos III de Madrid" loading="lazy"></a></li><li><a href="https://i3a.unizar.es/es"><img src="/wp-content/uploads/2025/03/Diapositiva3.jpg" alt="I3A, Universidad de Zaragoza" loading="lazy"></a></li></ul>
-  <h2>Academia asociada al Instituto de España y miembro de ALLEA, ISC e IAP</h2>
-  <ul class="logos"><li><a href="https://institutodeespana.es/"><img src="/wp-content/uploads/2025/07/Diapositiva3.jpg" alt="Instituto de España" loading="lazy"></a></li><li><a href="https://council.science/"><img src="/wp-content/uploads/2025/07/Diapositiva2.jpg" alt="International Science Council" loading="lazy"></a></li><li><a href="https://allea.org/"><img src="/wp-content/uploads/2025/07/Diapositiva4.jpg" alt="ALLEA" loading="lazy"></a></li><li><a href="https://www.interacademies.org/"><img src="/wp-content/uploads/2025/07/Diapositiva1.jpg" alt="InterAcademy Partnership" loading="lazy"></a></li></ul>
+  <section class="bloque">
+    <div class="titulo-fila"><h2>Próximos eventos</h2><a href="/actividades/proximos-eventos/">Ver la agenda</a></div>
+    <ol class="agenda">{% for e in collections.agenda %}{% if loop.index <= 3 %}<li><a href="{{ e.url }}"><time datetime="{{ e.data.evento }}"><b>{{ e.data.evento | dia }}</b>{{ e.data.evento | mes }}</time><span class="t">{{ e.data.title }}</span><span class="s">{{ e.data.lugar }}</span></a></li>{% endif %}{% endfor %}</ol>
+  </section>
+  <section class="bloque">
+    <div class="titulo-fila"><h2>Actualidad</h2><a href="/noticias/">Todas las noticias</a></div>
+    <div class="actualidad">{% for e in collections.ultimas %}{% if loop.index <= 4 %}<a href="{{ e | destino }}" class="{% if loop.first %}principal{% endif %}"><img src="{{ e.data.imagen }}" alt=""><span><span class="t">{{ e.data.title }}</span><time class="s" datetime="{{ e.date | iso }}">{{ e.date | fecha }}</time></span></a>{% endif %}{% endfor %}</div>
+  </section>
+</div>
+<section class="cifras"><dl class="ancho">
+  <div><dt>académicas y académicos de número</dt><dd>{{ collections.entradas | cuantos("academicos-academicos") }}</dd></div>
+  <div><dt>correspondientes</dt><dd>{{ collections.entradas | cuantos("academicos-correspondientes") }}</dd></div>
+  <div><dt>grupos de trabajo</dt><dd>{{ collections.entradas | cuantos("grupos-trabajo") }}</dd></div>
+  <div><dt>historias en Yo Académica</dt><dd>{{ collections.entradas | cuantos("yo-academica") }}</dd></div>
+</dl></section>
+<div class="ancho">
+  <section class="bloque"><h2>Recursos</h2>
+    <ul class="recursos">
+      <li><a href="/carrerainvestigadora/"><b>Carrera investigadora</b><span>Vídeos de los cursos para diseñar tu trayectoria, desde el doctorado hasta liderar un equipo.</span></a></li>
+      <li><a href="/programas/mentor-aje/buzon-de-la-academia-joven-de-espana/"><b>La Academia responde</b><span>Consultas sobre financiación, estabilización y desarrollo profesional.</span></a></li>
+      <li><a href="/rincones-cientificos-2/"><b>Rincones científicos</b><span>Experimentos y materiales para centros de primaria y secundaria.</span></a></li>
+    </ul></section>
+  <section class="bloque"><h2>Instituciones</h2>
+  <p>Academia asociada al Instituto de España y miembro de ALLEA, del ISC y del IAP.</p>
+  <ul class="logos"><li><a href="https://institutodeespana.es/"><img src="/wp-content/uploads/2025/07/Diapositiva3.jpg" alt="Instituto de España"></a></li><li><a href="https://council.science/"><img src="/wp-content/uploads/2025/07/Diapositiva2.jpg" alt="International Science Council"></a></li><li><a href="https://allea.org/"><img src="/wp-content/uploads/2025/07/Diapositiva4.jpg" alt="ALLEA"></a></li><li><a href="https://www.interacademies.org/"><img src="/wp-content/uploads/2025/07/Diapositiva1.jpg" alt="InterAcademy Partnership"></a></li></ul></section>
 </div>
 {% endblock %}

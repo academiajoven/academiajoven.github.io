@@ -1,6 +1,8 @@
 ---
 title: 'La Academia Joven responde: Movilidad predoctoral'
 date: 2026-10-01T04:17:00.000Z
+evento: '2027-03-17'
+lugar: 'En línea, 12:00'
 categorias:
   - proximos
 imagen: /wp-content/uploads/2026/10/03_17_LAJR_Movilidad-Predoctoral-1-scaled.jpg

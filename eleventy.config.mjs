@@ -4,7 +4,11 @@ export default function (cfg) {
   const md = new MarkdownIt({ html: true, linkify: false }).disable('code');
   cfg.setLibrary('md', md);
   cfg.addFilter('markdown', s => md.render(s || ''));
-  cfg.addPassthroughCopy({ 'src/css': 'css', 'src/js': 'js', 'src/wp-content': 'wp-content', 'node_modules/@fontsource/open-sans/files/open-sans-latin-{400,600,700}-normal.woff2': 'fuentes' });
+  cfg.addPassthroughCopy({ 'src/css': 'css', 'src/js': 'js', 'src/wp-content': 'wp-content', 'node_modules/@fontsource/open-sans/files/open-sans-latin-{400,600,700}-normal.woff2': 'fuentes', 'node_modules/@fontsource/eb-garamond/files/eb-garamond-latin-500-normal.woff2': 'fuentes/eb-garamond-latin-500-normal.woff2' });
+  cfg.addCollection('agenda', c => c.getFilteredByGlob('src/entradas/**/*.md').filter(e => e.data.evento && new Date(e.data.evento + 'T23:59:59Z') >= new Date()).sort((a, b) => a.data.evento.localeCompare(b.data.evento)));
+  cfg.addFilter('dia', d => +d.slice(8, 10));
+  cfg.addFilter('mes', d => new Intl.DateTimeFormat('es-ES', { month: 'long', timeZone: 'UTC' }).format(new Date(d)));
+  cfg.addFilter('cuantos', (es, cat) => es.filter(e => (e.data.categorias || []).includes(cat)).length);
   // Lo que aún no está en el repositorio se sirve desde la web original.
   cfg.addTransform('archivos', function (html) {
     if (!(this.page.outputPath || '').endsWith('.html')) return html;

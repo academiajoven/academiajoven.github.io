@@ -16,12 +16,12 @@
 <a class="saltar" href="#contenido">Ir al contenido</a>
 <header class="cabecera">
   <div class="ancho barra">
-    <a class="logo" href="/"><img src="/wp-content/uploads/2021/10/logo_10-1.png" alt="{{ sitio.nombre }}" height="56"></a>
+    <a class="logo" href="/"><img src="/wp-content/uploads/2021/10/logo_10-1.png" alt="{{ sitio.nombre }}" height="64"></a>
     <button class="hamburguesa" aria-expanded="false" aria-controls="menu">Menú</button>
     <nav id="menu" aria-label="Principal">
-      <ul>{% for m in menu %}
+      <ul class="utiles"><li><a href="/buscar/">Buscar</a></li><li><a href="/colabora/">Colabora</a></li><li><a href="/contacto/">Contacto</a></li></ul>
+      <ul class="principal">{% for m in menu %}
         <li>{% if m.h %}<button aria-expanded="false">{{ m.t }}</button><ul>{% for h in m.h %}<li><a href="{{ h[1] }}"{% if h[1] == page.url %} aria-current="page"{% endif %}>{{ h[0] }}</a></li>{% endfor %}</ul>{% else %}<a href="{{ m.u }}"{% if m.u == page.url %} aria-current="page"{% endif %}>{{ m.t }}</a>{% endif %}</li>{% endfor %}
-        <li><a href="/buscar/">Buscar</a></li>
       </ul>
     </nav>
   </div>

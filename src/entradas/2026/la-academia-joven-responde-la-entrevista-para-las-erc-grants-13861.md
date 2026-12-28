@@ -1,6 +1,8 @@
 ---
 title: 'La Academia Joven responde: La entrevista para las ERC grants'
 date: 2026-10-01T04:28:00.000Z
+evento: '2027-04-28'
+lugar: 'En línea, 12:00'
 categorias:
   - proximos
 imagen: /wp-content/uploads/2026/11/04_28_LAJR_-Entrevista-ERC-scaled.jpg

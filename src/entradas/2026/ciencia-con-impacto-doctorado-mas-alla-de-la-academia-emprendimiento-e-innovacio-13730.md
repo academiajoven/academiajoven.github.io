@@ -3,6 +3,8 @@ title: >-
   Ciencia con impacto: doctorado más allá de la academia, emprendimiento e
   innovación
 date: 2026-10-01T04:13:00.000Z
+evento: '2027-04-13'
+lugar: 'Campus de Cantoblanco, Madrid'
 categorias:
   - proximos
 imagen: /wp-content/uploads/2026/10/Curdo-DI-banners-scaled.jpg

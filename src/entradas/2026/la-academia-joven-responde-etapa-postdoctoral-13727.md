@@ -1,6 +1,8 @@
 ---
 title: 'La Academia Joven responde: Etapa postdoctoral'
 date: 2026-10-01T09:29:00.000Z
+evento: '2027-09-29'
+lugar: 'En línea, 12:00'
 categorias:
   - proximos
 imagen: /wp-content/uploads/2026/10/09_29_LAJR_-Postdoc-scaled.jpg
