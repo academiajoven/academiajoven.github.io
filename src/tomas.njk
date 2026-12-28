@@ -1,0 +1,25 @@
+---
+permalink: /tomas-de-posesion/
+title: Tomas de posesión
+extracto: Discursos de toma de posesión de los académicos y académicas de la Academia Joven de España, por convocatoria.
+---
+{% extends "base.njk" %}
+{% block cuerpo %}
+{% set seccionUrl = "/tomas-de-posesion/" %}
+<div class="ancho interior">
+<div>
+  {% include "migas.njk" %}
+  <h1>Tomas de posesión</h1>
+  <p>Cada nuevo miembro presenta en su toma de posesión su visión de la Academia y los proyectos que quiere impulsar. Elige una convocatoria para ver los vídeos.</p>
+  <div class="tomas">{% for g in collections.entradas | tomas %}
+  <details class="tema" id="convocatoria-{{ g.anio }}"{% if loop.first %} open{% endif %}><summary>Convocatoria {{ g.anio }}<small>{{ g.personas.length }} personas</small></summary>
+  <ul class="posesiones">{% for p in g.personas %}<li>{% if p.e.data.imagen %}<img src="{{ p.e.data.imagen }}" alt="" loading="lazy">{% else %}<span></span>{% endif %}<div><a class="n" href="{{ p.e | destino }}">{{ p.e.data.title }}</a>{% if p.discurso %}<span class="d">{{ p.discurso }}</span>{% endif %}{% if p.video %}<a class="v" href="{{ p.video }}">Ver vídeo<span class="oculto"> de la toma de posesión de {{ p.e.data.title }}</span></a>{% endif %}</div></li>{% endfor %}</ul>
+  <p class="nota">{% if g.convocatoria %}<a href="{{ g.convocatoria | destino }}">Resolución de la convocatoria {{ g.anio }}</a>. {% endif %}{% if g.actos.length %}Programa de los actos: {% for a in g.actos %}<a href="{{ a.e | destino }}">{{ a.dia }}</a>{% if not loop.last %}, {% endif %}{% endfor %}.{% endif %}</p>
+  </details>{% endfor %}</div>
+  <section class="grupo"><h2 id="medallas">Sesiones de medallas e insignias</h2>
+  <p>Actos solemnes en los que se entregan las medallas a los nuevos miembros y las insignias de honor.</p>
+  <ul class="docs">{% for e in collections.entradas | sesiones %}{% set t = e.data.title.split(": ") %}<li><a href="{{ e | destino }}">{{ t[1] }}</a><p>{{ t[0] }}{% if e.data.lugar %}. {{ e.data.lugar }}{% endif %}</p></li>{% endfor %}</ul></section>
+</div>
+{% include "lateral.njk" %}
+</div>
+{% endblock %}

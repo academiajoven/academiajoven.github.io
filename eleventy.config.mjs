@@ -44,6 +44,30 @@ export default function (cfg) {
   const recientes = (a, b) => b.date - a.date;
   // La misma publicación dada de alta en dos secciones sale una sola vez en "Todas"
   const sinRepetir = es => { const v = new Set(); return es.filter(e => { const k = e.data.title + '|' + (e.data.enlace || e.url); return v.has(k) ? false : v.add(k); }); };
+  // Tomas de posesión por convocatoria. Sale todo de las fichas («Fecha de toma de posesión: … ([vídeo](…))»)
+  const bruto = e => fs.readFileSync(e.inputPath, 'utf8');
+  const video = t => (t.match(/(?:youtu\.be\/|watch\?v=|embed\/)([\w-]{11})/) || [])[1];
+  cfg.addFilter('tomas', entradas => {
+    const actos = entradas.filter(e => /^Actos de toma de posesión/.test(e.data.title)), titulos = {}, m = new Map();
+    actos.forEach(e => { let t = ''; for (const l of bruto(e).split('\n')) { if (l.startsWith('<iframe')) { if (t) titulos[video(l)] = t; t = ''; } else if (l.trim()) { const x = l.match(/^Toma de posesión.*\*\*:\s*(.+)$|^Discurso.*\*\*:\s*(.+)$/); t = x ? (x[1] || x[2]).trim() : ''; } } });
+    entradas.filter(e => cats(e).some(c => /^academicos-(academicos|correspondientes)$/.test(c))).forEach(e => {
+      const l = bruto(e).split('---').slice(2).join('---').match(/Fecha de toma de posesión:[^\n]*?(20\d\d)[^\n]*/);
+      if (!l) return;
+      const id = video(l[0]), t = titulos[id];
+      if (!m.has(l[1])) m.set(l[1], []);
+      m.get(l[1]).push({ e, video: id && 'https://www.youtube.com/watch?v=' + id, discurso: t && t[0].toUpperCase() + t.slice(1) });
+    });
+    return [...m].sort(([a], [b]) => b - a).map(([anio, personas]) => ({
+      anio, personas: personas.sort((a, b) => a.e.data.title.localeCompare(b.e.data.title, 'es')),
+      convocatoria: entradas.find(e => cats(e).includes('convocatorias') && e.data.title.startsWith('Convocatoria ' + anio)),
+      actos: actos.filter(e => e.data.title.trim().endsWith(anio)).map(e => ({ e, dia: e.data.title.match(/: (\d+ de \w+)/)[1] })).sort((a, b) => parseInt(a.dia) - parseInt(b.dia))
+    }));
+  });
+  cfg.addFilter('sesiones', entradas => {
+    const M = ['enero','febrero','marzo','abril','mayo','junio','julio','agosto','septiembre','octubre','noviembre','diciembre'];
+    const f = e => { const x = e.data.title.replace(/\s+/g, ' ').match(/(\d+) de (\w+) de (\d{4})/); return x ? Date.UTC(x[3], M.indexOf(x[2]), x[1]) : 0; };
+    return entradas.filter(e => cats(e).includes('tomas-de-posesion') && !/^Actos/.test(e.data.title)).sort((a, b) => f(b) - f(a));
+  });
   cfg.addFilter('grupos', (entradas, l) => {
     if (l.agenda) {
       const prox = entradas.filter(e => cats(e).includes('proximos') && !vencido(e)).sort((a, b) => (a.data.evento || '9').localeCompare(b.data.evento || '9'));

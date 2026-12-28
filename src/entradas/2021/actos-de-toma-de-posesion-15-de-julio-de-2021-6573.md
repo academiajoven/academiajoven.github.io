@@ -30,7 +30,7 @@ Toma de posesión como académico de número de la Academia Joven de España de 
 
 <iframe src="https://www.youtube-nocookie.com/embed/34TydC5GBqQ?feature=oembed" title="Toma de Posesión de Jorge Alegre Cebollada" loading="lazy" allowfullscreen=""></iframe>
 
-Toma de posesión como académico de número de la Academia Joven de España de Dª. ****Estrella Díaz Sánzchez****: Young researcher journey map: Visición y acciones a desarrollar
+Toma de posesión como académico de número de la Academia Joven de España de Dª. ****Estrella Díaz Sánchez****: Young researcher journey map: Visión y acciones a desarrollar
 
 <iframe src="https://www.youtube-nocookie.com/embed/tmG9Otieuis?feature=oembed" title="Toma de Posesión de Estrella Díaz Sánchez" loading="lazy" allowfullscreen=""></iframe>
 

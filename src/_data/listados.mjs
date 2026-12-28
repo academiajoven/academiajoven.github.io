@@ -4,7 +4,6 @@ import matter from 'gray-matter';
 // Listados de la web. Las páginas de noticias por año se añaden solas a partir de las entradas.
 const base = [
   {"url": "/academicos/", "titulo": "Académicos", "estilo": "personas", "orden": "nombre", "directorio": true, "grupos": [{"titulo": "De número", "cats": ["academicos-academicos"]}, {"titulo": "Correspondientes", "cats": ["academicos-correspondientes"]}, {"titulo": "De honor", "cats": ["academicos-honor"]}, {"titulo": "In memoriam", "cats": ["academicos-de-honor-in-memoriam", "academicos-de-honor-in-memoriam-academicos"]}]},
-  {"url": "/tomas-de-posesion/", "titulo": "Tomas de posesión", "estilo": "tarjetas", "orden": "fecha", "grupos": [{"cats": ["tomas-de-posesion"]}]},
   {"url": "/provision-de-plazas/", "titulo": "Convocatorias", "estilo": "lista", "orden": "fecha", "grupos": [{"cats": ["convocatorias"]}]},
   {"url": "/agenda/", "titulo": "Agenda", "estilo": "tarjetas", "agenda": true},
   {"url": "/noticias/", "titulo": "Noticias", "estilo": "tarjetas", "orden": "fecha", "tipo": "todas", "ultimas": true},
