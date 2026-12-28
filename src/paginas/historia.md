@@ -35,3 +35,9 @@ En consonancia con los perfiles investigadores, los fines de la Academia Joven d
 -   Fomentar las contribuciones de la ciencia a la sociedad a través del desarrollo de nuevos enfoques con el fin de resolver problemas de importancia nacional e internacional.
 
 <iframe src="https://www.youtube-nocookie.com/embed/nu59bejMvQY" title="Vídeo de presentación de la Academia Joven de España" loading="lazy" allowfullscreen></iframe>
+
+<h2 id="igualdad">Igualdad</h2>
+
+La Academia Joven de España tiene el compromiso de fomentar la participación paritaria en sus actividades y trabaja para que las mujeres científicas puedan estar representadas en igualdad de condiciones en todas las áreas de conocimiento.
+
+Puedes consultar el [Plan de igualdad 2026-2029](/wp-content/uploads/2026/03/Plan-Igualdad-AJdE-2026_signed.pdf) y leer las historias de [Yo Académica](/actividades/yo-academica/).
