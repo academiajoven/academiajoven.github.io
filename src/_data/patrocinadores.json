@@ -1,0 +1,92 @@
+{
+ "Oro": [
+  {
+   "nombre": "Universidad Carlos III de Madrid",
+   "url": "https://www.uc3m.es/inicio",
+   "logo": "/marca/patrocinio/universidad-carlos-iii-de-madrid.png",
+   "w": 520,
+   "h": 156
+  },
+  {
+   "nombre": "Instituto de Investigación en Ingeniería de Aragón (I3A)",
+   "url": "https://i3a.unizar.es/es",
+   "logo": "/marca/patrocinio/instituto-de-investigacin-en-ingeniera-d.png",
+   "w": 520,
+   "h": 107
+  },
+  {
+   "nombre": "Xunta de Galicia, Axencia Galega de Innovación",
+   "url": "http://gain.xunta.gal/artigos/380/programa+oportunius",
+   "logo": "/marca/patrocinio/xunta-de-galicia-axencia-galega-de-innov.png",
+   "w": 520,
+   "h": 151
+  }
+ ],
+ "Plata": [
+  {
+   "nombre": "Universidad de Zaragoza",
+   "url": "https://www.unizar.es/",
+   "logo": "/marca/patrocinio/universidad-de-zaragoza.png",
+   "w": 520,
+   "h": 147
+  },
+  {
+   "nombre": "Universidad Nebrija",
+   "url": "https://www.nebrija.com/",
+   "logo": "/marca/patrocinio/universidad-nebrija.png",
+   "w": 520,
+   "h": 175
+  },
+  {
+   "nombre": "IATA, CSIC",
+   "url": "https://www.iata.csic.es/es",
+   "logo": "/marca/patrocinio/iata-csic.png",
+   "w": 520,
+   "h": 293
+  }
+ ],
+ "Bronce": [
+  {
+   "nombre": "Cátedra ENIA en Inteligencia Artificial y Sostenibilidad",
+   "url": "https://i3a.unizar.es/es/catedras-unizar-i3a/catedra-enia-en-inteligencia-artificial-y-sostenibilidad",
+   "logo": "/marca/patrocinio/ctedra-enia-en-inteligencia-artificial-y.png",
+   "w": 520,
+   "h": 155
+  },
+  {
+   "nombre": "Cátedra BSH, Universidad de Zaragoza",
+   "url": "https://www.bsh-group.com/es/es/innovacion/catedrabsh-uz/",
+   "logo": "/marca/patrocinio/ctedra-bsh-universidad-de-zaragoza.png",
+   "w": 520,
+   "h": 114
+  },
+  {
+   "nombre": "ARAID",
+   "url": "https://www.araid.es/",
+   "logo": "/marca/patrocinio/araid.png",
+   "w": 191,
+   "h": 96
+  },
+  {
+   "nombre": "Cátedra SAMCA de Nanotecnología",
+   "url": "https://catedrasamcananotec.unizar.es/",
+   "logo": "/marca/patrocinio/ctedra-samca-de-nanotecnologa.png",
+   "w": 520,
+   "h": 120
+  },
+  {
+   "nombre": "Instituto de Física Corpuscular (IFIC)",
+   "url": "https://webific.ific.uv.es/web/",
+   "logo": "/marca/patrocinio/instituto-de-fsica-corpuscular-ific.png",
+   "w": 462,
+   "h": 300
+  },
+  {
+   "nombre": "Instituto de Ciencia Molecular (ICMol)",
+   "url": "https://www.icmol.es/",
+   "logo": "/marca/patrocinio/instituto-de-ciencia-molecular-icmol.png",
+   "w": 520,
+   "h": 67
+  }
+ ]
+}
