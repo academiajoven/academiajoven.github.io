@@ -3,47 +3,39 @@ title: Documentos
 permalink: /documentos/
 ---
 
+<nav class="anios" aria-label="En esta página"><a href="#normativa">Normativa</a><a href="#convocatoria-y-colaboracion">Convocatoria y colaboración</a><a href="#anuarios">Anuarios</a><a href="#informes">Informes</a></nav>
+
 ## Normativa
 
-[**Real Decreto 80/2019, de 22 de febrero (publicado en el Boletín Oficial del Estado el 26 de marzo de 2019)**](https://www.boe.es/boe/dias/2019/03/26/pdfs/BOE-A-2019-4359.pdf), por el que se crea la Academia Joven de España y se aprueban sus estatutos.
+<ul class="docs">
+<li><a href="https://www.boe.es/boe/dias/2019/03/26/pdfs/BOE-A-2019-4359.pdf">Real Decreto 80/2019 y estatutos</a><p>Crea la Academia Joven de España y aprueba sus estatutos. Publicado en el BOE el 26 de marzo de 2019.</p><small>PDF en boe.es</small></li>
+<li><a href="/wp-content/uploads/2021/11/statutes_young_academy_spain_def.pdf" lang=en>Statutes of the Young Academy of Spain</a><p>Traducción de los estatutos.</p><small>PDF, 13 páginas, 544 KB, en inglés</small></li>
+<li><a href="/wp-content/uploads/2026/09/reglamento_regimen_interior_2026_07_21_mod_v0.pdf">Reglamento de régimen interior</a><p>Organización y funcionamiento de la Academia.</p><small>PDF, 17 páginas, 153 KB</small></li>
+<li><a href="/wp-content/uploads/2026/03/Plan-Igualdad-AJdE-2026_signed.pdf">Plan de igualdad 2026-2029</a><p>Aprobado por la Junta de Gobierno en marzo de 2026.</p><small>PDF, 7 páginas, 195 KB</small></li>
+<li><a href="/wp-content/uploads/2024/04/Certificado-asociacion.pdf">Certificado de asociación al Instituto de España</a><p>Recoge el acuerdo de admisión de 2 de abril de 2024.</p><small>PDF, 1 página, 163 KB</small></li>
+</ul>
 
-[**Statutes of the Young Academy of Spain (English version)**](/wp-content/uploads/2021/11/statutes_young_academy_spain_def.pdf)
+## Convocatoria y colaboración
 
-**[Reglamento de régimen interior de la Academia Joven de España](/wp-content/uploads/2026/09/reglamento_regimen_interior_2026_07_21_mod_v0.pdf)**
-
-[**Certificado asociación Instituto de España**](/wp-content/uploads/2024/04/Certificado-asociacion.pdf)
-
-[**Plan de igualdad AJdE 2026-2029**](/wp-content/uploads/2026/03/Plan-Igualdad-AJdE-2026_signed.pdf)
+<ul class="docs">
+<li><a href="/wp-content/uploads/2026/09/Convocatoria_provision_2027.pdf">Convocatoria 2027</a><p>Resolución que anuncia la provisión de diez plazas de académicos de número. <a href="/provision-de-plazas/">Ver requisitos y plazos</a></p><small>PDF, 1 página, 26 KB</small></li>
+<li><a href="/wp-content/uploads/2026/09/FAQ_2027.pdf">Preguntas frecuentes de la convocatoria</a><p>Dudas habituales sobre las candidaturas.</p><small>PDF, 3 páginas, 85 KB</small></li>
+<li><a href="/wp-content/uploads/2024/11/Dossier-patrocinio.pdf">Dossier de patrocinio</a><p>Modalidades para apoyar las actividades de la Academia. <a href="/colabora/">Ver cómo colaborar</a></p><small>PDF, 2 páginas, 3 MB</small></li>
+<li><a href="/wp-content/uploads/2026/11/Dossier-Rincones-Cientificos_MVS_HQ.pdf">Dossier de rincones científicos</a><p>Trípticos de todos los rincones para centros educativos. <a href="/centros-educativos/">Ver los rincones</a></p><small>PDF, 46 páginas, 62 MB</small></li>
+</ul>
 
 ## Anuarios
 
-<ul class="anuarios"><li><a href="/wp-content/uploads/2026/04/ANUARIO-2025_VF.pdf"><img src="/marca/anuario-2025.jpg" alt="Portada del anuario 2025" loading="lazy"><b>Anuario 2025</b><span>PDF, 19 MB</span></a><a class="enlinea" href="https://www.yumpu.com/es/document/view/71100744/anuario-2025-vf">Leer en línea</a></li><li><a href="/wp-content/uploads/2025/06/ANUARIO-2024_V.WEB_.pdf"><img src="/marca/anuario-2024.jpg" alt="Portada del anuario 2024" loading="lazy"><b>Anuario 2024</b><span>PDF, 17 MB</span></a><a class="enlinea" href="https://www.yumpu.com/es/document/view/71100808/anuario-2024">Leer en línea</a></li><li><a href="/wp-content/uploads/2024/07/ANUARIO-AJdE-2023_es-1.pdf"><img src="/marca/anuario-2023.jpg" alt="Portada del anuario 2023" loading="lazy"><b>Anuario 2023</b><span>PDF, 12 MB</span></a></li><li><a href="/wp-content/uploads/2023/06/ANUARIO-AJE-2022.pdf"><img src="/marca/anuario-2022.jpg" alt="Portada del anuario 2022" loading="lazy"><b>Anuario 2022</b><span>PDF, 26 MB</span></a></li><li><a href="/wp-content/uploads/2025/10/ANUARIO-AJE-2021_es.pdf"><img src="/marca/anuario-2021.jpg" alt="Portada del anuario 2021" loading="lazy"><b>Anuario 2021</b><span>PDF, 3 MB</span></a></li><li><a href="/wp-content/uploads/2021/10/ANUARIO-AJE-2020-web.pdf"><img src="/marca/anuario-2020.jpg" alt="Portada del anuario 2020" loading="lazy"><b>Anuario 2020</b><span>PDF, 9 MB</span></a></li><li><a href="/wp-content/uploads/2021/10/ANUARIO-AJE-2019-web.pdf"><img src="/marca/anuario-2019.jpg" alt="Portada del anuario 2019" loading="lazy"><b>Anuario 2019</b><span>PDF, 5 MB</span></a></li></ul>
+<ul class="anuarios"><li><a href="/wp-content/uploads/2026/04/ANUARIO-2025_VF.pdf"><img src="/marca/anuario-2025.jpg" alt="Portada del anuario 2025" loading="lazy"><b>Anuario 2025</b><span>PDF, 90 páginas, 19 MB</span></a><a class="enlinea" href="https://www.yumpu.com/es/document/view/71100744/anuario-2025-vf">Leer en línea</a></li><li><a href="/wp-content/uploads/2025/06/ANUARIO-2024_V.WEB_.pdf"><img src="/marca/anuario-2024.jpg" alt="Portada del anuario 2024" loading="lazy"><b>Anuario 2024</b><span>PDF, 100 páginas, 17 MB</span></a><a class="enlinea" href="https://www.yumpu.com/es/document/view/71100808/anuario-2024">Leer en línea</a></li><li><a href="/wp-content/uploads/2024/07/ANUARIO-AJdE-2023_es-1.pdf"><img src="/marca/anuario-2023.jpg" alt="Portada del anuario 2023" loading="lazy"><b>Anuario 2023</b><span>PDF, 112 páginas, 12 MB</span></a></li><li><a href="/wp-content/uploads/2023/06/ANUARIO-AJE-2022.pdf"><img src="/marca/anuario-2022.jpg" alt="Portada del anuario 2022" loading="lazy"><b>Anuario 2022</b><span>PDF, 98 páginas, 26 MB</span></a></li><li><a href="/wp-content/uploads/2025/10/ANUARIO-AJE-2021_es.pdf"><img src="/marca/anuario-2021.jpg" alt="Portada del anuario 2021" loading="lazy"><b>Anuario 2021</b><span>PDF, 52 páginas, 3 MB</span></a></li><li><a href="/wp-content/uploads/2021/10/ANUARIO-AJE-2020-web.pdf"><img src="/marca/anuario-2020.jpg" alt="Portada del anuario 2020" loading="lazy"><b>Anuario 2020</b><span>PDF, 44 páginas, 9 MB</span></a></li><li><a href="/wp-content/uploads/2021/10/ANUARIO-AJE-2019-web.pdf"><img src="/marca/anuario-2019.jpg" alt="Portada del anuario 2019" loading="lazy"><b>Anuario 2019</b><span>PDF, 32 páginas, 5 MB</span></a></li></ul>
 
-### Datos de la publicación
-
-Serie: Anuario de la Academia Joven de España  
-Editor: Academia Joven de España  
-Depósito legal: M-17284-2021  
-ISSN (publicación impresa): 2792-2995  
-ISSN (publicación en línea): 2792-3002  
-Lugar de edición: Madrid
+<p class="ficha-pub">Serie Anuario de la Academia Joven de España. Editor: Academia Joven de España, Madrid. Depósito legal M-17284-2021. ISSN 2792-2995 (impreso) y 2792-3002 (en línea).</p>
 
 ## Informes
 
-<details class="tema" id="estado-actual-de-desarrollos-de-vacunas-contra-covid-19"><summary>Estado actual de desarrollos de vacunas contra COVID-19</summary>
+Informes sobre la COVID-19 publicados entre mayo de 2020 y julio de 2021. Reflejan lo que se sabía en cada fecha.
 
-<!--entrada 726-->
-
-</details>
-
-<details class="tema" id="viabilidad-del-sars-cov-2-en-distintas-condiciones-meteorologicas-superficies-fluidos-y-transmision-entre-animales"><summary>Viabilidad del SARS-CoV-2 en distintas condiciones meteorológicas, superficies, fluidos y transmisión entre animales</summary>
-
-<!--entrada 765-->
-
-</details>
-
-<details class="tema" id="suficiencia-sanitaria-y-covid-19"><summary>Suficiencia sanitaria y COVID-19</summary>
-
-<!--entrada 566-->
-
-</details>
+<ul class="docs">
+<li id="estado-actual-de-desarrollos-de-vacunas-contra-covid-19"><a href="/wp-content/uploads/2021/11/Informe_vacunas_AJE_26_Julio_2021.pdf">Estado actual de desarrollos de vacunas contra COVID-19</a><p>Seguimiento de las vacunas en desarrollo. Última edición: 26 de julio de 2021.</p><small>PDF, 17 páginas, 750 KB</small><details class="ediciones"><summary>26 ediciones anteriores</summary><p class="anio">2021</p><ul class="fechas"><li><a href="/wp-content/uploads/2021/10/Informe_vacunas_AJE_19_Mayo_2021.pdf">19 de mayo<span class="oculto"> de 2021</span></a></li><li><a href="/wp-content/uploads/2021/04/Informe_vacunas_AJE_19_Abril_2021.pdf">19 de abril<span class="oculto"> de 2021</span></a></li><li><a href="/wp-content/uploads/2021/03/Informe_vacunas_AJE_15_Marzo_2021.pdf">15 de marzo<span class="oculto"> de 2021</span></a></li><li><a href="/wp-content/uploads/2021/02/Informe_vacunas_AJE_15_Febrero_2021.pdf">15 de febrero<span class="oculto"> de 2021</span></a></li><li><a href="/wp-content/uploads/2021/01/Informe_vacunas_AJE_20_enero_2021.pdf">20 de enero<span class="oculto"> de 2021</span></a></li></ul><p class="anio">2020</p><ul class="fechas"><li><a href="/wp-content/uploads/2020/12/Informe_vacunas_AJE_15_Diciembre_2020.pdf">15 de diciembre<span class="oculto"> de 2020</span></a></li><li><a href="/wp-content/uploads/2020/11/Informe_vacunas_AJE_30_Noviembre_2020.pdf">30 de noviembre<span class="oculto"> de 2020</span></a></li><li><a href="/wp-content/uploads/2020/11/Informe_vacunas_AJE_16_Noviembre_2020.pdf">16 de noviembre<span class="oculto"> de 2020</span></a></li><li><a href="/wp-content/uploads/2020/11/Informe_vacunas_AJE_2_Noviembre_2020.pdf">2 de noviembre<span class="oculto"> de 2020</span></a></li><li><a href="/wp-content/uploads/2020/10/Informe_vacunas_AJE_13_Octubre_2020.pdf">13 de octubre<span class="oculto"> de 2020</span></a></li><li><a href="/wp-content/uploads/2020/09/Informe_vacunas_AJE_28_Septiembre_2020.pdf">28 de septiembre<span class="oculto"> de 2020</span></a></li><li><a href="/wp-content/uploads/2020/09/Informe_vacunas_AJE_14_Septiembre_2020.pdf">14 de septiembre<span class="oculto"> de 2020</span></a></li><li><a href="/wp-content/uploads/2020/09/Informe_vacunas_AJE_1_Septiembre_2020.pdf">1 de septiembre<span class="oculto"> de 2020</span></a></li><li><a href="/wp-content/uploads/2020/08/Informe_vacunas_AJE_17_Agosto_2020.pdf">17 de agosto<span class="oculto"> de 2020</span></a></li><li><a href="/wp-content/uploads/2020/07/Informe_vacunas_AJE_27_Julio_2020.pdf">27 de julio<span class="oculto"> de 2020</span></a></li><li><a href="/wp-content/uploads/2020/07/Informe_vacunas_AJE_20_Julio_2020.pdf">20 de julio<span class="oculto"> de 2020</span></a></li><li><a href="/wp-content/uploads/2020/07/Informe_vacunas_AJE_13_Julio_2020.pdf">13 de julio<span class="oculto"> de 2020</span></a></li><li><a href="/wp-content/uploads/2020/07/Informe_vacunas_AJE_6_Julio_2020.pdf">6 de julio<span class="oculto"> de 2020</span></a></li><li><a href="/wp-content/uploads/2020/06/Informe_vacunas_AJE_30_Junio_2020.pdf">30 de junio<span class="oculto"> de 2020</span></a></li><li><a href="/wp-content/uploads/2020/06/Informe_vacunas_AJE_22_Junio_2020.pdf">22 de junio<span class="oculto"> de 2020</span></a></li><li><a href="/wp-content/uploads/2020/06/Informe_vacunas_AJE_15_Junio_2020.pdf">15 de junio<span class="oculto"> de 2020</span></a></li><li><a href="/wp-content/uploads/2020/06/Informe_vacunas_AJE_8_Junio_2020.pdf">8 de junio<span class="oculto"> de 2020</span></a></li><li><a href="/wp-content/uploads/2020/06/Informe_vacunas_AJE_1_Junio_2020.pdf">1 de junio<span class="oculto"> de 2020</span></a></li><li><a href="/wp-content/uploads/2020/05/Informe_vacunas_AJE_25_Mayo_2020.pdf">25 de mayo<span class="oculto"> de 2020</span></a></li><li><a href="/wp-content/uploads/2020/05/Informe_vacunas_AJE_18_Mayo_2020.pdf">18 de mayo<span class="oculto"> de 2020</span></a></li><li><a href="/wp-content/uploads/2020/05/Informe_vacunas_AJE_11_Mayo.pdf">11 de mayo<span class="oculto"> de 2020</span></a></li></ul><img src="/wp-content/uploads/2020/05/Informe1-700x287.png" alt="Tabla de ensayos clínicos de vacunas de uno de los informes" loading="lazy"></details></li>
+<li id="viabilidad-del-sars-cov-2-en-distintas-condiciones-meteorologicas-superficies-fluidos-y-transmision-entre-animales"><a href="/wp-content/uploads/2020/06/Viabilidad-del-SARS-CoV-2_29-junio.pdf">Viabilidad del SARS-CoV-2</a><p>En distintas condiciones meteorológicas, superficies y fluidos, y transmisión entre animales. Última edición: 29 de junio de 2020.</p><small>PDF, 28 páginas, 460 KB</small><details class="ediciones"><summary>2 ediciones anteriores</summary><p class="anio">2020</p><ul class="fechas"><li><a href="/wp-content/uploads/2020/06/Viabilidad-del-SARS-CoV-2_5-junio.pdf">5 de junio<span class="oculto"> de 2020</span></a></li><li><a href="/wp-content/uploads/2020/05/informe-viabilidad-SARS-coV-2.pdf">20 de mayo<span class="oculto"> de 2020</span></a></li></ul><img src="/wp-content/uploads/2020/05/ViabilidadSARS-Cov2.png" alt="Esquema de las estimaciones utilizadas en el informe" loading="lazy"></details></li>
+<li id="suficiencia-sanitaria-y-covid-19"><a href="http://www.datasciencelab.es/research/projects/covid19/reports/covid19-report.html">Suficiencia sanitaria y COVID-19</a><p>Indicador diario de la capacidad del sistema de salud para responder a los contagios. En colaboración con los grupos <a href="http://www.datasciencelab.es/research/projects/">DSLAB</a> y <a href="http://methaodos.org/">methaodos.org</a> de la Universidad Rey Juan Carlos.</p><small>Página web en datasciencelab.es</small><details class="ediciones"><summary>Qué mide el indicador</summary><p>Mide la capacidad que tiene el sistema de salud para dar respuesta a las necesidades derivadas de un creciente número de contagios en un escenario de pandemia. Permite resumir en un solo dato diario la suficiencia del sistema sanitario para encarar la epidemia.</p><img src="/wp-content/uploads/2020/12/IS_DSLAB-700x773.png" alt="Gráficas del indicador de suficiencia sanitaria" loading="lazy"></details></li>
+</ul>

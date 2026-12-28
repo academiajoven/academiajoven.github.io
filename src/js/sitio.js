@@ -52,7 +52,7 @@ document.querySelectorAll('[data-tandas]').forEach(ul => {
 });
 
 // Abre el desplegable al que apunta la dirección
-const abrir = () => { const d = location.hash && document.getElementById(decodeURIComponent(location.hash.slice(1))); if (d && d.tagName === 'DETAILS') { d.open = true; d.scrollIntoView(); } };
+const abrir = () => { const d = location.hash && document.getElementById(decodeURIComponent(location.hash.slice(1))); if (d && (d.tagName === 'DETAILS' || d.closest('.docs'))) { if (d.tagName === 'DETAILS') d.open = true; d.scrollIntoView(); } };
 addEventListener('hashchange', abrir); abrir();
 
 // Vídeos y contenidos externos: se cargan al pulsar
