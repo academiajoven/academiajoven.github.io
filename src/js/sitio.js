@@ -8,3 +8,14 @@ document.addEventListener('keydown', e => e.key === 'Escape' && cerrar());
 document.getElementById('idioma').addEventListener('change', e => {
   if (e.target.value) location.href = 'https://translate.google.com/translate?sl=es&tl=' + e.target.value + '&u=' + encodeURIComponent(location.href);
 });
+
+// Portada: cada visita muestra a académicos distintos en la red
+const lista = document.getElementById('academicos');
+if (lista) {
+  const a = JSON.parse(lista.textContent);
+  document.querySelectorAll('.nodo').forEach(n => {
+    const [url, nombre, foto] = a.splice(Math.floor(Math.random() * a.length), 1)[0];
+    n.setAttribute('href', url); n.setAttribute('aria-label', nombre);
+    n.querySelector('title').textContent = nombre; n.querySelector('image').setAttribute('href', foto);
+  });
+}

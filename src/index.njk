@@ -1,42 +1,37 @@
 ---
 permalink: /
+nodos: [[205, 205, 64], [430, 140, 54], [105, 400, 52], [340, 395, 68], [545, 330, 50]]
 ---
 {% extends "base.njk" %}
 {% block cuerpo %}
-<section class="portada">
-  <div class="portada-texto"><h1>Somos la Academia Joven de España</h1><p>{{ sitio.descripcion }}</p>
-  <a class="boton claro" href="/conocenos/">Conoce la Academia</a></div>
-  <img src="/wp-content/uploads/2024/11/IMG_20221027_165209-scaled.jpg" alt="Medallas y diplomas de la Academia preparados para una toma de posesión">
-</section>
+<section class="portada"><div class="ancho">
+  <div><h1>Somos la Academia Joven de España</h1>
+  <p>{{ sitio.descripcion }}</p>
+  <p><a class="enlace" href="/academicos/">Conoce a las {{ collections.entradas | cuantos("academicos-academicos") }} académicas y académicos de número</a></p></div>
+  <svg class="red" viewBox="0 0 640 560" role="group" aria-label="Académicas y académicos de número"><defs><clipPath id="n0"><circle cx="205" cy="205" r="64"/></clipPath><clipPath id="n1"><circle cx="430" cy="140" r="54"/></clipPath><clipPath id="n2"><circle cx="105" cy="400" r="52"/></clipPath><clipPath id="n3"><circle cx="340" cy="395" r="68"/></clipPath><clipPath id="n4"><circle cx="545" cy="330" r="50"/></clipPath></defs><line class="g" x1="300" y1="85" x2="520" y2="215"/><line class="g" x1="300" y1="85" x2="225" y2="320"/><line class="g" x1="225" y1="320" x2="45" y2="260"/><line class="g" x1="225" y1="320" x2="180" y2="520"/><line class="g" x1="455" y1="440" x2="520" y2="215"/><line class="g" x1="455" y1="440" x2="290" y2="540"/><line class="g" x1="520" y1="215" x2="610" y2="130"/><line class="g" x1="180" y1="520" x2="150" y2="640"/><line class="g" x1="455" y1="440" x2="610" y2="620"/><line class="g" x1="45" y1="260" x2="-80" y2="230"/><line class="g" x1="610" y1="130" x2="760" y2="160"/><line class="g" x1="300" y1="85" x2="250" y2="-60"/><circle class="g" cx="300" cy="85" r="13"/><circle class="g" cx="520" cy="215" r="15"/><circle class="g" cx="225" cy="320" r="12"/><circle class="g" cx="455" cy="440" r="16"/><circle class="g" cx="180" cy="520" r="14"/><circle class="g" cx="45" cy="260" r="12"/><circle class="g" cx="610" cy="130" r="11"/><circle class="g" cx="290" cy="540" r="11"/><line class="o" x1="205" y1="205" x2="430" y2="140"/><line class="o" x1="205" y1="205" x2="105" y2="400"/><line class="o" x1="205" y1="205" x2="340" y2="395"/><line class="o" x1="430" y1="140" x2="340" y2="395"/><line class="o" x1="430" y1="140" x2="545" y2="330"/><line class="o" x1="105" y1="400" x2="340" y2="395"/><line class="o" x1="340" y1="395" x2="545" y2="330"/><line class="o" x1="205" y1="205" x2="40" y2="90"/><line class="o" x1="430" y1="140" x2="640" y2="20"/><line class="o" x1="545" y1="330" x2="760" y2="390"/><line class="o" x1="340" y1="395" x2="430" y2="640"/><line class="o" x1="105" y1="400" x2="-60" y2="520"/><line class="o" x1="205" y1="205" x2="330" y2="-60"/><circle class="g" cx="40" cy="90" r="13" style="fill:#ffe16a"/><circle class="g" cx="-60" cy="520" r="14" style="fill:#ffe16a"/><circle class="g" cx="640" cy="20" r="12" style="fill:#ffe16a"/><circle class="g" cx="-80" cy="230" r="10" style="fill:#7fa3dc"/>{% for e in collections.academicos %}{% if loop.index <= 5 %}{% set n = nodos[loop.index0] %}<a class="nodo" href="{{ e.url }}" aria-label="{{ e.data.title }}"><title>{{ e.data.title }}</title><circle cx="{{ n[0] }}" cy="{{ n[1] }}" r="{{ n[2] }}" fill="#fff"/><image href="{{ e.data.imagen }}" x="{{ n[0]-n[2] }}" y="{{ n[1]-n[2] }}" width="{{ n[2]*2 }}" height="{{ n[2]*2 }}" preserveAspectRatio="xMidYMin slice" clip-path="url(#n{{ loop.index0 }})"/><circle class="a" cx="{{ n[0] }}" cy="{{ n[1] }}" r="{{ n[2] }}"/></a>{% endif %}{% endfor %}</svg>
+</div></section>
+<script type="application/json" id="academicos">[{% for e in collections.academicos %}{{ [e.url, e.data.title, e.data.imagen] | dump | safe }}{% if not loop.last %},{% endif %}{% endfor %}]</script>
 <section class="convocatoria"><div class="ancho">
-  <div><h2>Convocatoria 2027: 10 plazas de académicas y académicos de número</h2><p>Candidaturas del 15 de noviembre de 2026 al 28 de febrero de 2027.</p></div>
+  <div><h2>Convocatoria 2027: diez plazas de número</h2><p>Puedes presentar tu candidatura hasta el 28 de febrero de 2027.</p></div>
   <a class="boton" href="/academicos/convocatorias/convocatoria-2027-apertura-de-convocatoria-en-noviembre-de-2026/">Ver la convocatoria</a>
 </div></section>
-<div class="ancho">
-  <section class="bloque">
-    <div class="titulo-fila"><h2>Próximos eventos</h2><a href="/actividades/proximos-eventos/">Ver la agenda</a></div>
-    <ol class="agenda">{% for e in collections.agenda %}{% if loop.index <= 3 %}<li><a href="{{ e.url }}"><time datetime="{{ e.data.evento }}"><b>{{ e.data.evento | dia }}</b>{{ e.data.evento | mes }}</time><span class="t">{{ e.data.title }}</span><span class="s">{{ e.data.lugar }}</span></a></li>{% endif %}{% endfor %}</ol>
-  </section>
-  <section class="bloque">
-    <div class="titulo-fila"><h2>Actualidad</h2><a href="/noticias/">Todas las noticias</a></div>
-    <div class="actualidad">{% for e in collections.ultimas %}{% if loop.index <= 4 %}<a href="{{ e | destino }}" class="{% if loop.first %}principal{% endif %}"><img src="{{ e.data.imagen }}" alt=""><span><span class="t">{{ e.data.title }}</span><time class="s" datetime="{{ e.date | iso }}">{{ e.date | fecha }}</time></span></a>{% endif %}{% endfor %}</div>
-  </section>
+<div class="ancho bloque doble">
+  <section class="titulares"><div class="titulo-fila"><h2>Noticias</h2><a href="/noticias/">Todas las noticias</a></div>
+  {% for e in collections.ultimas %}{% if loop.index <= 4 %}<a href="{{ e | destino }}"><img src="{{ e.data.imagen }}" alt=""><span><span class="t">{{ e.data.title }}</span><time class="s" datetime="{{ e.date | iso }}">{{ e.date | fecha }}</time></span></a>{% endif %}{% endfor %}</section>
+  <section><div class="titulo-fila"><h2>Agenda</h2><a href="/actividades/proximos-eventos/">Ver todo</a></div>
+  <ol class="agenda">{% for e in collections.agenda %}{% if loop.index <= 5 %}<li><a href="{{ e.url }}"><time datetime="{{ e.data.evento }}">{{ e.data.evento | dia }} de {{ e.data.evento | mes }}</time><span class="t">{{ e.data.title }}</span><span class="s">{{ e.data.lugar }}</span></a></li>{% endif %}{% endfor %}</ol></section>
 </div>
-<section class="cifras"><dl class="ancho">
-  <div><dt>académicas y académicos de número</dt><dd>{{ collections.entradas | cuantos("academicos-academicos") }}</dd></div>
-  <div><dt>correspondientes</dt><dd>{{ collections.entradas | cuantos("academicos-correspondientes") }}</dd></div>
-  <div><dt>grupos de trabajo</dt><dd>{{ collections.entradas | cuantos("grupos-trabajo") }}</dd></div>
-  <div><dt>historias en Yo Académica</dt><dd>{{ collections.entradas | cuantos("yo-academica") }}</dd></div>
-</dl></section>
+<section class="yo"><div class="ancho"><div class="titulo-fila"><h2>Yo Académica</h2><a href="/actividades/yo-academica/">Leer las {{ collections.entradas | cuantos("yo-academica") }} historias</a></div>
+  <ul>{% for e in collections.yoacademica %}<li><a href="{{ e | destino }}"><img src="{{ e.data.imagen }}" alt=""><span class="t">{{ e.data.title }}</span></a></li>{% endfor %}</ul></div></section>
 <div class="ancho">
-  <section class="bloque"><h2>Recursos</h2>
-    <ul class="recursos">
-      <li><a href="/carrerainvestigadora/"><b>Carrera investigadora</b><span>Vídeos de los cursos para diseñar tu trayectoria, desde el doctorado hasta liderar un equipo.</span></a></li>
-      <li><a href="/programas/mentor-aje/buzon-de-la-academia-joven-de-espana/"><b>La Academia responde</b><span>Consultas sobre financiación, estabilización y desarrollo profesional.</span></a></li>
-      <li><a href="/rincones-cientificos-2/"><b>Rincones científicos</b><span>Experimentos y materiales para centros de primaria y secundaria.</span></a></li>
-    </ul></section>
-  <section class="bloque"><h2>Instituciones</h2>
-  <p>Academia asociada al Instituto de España y miembro de ALLEA, del ISC y del IAP.</p>
+  <section class="bloque"><h2>Qué puedes encontrar aquí</h2>
+  <dl class="publicos">
+    <dt>Si investigas</dt><dd><a href="/carrerainvestigadora/">Curso de carrera investigadora</a><a href="/nuestrasercs/">Ayudas ERC</a><a href="/programas/mentor-aje/programa-de-mentoraje/">Mentoraje</a><a href="/programas/mentor-aje/buzon-de-la-academia-joven-de-espana/">Pregunta a la Academia</a></dd>
+    <dt>Si das clase</dt><dd><a href="/rincones-cientificos-2/">Rincones científicos</a><a href="/programas/programa-de-visitas-a-centros-educativos/">Visitas a centros educativos</a></dd>
+    <dt>Si representas a una entidad</dt><dd><a href="/colabora-con-la-ajde/">Patrocina la Academia</a><a href="/informes/">Informes</a><a href="/anuario/">Anuarios</a></dd>
+  </dl></section>
+  <section class="bloque"><h2>Con quién trabajamos</h2>
+  <p>Estamos asociados al Instituto de España y pertenecemos a ALLEA, al ISC y al IAP.</p>
   <ul class="logos"><li><a href="https://institutodeespana.es/"><img src="/wp-content/uploads/2025/07/Diapositiva3.jpg" alt="Instituto de España"></a></li><li><a href="https://council.science/"><img src="/wp-content/uploads/2025/07/Diapositiva2.jpg" alt="International Science Council"></a></li><li><a href="https://allea.org/"><img src="/wp-content/uploads/2025/07/Diapositiva4.jpg" alt="ALLEA"></a></li><li><a href="https://www.interacademies.org/"><img src="/wp-content/uploads/2025/07/Diapositiva1.jpg" alt="InterAcademy Partnership"></a></li></ul></section>
 </div>
 {% endblock %}

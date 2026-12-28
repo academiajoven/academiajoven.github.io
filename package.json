@@ -9,7 +9,7 @@
   },
   "dependencies": {
     "@11ty/eleventy": "^3.2.0",
-    "@fontsource/eb-garamond": "^6.0.1",
+    "@fontsource/jost": "^6.0.0",
     "@fontsource/open-sans": "^6.0.1",
     "cheerio": "^1.2.0",
     "gray-matter": "^4.0.3",

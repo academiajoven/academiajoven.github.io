@@ -4,8 +4,10 @@ export default function (cfg) {
   const md = new MarkdownIt({ html: true, linkify: false }).disable('code');
   cfg.setLibrary('md', md);
   cfg.addFilter('markdown', s => md.render(s || ''));
-  cfg.addPassthroughCopy({ 'src/css': 'css', 'src/js': 'js', 'src/wp-content': 'wp-content', 'node_modules/@fontsource/open-sans/files/open-sans-latin-{400,600,700}-normal.woff2': 'fuentes', 'node_modules/@fontsource/eb-garamond/files/eb-garamond-latin-500-normal.woff2': 'fuentes/eb-garamond-latin-500-normal.woff2' });
+  cfg.addPassthroughCopy({ 'src/css': 'css', 'src/js': 'js', 'src/wp-content': 'wp-content', 'node_modules/@fontsource/open-sans/files/open-sans-latin-{400,600,700}-normal.woff2': 'fuentes', 'node_modules/@fontsource/jost/files/jost-latin-{500,600}-normal.woff2': 'fuentes', 'src/marca': 'marca' });
   cfg.addCollection('agenda', c => c.getFilteredByGlob('src/entradas/**/*.md').filter(e => e.data.evento && new Date(e.data.evento + 'T23:59:59Z') >= new Date()).sort((a, b) => a.data.evento.localeCompare(b.data.evento)));
+  cfg.addCollection('academicos', c => c.getFilteredByGlob('src/entradas/**/*.md').filter(e => (e.data.categorias || []).includes('academicos-academicos') && e.data.imagen).sort((a, b) => a.data.title.localeCompare(b.data.title, 'es')));
+  cfg.addCollection('yoacademica', c => c.getFilteredByGlob('src/entradas/**/*.md').filter(e => (e.data.categorias || []).includes('yo-academica')).sort((a, b) => b.date - a.date).slice(0, 4));
   cfg.addFilter('dia', d => +d.slice(8, 10));
   cfg.addFilter('mes', d => new Intl.DateTimeFormat('es-ES', { month: 'long', timeZone: 'UTC' }).format(new Date(d)));
   cfg.addFilter('cuantos', (es, cat) => es.filter(e => (e.data.categorias || []).includes(cat)).length);
