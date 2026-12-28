@@ -1,4 +1,5 @@
 ---
+corto: 'La Voz de Galicia entrevista a Manuel Souto por su ingreso en la Academia'
 title: >-
   El nuevo académico Manuel Souto fue entrevistado por el diario La Voz de
   Galicia con motivo de su reciente nombramiento como miembro de la Academia

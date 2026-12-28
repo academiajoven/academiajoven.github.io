@@ -13,7 +13,7 @@ extracto: >-
 permalink: /actividades/yo-academica/maria-isabel-jimenez-martinez/
 ---
 
-![](/wp-content/uploads/2025/12/204.-Maria-Isabel-Jimenez-Martinez.jpg)
+![Retrato de María Isabel Jiménez Martínez](/wp-content/uploads/2025/12/204.-Maria-Isabel-Jimenez-Martinez.jpg)
 
 Desde que tengo uso de razón, me recuerdo escuchando historias. Adoraba las tardes con mi abuela, quien, mientras hacía punto, se inventaba cuentos fascinantes que siempre terminaban en el castillo de su pueblo, o los veranos calurosos en Extremadura, rodeada de muebles de otras épocas y de fotos de gente de mi familia con historias de guerra y bailes, de cunetas y cosechas, que se convertían en mi cabeza en los ingredientes de fábulas asombrosas. Las narraciones pronto se acompañaron de libros que llevaba a todos lados y terminaba rápido para contárselos a mis primas o a mis hermanos.  
 

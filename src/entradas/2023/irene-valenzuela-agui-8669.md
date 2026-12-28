@@ -13,7 +13,7 @@ extracto: >-
 permalink: /actividades/yo-academica/irene-valenzuela-agui/
 ---
 
-![](/wp-content/uploads/2023/03/YoAcademica-IreneValenzuela-700x392.png)
+![Retrato de Irene Valenzuela Agüí](/wp-content/uploads/2023/03/YoAcademica-IreneValenzuela-700x392.png)
 
 Nací hace 34 años en Madrid. Siempre he sido una persona curiosa. De pequeña, me encantaba aprender cosas nuevas. En mi familia, me hice famosa por repetir constantemente la frase «es que yo quiero aprender», cada vez que algo no me salía o me insinuaban que era demasiado pequeña como para llevarlo a cabo. Me gustaba la música, el teatro, leer libros y las actividades al aire libre. Pero sobre todo, me apasionaba mirar al cielo y ver las estrellas por la noche. Había algo en la inmensidad del cielo que me relajaba profundamente, pues hacía que todos mis preocupaciones pareciesen pequeñas e insignificantes en comparación. Y me maravillaba tratar de entender la dinámica de esos astros gigantes que brillaban a cientos de años luz de nosotros; tan lejos que la luz que nos llega no es de hecho más que un vestigio del pasado que lleva miles de años recorriendo el espacio antes de llegar a nuestros ojos.  
   

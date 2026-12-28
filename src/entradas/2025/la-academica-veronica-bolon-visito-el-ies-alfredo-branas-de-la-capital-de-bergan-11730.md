@@ -1,4 +1,5 @@
 ---
+corto: 'Verónica Bolón visita el IES Alfredo Brañas como experta en IA'
 title: >-
   La académica Verónica Bolón visitó el IES Alfredo Brañas de la capital de
   Bergantiños (A Coruña) como experta en IA. Noticia publicada por el diario La

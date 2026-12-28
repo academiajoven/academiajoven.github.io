@@ -18,4 +18,4 @@ Este encuentro reunió a profesionales, investigadores y especialistas para refl
 
 Con esta colaboración, la Academia Joven de España reafirma su compromiso con el impulso de actividades que favorecen el diálogo interdisciplinar, la transferencia del conocimiento y la conexión entre la investigación y la sociedad.
 
-![](/wp-content/uploads/2026/04/6.png)
+![Imagen de CONGRESO DE PSICOLOGÍA, INNOVACIÓN TECNOLÓGICA Y EMPRENDIMIENTO](/wp-content/uploads/2026/04/6.png)

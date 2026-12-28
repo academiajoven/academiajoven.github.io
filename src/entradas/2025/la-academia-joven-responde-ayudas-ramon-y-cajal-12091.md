@@ -14,4 +14,4 @@ Los miembros de la Academia Joven receptores de una ayuda Ramón y Cajal se cone
 
 ## [FORMULARIO DE INSCRIPCIÓN](https://docs.google.com/forms/d/e/1FAIpQLSdQX-hOJObXPYppbIzPUiP5eHNziXhv29OsPY59PFC9K8WEJA/viewform?usp=header)
 
-![](/wp-content/uploads/2025/03/Imagen-de-WhatsApp-2025-10-09-a-las-12.41.32_391f0b9a-700x350.jpg)
+![Imagen de La Academia Joven responde: Ayudas Ramón y Cajal](/wp-content/uploads/2025/03/Imagen-de-WhatsApp-2025-10-09-a-las-12.41.32_391f0b9a-700x350.jpg)

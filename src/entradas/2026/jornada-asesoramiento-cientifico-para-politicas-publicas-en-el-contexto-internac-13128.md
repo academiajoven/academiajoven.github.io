@@ -11,7 +11,7 @@ permalink: >-
   /eventos-2026/jornada-asesoramiento-cientifico-para-politicas-publicas-en-el-contexto-internacional-ajde-onac-fecyt/
 ---
 
-![](/wp-content/uploads/2026/01/1-1-700x350.jpg)
+![Imagen de Scientific Advice for Public Policies in the International Context Workshop](/wp-content/uploads/2026/01/1-1-700x350.jpg)
 
 **AJdE-ONAC-FECYT**
 
@@ -39,4 +39,4 @@ The event will be streamed live on YouTube:
 
 Certificates of attendance will only be issued to those who have registered. If you are interested in receiving a certificate, please send an email to **[info@academiajoven.es](mailto:info@academiajoven.es)**, and we will send you another link to access the platform that tracks attendance.
 
-![](/wp-content/uploads/2026/01/Workshop-Scientific-Advice-for-Public-Policies-in-the-International-Context-4-700x933.jpg)
+![Imagen de Scientific Advice for Public Policies in the International Context Workshop](/wp-content/uploads/2026/01/Workshop-Scientific-Advice-for-Public-Policies-in-the-International-Context-4-700x933.jpg)

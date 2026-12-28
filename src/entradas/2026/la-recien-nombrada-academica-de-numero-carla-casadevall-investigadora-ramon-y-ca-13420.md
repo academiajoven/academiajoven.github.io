@@ -1,4 +1,5 @@
 ---
+corto: 'Carla Casadevall se incorpora a la Academia en la promoción de 2026'
 title: >-
   La recién nombrada académica de número Carla Casadevall, investigadora Ramón y
   Cajal de la Universitat Rovira i Virgili especializada en fotosíntesis

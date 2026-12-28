@@ -1,4 +1,5 @@
 ---
+area: vida
 title: Carlos Anerillas Aljama
 date: 2026-07-13T16:35:32.000Z
 categorias:

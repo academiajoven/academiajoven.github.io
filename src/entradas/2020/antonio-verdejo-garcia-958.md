@@ -1,4 +1,5 @@
 ---
+area: vida
 title: Antonio Verdejo García
 date: 2020-07-08T15:42:49.000Z
 categorias:

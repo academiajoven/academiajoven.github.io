@@ -1,4 +1,5 @@
 ---
+corto: 'Jonatan Ruiz explica en RTVE los beneficios del deporte vespertino en personas con obesidad'
 title: >-
   El académico Jonatan Ruiz Ruiz, fue entrevistado por RTVE con la noticia sobre
   el estudio que revela que el deporte vespertino mejora el metabolismo de la

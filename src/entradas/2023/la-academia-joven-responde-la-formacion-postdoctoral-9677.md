@@ -12,7 +12,7 @@ extracto: >-
 permalink: /eventos-2024/la-academia-joven-responde-la-formacion-postdoctoral/
 ---
 
-![](/wp-content/uploads/2023/11/La-Academia-Joven-responde-700x350.png)
+![Imagen de La Academia Joven responde: La Formación Postdoctoral](/wp-content/uploads/2023/11/La-Academia-Joven-responde-700x350.png)
 
 La Academia Joven de España celebrará una reunión abierta en la que nuestras Académicas y Académicos responderán a personal de investigación en su etapa postdoctoral sobre todas aquellas dudas o inquietudes que tienen a la hora de tomar decisiones sobre el futuro desarrollo de su carrera investigadora.
 

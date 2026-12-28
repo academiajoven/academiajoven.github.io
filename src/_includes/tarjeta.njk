@@ -1,6 +1,6 @@
-{% macro tarjeta(e, estilo) %}<li data-nombre="{{ e.data.title }}"><a href="{{ e | destino }}">
+{% macro tarjeta(e, estilo) %}<li data-nombre="{{ e.data.title }}"{% if e.data.area %} data-area="{{ e.data.area }}"{% endif %}><a href="{{ e | destino }}"{% if e.data.corto %} title="{{ e.data.title }}"{% endif %}>
 {% if estilo != "lista" %}{% if e.data.imagen %}<img src="{{ e.data.imagen }}" alt="" loading="lazy">{% else %}<span class="sin-imagen"></span>{% endif %}{% endif %}
 {% if e.data.evento %}<time class="ev" datetime="{{ e.data.evento }}">{{ e.data.evento | dia }} de {{ e.data.evento | mes }}</time>{% endif %}
-<span class="t">{{ e.data.title }}</span>
+<span class="t">{{ e.data.corto or e.data.title }}</span>
 {% if e.data.evento %}<span class="s">{{ e.data.lugar }}</span>{% elif estilo == "personas" %}{% if ("junta-de-gobierno" in e.data.categorias) or ("administracion" in e.data.categorias) %}<span class="s">{{ e.data.extracto | replace(" de la Academia Joven de España.", "") }}</span>{% endif %}{% elif e.data.categorias | conFecha %}<time class="s" datetime="{{ e.date | iso }}">{{ e.date | fecha }}</time>{% endif %}
-</a></li>{% endmacro %}
+</a>{% if e.data.inscripcion and (e | futuro) %}<a class="inscribirse" href="{{ e.data.inscripcion }}">Inscribirse<span class="oculto"> en {{ e.data.title }}</span></a>{% endif %}</li>{% endmacro %}

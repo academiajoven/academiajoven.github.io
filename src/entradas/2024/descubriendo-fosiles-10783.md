@@ -46,6 +46,6 @@ Para niños más pequeños, como los de 4 a 6 años, la actividad puede centrars
 Para niños mayores, de 7 a 10 años, puedes introducir una discusión más detallada sobre lo que significa ser un paleontólogo y cómo los fósiles proporcionan información sobre la vida pasada. También puedes agregar una capa adicional de complejidad al enterrar los fósiles en diferentes capas de la «tierra» para simular la estratigrafía.  
 En general, es importante adaptar la actividad según la edad y nivel de comprensión de los niños, permitiéndoles explorar y aprender de manera divertida y educativa.
 
-![](/wp-content/uploads/2024/08/5-Descubrir-Fosiles-700x495.jpg)
+![Imagen de Descubriendo fósiles](/wp-content/uploads/2024/08/5-Descubrir-Fosiles-700x495.jpg)
 
-![](/wp-content/uploads/2025/03/5-Descubrir-Fosiles-2-700x495.jpg)
+![Imagen de Descubriendo fósiles](/wp-content/uploads/2025/03/5-Descubrir-Fosiles-2-700x495.jpg)

@@ -1,4 +1,5 @@
 ---
+area: fisicas
 title: Carla Casadevall Serrano
 date: 2026-07-13T16:35:26.000Z
 categorias:

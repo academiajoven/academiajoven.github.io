@@ -64,4 +64,4 @@ _Clausura_
 Prof. Dr. **Javier García Martínez  
 **Presidente de la Academia Joven de España
 
-![](/wp-content/uploads/2022/08/4318-094-700x467.jpg)
+![Imagen de Solemne sesión de imposición de medallas e insignias: 15 de junio de 2022](/wp-content/uploads/2022/08/4318-094-700x467.jpg)

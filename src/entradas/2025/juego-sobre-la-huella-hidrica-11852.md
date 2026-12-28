@@ -29,6 +29,6 @@ El material del juego está en inglés, y se puede descargar en los siguientes e
 
 Enlace de interés: https://www.waterfootprint.org/resources-explained/school-resources/
 
-![](/wp-content/uploads/2025/03/17-Precio-del-agua-de-la-comida-700x495.jpg)
+![Imagen de Juego sobre la huella hídrica](/wp-content/uploads/2025/03/17-Precio-del-agua-de-la-comida-700x495.jpg)
 
-![](/wp-content/uploads/2025/03/17-Precio-del-agua-de-la-comida-2-700x495.jpg)
+![Imagen de Juego sobre la huella hídrica](/wp-content/uploads/2025/03/17-Precio-del-agua-de-la-comida-2-700x495.jpg)

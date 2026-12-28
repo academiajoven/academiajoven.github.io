@@ -1,4 +1,5 @@
 ---
+corto: 'Javier García representa a la Academia en la VII Reunión de Diplomacia Científica'
 title: >-
   Javier García asiste en representación de la Academia a la VII Reunión de
   Diplomacia Científica, Tecnológica y de Innovación Española y de la Red de

@@ -1,4 +1,5 @@
 ---
+corto: 'César de la Fuente firma una iniciativa por el uso responsable del diseño de proteínas con IA'
 title: >-
   El académico César de la Fuente uno de los científicos que firma la iniciativa
   para que el diseño de proteínas con herramientas de aprendizaje profundo, no

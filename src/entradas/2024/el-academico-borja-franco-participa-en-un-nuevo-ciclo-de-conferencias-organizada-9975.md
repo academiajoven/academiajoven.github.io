@@ -1,4 +1,5 @@
 ---
+corto: 'Borja Franco participa en un ciclo de la Real Academia de Bellas Artes de San Carlos'
 title: >-
   El académico Borja Franco participa en un nuevo ciclo de conferencias
   organizadas por la Real Academia de Bellas Artes de San Carlos y Ámbito

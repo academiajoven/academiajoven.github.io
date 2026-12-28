@@ -1,4 +1,5 @@
 ---
+corto: 'Aragón TV entrevista a Óscar Lucía, presidente de la Academia'
 title: >-
   Óscar Lucía, presidente de la AJdE, fue entrevistado en Aragón TV, como
   experto investigador del Instituto Universitario de Investigación en

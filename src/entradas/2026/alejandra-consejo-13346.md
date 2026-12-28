@@ -1,4 +1,5 @@
 ---
+area: vida
 title: Alejandra Consejo
 date: 2026-07-13T16:37:21.000Z
 categorias:

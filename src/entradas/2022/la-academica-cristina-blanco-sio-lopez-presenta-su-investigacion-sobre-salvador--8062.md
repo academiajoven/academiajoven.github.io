@@ -1,4 +1,5 @@
 ---
+corto: 'Cristina Blanco Sío-López presenta en Turín su investigación sobre Salvador de Madariaga'
 title: >-
   La académica Cristina Blanco Sío-López presenta su investigación sobre
   Salvador de Madariaga, Integración Europea y Libre Circulación en el Collegio

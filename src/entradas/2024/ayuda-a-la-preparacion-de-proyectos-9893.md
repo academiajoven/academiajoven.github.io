@@ -16,4 +16,4 @@ Este grupo de trabajo centra sus esfuerzos en ayudar a todo el personal investig
 
 Actividad destacada: 
 
-[![](/wp-content/uploads/2024/01/GT.-ERC.jpg)](https://youtu.be/LtKmpGt3_10)
+[![Imagen de Ayuda a la preparación de proyectos](/wp-content/uploads/2024/01/GT.-ERC.jpg)](https://youtu.be/LtKmpGt3_10)

@@ -1,4 +1,5 @@
 ---
+corto: 'El País recoge el hallazgo de Edgard Camarós: una operación de cáncer hace 4.000 años'
 title: >-
   El académico Edgard Camarós protagonizó un artículo en el periódico El País
   gracias a su descubrimiento de una operación de cáncer hace 4.000 años en el

@@ -1,4 +1,5 @@
 ---
+corto: 'La Verdad entrevista a María Cuartero, directora de UCAM-SENS'
 title: >-
   La académica María Cuartero fue entrevistada por el diario La Verdad como
   directora del centro de investigación UCAM-SENS, siendo una referente en el

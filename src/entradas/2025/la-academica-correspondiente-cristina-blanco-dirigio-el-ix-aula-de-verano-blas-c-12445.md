@@ -1,4 +1,5 @@
 ---
+corto: 'Cristina Blanco Sío-López dirige el IX Aula de Verano «Blas Cabrera» de la UIMP'
 title: >-
   La académica correspondiente Cristina Blanco dirigió el IX Aula de Verano
   «Blas Cabrera» de la Universidad Internacional Menéndez Pelayo, que contó con

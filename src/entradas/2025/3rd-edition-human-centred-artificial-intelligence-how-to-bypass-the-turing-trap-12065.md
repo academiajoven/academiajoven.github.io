@@ -30,4 +30,4 @@ El curso tendrá una duración de dos días y no solo se dirige a informáticos,
 
 ## [Más información e inscripción](https://eventos.urjc.es/130026/detail/cv-01-3rd-edition-human-centred-artificial-intelligence-how-to-bypass-the-turing-trap.html)
 
-![](/wp-content/uploads/2025/05/Diapositiva1-1-700x933.jpg)
+![Imagen de 3rd Edition Human-centred Artificial Intelligence: How to bypass the Turing Trap?](/wp-content/uploads/2025/05/Diapositiva1-1-700x933.jpg)

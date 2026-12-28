@@ -22,4 +22,4 @@ La Academia Joven de España organiza un Workshop centrado en las ayudas ERC Pro
 
 Inscripción cerrada.
 
-![](/wp-content/uploads/2025/03/Proof-of-Concept-700x350.jpg)
+![Imagen de ERC Workshop: Proof of Concept](/wp-content/uploads/2025/03/Proof-of-Concept-700x350.jpg)

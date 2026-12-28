@@ -1,4 +1,5 @@
 ---
+corto: 'Iria da Cunha, en «Mujeres referentes del siglo XXI» por su software arText'
 title: >-
   La académica Iria da Cunha como creadora del software «arText». Se publica su
   historia dentro de la nueva edición 2023 «Mujeres referentes del siglo XXI»

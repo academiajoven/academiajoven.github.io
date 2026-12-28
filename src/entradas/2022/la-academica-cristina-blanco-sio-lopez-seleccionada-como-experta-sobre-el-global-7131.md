@@ -1,4 +1,5 @@
 ---
+corto: 'Cristina Blanco Sío-López, experta de Naciones Unidas sobre el Pacto Mundial para la Migración'
 title: >-
   La académica Cristina Blanco Sío-López seleccionada como Experta sobre el
   ‘Global Compact for Migration’ para la United Nations Network on Migration

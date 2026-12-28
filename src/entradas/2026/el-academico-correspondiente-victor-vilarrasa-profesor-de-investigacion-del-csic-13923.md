@@ -1,4 +1,5 @@
 ---
+corto: 'Víctor Vilarrasa explica el potencial de la energía geotérmica'
 title: >-
   El académico correspondiente Víctor Vilarrasa, profesor de Investigación del
   CSIC en el Instituto Mediterráneo de Estudios Avanzados (IMEDEA), explica en

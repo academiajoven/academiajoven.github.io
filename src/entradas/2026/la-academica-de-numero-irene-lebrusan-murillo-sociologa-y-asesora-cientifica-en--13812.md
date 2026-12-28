@@ -1,4 +1,5 @@
 ---
+corto: 'Irene Lebrusán reflexiona sobre longevidad, soledad no deseada y edadismo'
 title: >-
   La académica de número Irene Lebrusán Murillo, socióloga y asesora científica
   en el Ministerio de Derechos Sociales, Consumo y Agenda 2030, reflexiona en

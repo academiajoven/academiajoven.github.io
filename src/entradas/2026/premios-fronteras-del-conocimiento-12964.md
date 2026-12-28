@@ -16,4 +16,4 @@ El 19 de junio, el Presidente de la Academia Joven, Óscar Lucía Gil, y el acad
 
 Estos galardones internacionales reconocen investigaciones y creaciones culturales sobresalientes en ocho categorías clave, actuando como una antesala de los Premios Nobel.  Su objetivo es reconocer y estimular la investigación y creación cultural de excelencia, con gran impacto por su originalidad y significado, ampliando las fronteras del conocimiento.
 
-![](/wp-content/uploads/2026/01/Imagen15.jpg)
+![Imagen de PREMIOS FRONTERAS DEL CONOCIMIENTO](/wp-content/uploads/2026/01/Imagen15.jpg)

@@ -1,4 +1,5 @@
 ---
+corto: 'Última Hora entrevista a Víctor Vilarrasa tras recibir el Premio Nacional de Investigación'
 title: >-
   El académico correspondiente Víctor Vilarrasa fue entrevistado por el diario
   digital Última Hora tras recibir el Premio Nacional de Investigación para

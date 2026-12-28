@@ -1,4 +1,5 @@
 ---
+corto: 'Iria da Cunha presenta arText en catalán'
 title: >-
   La académica Iria da Cunha, directora del proyecto ArText, el sistema de
   redacción asistida de textos especializados y en lenguaje claro desarrollado

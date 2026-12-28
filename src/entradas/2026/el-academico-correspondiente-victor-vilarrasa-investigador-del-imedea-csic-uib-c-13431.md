@@ -1,4 +1,5 @@
 ---
+corto: 'Víctor Vilarrasa copreside en Palma un simposio internacional sobre geoenergías'
 title: >-
   El académico correspondiente Víctor Vilarrasa, investigador del IMEDEA
   (CSIC-UIB), copresidió en Palma el simposio internacional Workshop on the

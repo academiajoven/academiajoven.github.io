@@ -1,4 +1,5 @@
 ---
+corto: 'Conferencia de Cristina Blanco Sío-López sobre derechos de movilidad científica'
 title: >-
   Conferencia de Cristina Blanco Sío-López sobre Derechos de Movilidad
   Científica para el proyecto Jean Monnet – Erasmus+ ‘Freedom of Research as EU

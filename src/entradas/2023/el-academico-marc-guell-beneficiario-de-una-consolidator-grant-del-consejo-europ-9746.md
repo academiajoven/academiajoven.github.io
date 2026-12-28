@@ -1,4 +1,5 @@
 ---
+corto: 'Marc Güell recibe una Consolidator Grant para estudiar la escritura génica basada en ARN'
 title: >-
   El académico Marc Güell beneficiario de una Consolidator Grant del Consejo
   Europeo de Investigación, para el estudio de la escritura génica basada en ARN

@@ -23,4 +23,4 @@ La Academia Joven de España organiza un Workshop centrado en las Synergy Grant.
 
 El plazo de inscripción cerrado.
 
-![](/wp-content/uploads/2025/03/Imagen-de-WhatsApp-2025-03-25-a-las-10.13.44_e8872935-700x350.jpg)
+![Imagen de ERC Workshop: Synergy Grant](/wp-content/uploads/2025/03/Imagen-de-WhatsApp-2025-03-25-a-las-10.13.44_e8872935-700x350.jpg)

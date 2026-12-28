@@ -13,7 +13,7 @@ extracto: >-
 permalink: /actividades/yo-academica/maria-escudero-escribano-2/
 ---
 
-![](/wp-content/uploads/2023/11/15-Maria-Escudero-700x394.png)
+![Retrato de María Escudero Escribano](/wp-content/uploads/2023/11/15-Maria-Escudero-700x394.png)
 
 Nací en Cáceres en 1983. De pequeña era una niña muy curiosa. Con dos años, disfrutaba haciendo puzles y, ya en el colegio, me encantaban las asignaturas de ciencias. Me gustaban mucho las matemáticas y lo que más me divertía era resolver problemas. También me encantaba pintar. Mis padres se dieron cuenta de mi pasión por las ciencias desde muy pequeña, y siempre lo potenciaron y me apoyaron. En los últimos años de colegio, descubrí la química, que me parecía fascinante. Cuando tenía que decidir qué estudiar en la Universidad, me llamaban la atención muchas carreras científicas y, finalmente, decidí estudiar ingeniería química en la Universidad de Extremadura.
 

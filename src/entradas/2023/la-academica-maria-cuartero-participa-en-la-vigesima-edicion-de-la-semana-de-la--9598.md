@@ -1,4 +1,5 @@
 ---
+corto: 'María Cuartero participa en la Semana de la Ciencia y la Tecnología de la UCAM'
 title: >-
   La académica María Cuartero participa en la vigésima edición de la Semana de
   la Ciencia y la Tecnología, en la que el Vicerrectorado de Investigación de la

@@ -1,4 +1,5 @@
 ---
+area: fisicas
 title: Katherine Villa Gómez
 date: 2023-07-28T14:00:00.000Z
 categorias:

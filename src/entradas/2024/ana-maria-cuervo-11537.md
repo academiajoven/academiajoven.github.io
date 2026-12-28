@@ -13,7 +13,7 @@ extracto: >-
 permalink: /actividades/yo-academica/ana-maria-cuervo/
 ---
 
-![](/wp-content/uploads/2024/12/8.jpg)
+![Retrato de Ana María Cuervo](/wp-content/uploads/2024/12/8.jpg)
 
 **Ana Maria Cuervo** ocupa la catedra Robert y Renee Belfer para el estudio de las enfermedades neurodegenerativas en el Albert Einstein College of Medicine en Nueva York, donde es profesora distinguida de biología Molecular del Desarrollo y de Medicina y co-directora del Centro de Estudios sobre el Envejecimiento. Ana Maria estudió medicina en la Universidad de Valencia y en 1994 defendió su tesis doctoral en biología celular y molecular. Realizo investigaciones postdoctorales en Tufts Unversity hasta finales del 2001 cuando estableció su propio grupo de investigación en Einstein. Su grupo continúa estudiando los mecanismos de limpieza y reciclado celular y el efecto que su pérdida de función con la edad tiene en el envejecimiento y enfermedades relacionadas tales como la enfermedad de Parkinson, Alzheimer y enfermedades metabólicas.
 

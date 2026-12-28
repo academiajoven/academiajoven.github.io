@@ -1,4 +1,5 @@
 ---
+area: fisicas
 title: Ana María Díez Pascual
 date: 2020-07-01T15:44:35.000Z
 categorias:

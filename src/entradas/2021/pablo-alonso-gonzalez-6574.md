@@ -1,4 +1,5 @@
 ---
+area: sociales
 title: Pablo Alonso González
 date: 2021-07-15T17:00:00.000Z
 categorias:

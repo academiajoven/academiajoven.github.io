@@ -7,6 +7,7 @@ import Turndown from 'turndown';
 import { tables } from 'turndown-plugin-gfm';
 import matter from 'gray-matter';
 
+if (!process.env.SOBRESCRIBIR) { console.error('La migración ya está hecha. Importar de nuevo borraría los cambios hechos aquí. Si de verdad quieres hacerlo, usa SOBRESCRIBIR=1.'); process.exit(1); }
 const SITIO = 'https://academiajoven.es';
 const WP = (process.env.WP_URL || SITIO).replace(/\/$/, '');
 const RAIZ = path.resolve('src');

@@ -1,4 +1,5 @@
 ---
+corto: 'Carlos Tornero explica en la SER el hallazgo de una punta de flecha de hace 4.000 años'
 title: >-
   El académico Carlos Tornero explica, en un episodio del pódcast El tren de la
   Historia de la Cadena SER, por qué es tan relevante el hallazgo de una punta

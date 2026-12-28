@@ -17,4 +17,4 @@ El 25 de junio la Vicepresidenta de la Academia Joven, Guiomar Niso, acudió a l
 
  Esta encuesta, que cumple ya la décimo segunda edición, es realizada por la Fundación cada dos años y profundiza en el conocimiento de las actitudes y comportamientos de la población residente en España con respecto a la ciencia y la tecnología. Ofrece una visión única de cómo ha ido evolucionando la percepción que tiene la ciudadanía española sobre la ciencia.
 
-![](/wp-content/uploads/2026/01/Imagen16.jpg)
+![Imagen de PRESENTACIÓN DE LA ENCUESTA DE PERCEPCIÓN SOCIAL DE LA CIENCIA DEL FECYT](/wp-content/uploads/2026/01/Imagen16.jpg)

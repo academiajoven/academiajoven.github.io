@@ -1,4 +1,5 @@
 ---
+area: fisicas
 title: Óscar Lucía Gil
 date: 2022-07-13T15:45:02.000Z
 categorias:

@@ -1,4 +1,5 @@
 ---
+corto: 'María Cuartero habla en Onda Regional de Murcia sobre sensores innovadores'
 title: >-
   La académica María Cuartero destaca el papel actual de la ciencia en el
   desarrollo de sensores innovadores. Fue entrevistada en la radio Onda Regional

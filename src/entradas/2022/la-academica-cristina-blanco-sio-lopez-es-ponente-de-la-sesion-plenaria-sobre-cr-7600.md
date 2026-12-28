@@ -1,4 +1,5 @@
 ---
+corto: 'Cristina Blanco Sío-López, ponente en la conferencia de jóvenes científicos de la GYA en Fukuoka'
 title: >-
   La académica Cristina Blanco Sío-López es ponente de la Sesión Plenaria sobre
   ‘Creatividad’ de la GYA’s International Conference of Young Scientists 2022 en

@@ -1,4 +1,5 @@
 ---
+corto: 'Javier M. Moguerza expone la gestión por procesos de la Academia en el aniversario de AEC Seis Sigma'
 title: >-
   El académico correspondiente Javier M. Moguerza participa como panelista en
   una mesa de debate en el 20 aniversario AEC Seis Sigma, poniendo como ejemplo

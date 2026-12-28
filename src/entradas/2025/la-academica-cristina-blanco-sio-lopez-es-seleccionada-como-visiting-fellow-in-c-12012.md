@@ -1,4 +1,5 @@
 ---
+corto: 'Cristina Blanco Sío-López, Visiting Fellow en Cambridge Digital Humanities'
 title: >-
   La Académica Cristina Blanco Sío-López es seleccionada como Visiting Fellow in
   Contemporary History en Cambridge Digital Humanities (CDH)La Académica ha sido

@@ -14,7 +14,7 @@ El 29 de septiembre de 9:30 a 11:30 horas se celebrará el IV Workshop: Crafting
 
 **Programa del evento**
 
-![](/wp-content/uploads/2023/09/Tarjeton-ERC_StG__-1-700x667.jpg)
+![Imagen de IV Workshop: Crafting a Winning ERC-StG Proposal](/wp-content/uploads/2023/09/Tarjeton-ERC_StG__-1-700x667.jpg)
 
 <iframe src="https://www.youtube-nocookie.com/embed/LtKmpGt3_10?feature=oembed" title="Crafting a Winning ERC-CoG Proposal" loading="lazy" allowfullscreen=""></iframe>
 

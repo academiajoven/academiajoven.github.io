@@ -1,4 +1,5 @@
 ---
+corto: 'Daniel García González estudia cómo la acidosis altera el transporte de las células'
 title: >-
   El académico secretario Daniel García González participa en una investigación
   de la Universidad Carlos III de Madrid que descubre cómo la acidosis altera el

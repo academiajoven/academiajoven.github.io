@@ -37,6 +37,6 @@ permalink: /cc-sociales-y-humanidades/descubriendo-la-arqueologia/
 7.  Clasificación. Cuando finalicen la excavación deberán clasificar los materiales en función de los niveles en los que han aparecido y deberán tratar de descifrar cuáles son más antiguos y cuáles más modernos y de qué época podrían ser.
 8.  Discusión científica: tras la actividad podemos hacer un trabajo grupal para que entre todos se vea cómo es el trabajo de los arqueólogos y cómo a través de esta disciplina se intenta reconstruir el pasado.
 
-![](/wp-content/uploads/2025/04/Descubriendo-la-Arqueologia-700x495.jpg)
+![Imagen de Descubriendo la Arqueología](/wp-content/uploads/2025/04/Descubriendo-la-Arqueologia-700x495.jpg)
 
-![](/wp-content/uploads/2025/04/Descubriendo-la-Arqueologia-2-700x495.jpg)
+![Imagen de Descubriendo la Arqueología](/wp-content/uploads/2025/04/Descubriendo-la-Arqueologia-2-700x495.jpg)

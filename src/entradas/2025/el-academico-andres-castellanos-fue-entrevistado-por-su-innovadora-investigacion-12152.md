@@ -1,4 +1,5 @@
 ---
+corto: 'Andrés Castellanos explica en el Diario de León su electrónica ultraflexible'
 title: >-
   El académico Andrés Castellanos fue entrevistado por su innovadora
   investigación en el desarrollo de electrónica ultraflexible, diseñada para

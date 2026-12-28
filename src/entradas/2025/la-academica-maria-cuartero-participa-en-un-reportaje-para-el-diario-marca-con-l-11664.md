@@ -1,4 +1,5 @@
 ---
+corto: 'María Cuartero explica en Marca cómo los sensores influirán en el deporte de 2050'
 title: >-
   La académica María Cuartero participa en un reportaje para el diario Marca con
   la visión de futuro sobre como los sensores químicos acompañarán e

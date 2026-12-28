@@ -1,4 +1,5 @@
 ---
+corto: 'Idoia Murga recibe una Consolidator Grant para estudiar la historia de la danza española'
 title: >-
   La académica Idoia Murga beneficiaria de una Consolidator Grant del Consejo
   Europeo de Investigación, para el estudio de la historia de la danza española

@@ -1,4 +1,5 @@
 ---
+corto: 'Ana Ortega visibiliza en Cosmopolitan la investigación contra el cáncer'
 title: >-
   La académica Ana Ortega visibiliza la investigación contra el cáncer en
   Cosmopolitan con motivo del Día Internacional de la Mujer y la Niña en la

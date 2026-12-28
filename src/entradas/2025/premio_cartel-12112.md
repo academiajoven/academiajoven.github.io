@@ -17,7 +17,7 @@ permalink: /sin-categoria/premio_cartel/
 
 La Academia Joven de España, con motivo de la celebración de la V Jornada de la Academia Joven de España, convoca un concurso para seleccionar el cartel anunciador de dicho evento. La Academia Joven se caracteriza por ser una corporación de carácter multidisciplinar que aúna todas las ramas del conocimiento; por eso este año ha considerado oportuno añadir un apartado artístico, a través del diseño de este cartel, a un evento científico.
 
-Puedes saber más sobre la Academia Joven de España y sus objetivos [aquí](/conocenos/).
+Puedes saber más sobre la Academia Joven de España y sus objetivos [aquí](/historia/#fines).
 
 ## **BASES del concurso**
 
@@ -76,11 +76,11 @@ La Jornada concluirá con una mesa redonda que abordará el futuro de la ciencia
 
 Carteles de los tres últimos eventos:
 
-![](/wp-content/uploads/2025/05/2023-1-scaled.jpg)
+![Imagen de CONVOCATORIA DE UN PREMIO PARA LA CREACIÓN DE UN CARTEL PARA LA V JORNADA DE LA ACADEMIA JOVEN DE ESPAÑA](/wp-content/uploads/2025/05/2023-1-scaled.jpg)
 
-![](/wp-content/uploads/2025/05/2024-1-scaled.jpg)
+![Imagen de CONVOCATORIA DE UN PREMIO PARA LA CREACIÓN DE UN CARTEL PARA LA V JORNADA DE LA ACADEMIA JOVEN DE ESPAÑA](/wp-content/uploads/2025/05/2024-1-scaled.jpg)
 
-![](/wp-content/uploads/2025/05/2022.jpeg-1.jpg)
+![Imagen de CONVOCATORIA DE UN PREMIO PARA LA CREACIÓN DE UN CARTEL PARA LA V JORNADA DE LA ACADEMIA JOVEN DE ESPAÑA](/wp-content/uploads/2025/05/2022.jpeg-1.jpg)
 
 Y en los siguientes enlaces podéis encontrar información sobre todas las Jornadas:
 
@@ -123,4 +123,4 @@ La participación en este concurso implica la aceptación de las bases y la conf
 
 ## [BASES PARA DESCARGAR](/wp-content/uploads/2025/05/Bases-Premio-descargar.pdf)
 
-![](/wp-content/uploads/2025/05/Banner-cartel-700x350.jpg)
+![Imagen de CONVOCATORIA DE UN PREMIO PARA LA CREACIÓN DE UN CARTEL PARA LA V JORNADA DE LA ACADEMIA JOVEN DE ESPAÑA](/wp-content/uploads/2025/05/Banner-cartel-700x350.jpg)

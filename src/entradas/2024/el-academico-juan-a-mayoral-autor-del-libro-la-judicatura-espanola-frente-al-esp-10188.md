@@ -1,4 +1,5 @@
 ---
+corto: 'Juan A. Mayoral publica un libro sobre la judicatura española y el derecho de la UE'
 title: >-
   El académico Juan A. Mayoral autor del libro «La judicatura española frente al
   espejo de la Unión Europea. Un análisis socio-jurídico de la aplicación

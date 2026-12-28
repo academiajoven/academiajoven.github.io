@@ -1,4 +1,5 @@
 ---
+corto: 'Borja Franco participa en la reunión estratégica de la Young Academy of Europe'
 title: >-
   El académico Borja Franco Llopis participa en la reunión de la Young Academy
   of Europe’s (YAE), con la finalidad de consulta sobre los objetivos

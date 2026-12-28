@@ -1,4 +1,5 @@
 ---
+corto: 'Seis miembros de la Academia asisten al Encuentro Red Leonardo 2024'
 title: >-
   Los miembros de la Academia, Óscar Lucía, Iria da Cunha, Verónica Bolón,
   Andrés Castellanos, Katherine Villa y Borja Franco, asisten al Encuentro Red

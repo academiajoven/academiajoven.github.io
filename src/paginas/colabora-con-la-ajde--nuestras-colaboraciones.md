@@ -11,114 +11,13 @@ Tanto en nuestra web como en nuestro canal de YouTube se pueden consultar todas 
 
 ## [Relaciones Institucionales de la Academia Joven](/home/relaciones-institucionales/)
 
-[![Entidad colaboradora](/wp-content/uploads/2024/12/2048px-Logotipo_del_Instituto_Cervantes.svg_.png)](https://cervantes.org/es)
 
-[![Entidad colaboradora](/wp-content/uploads/2024/12/Sebbm__jpg.webp)](https://sebbm.es/)
 
-[![Entidad colaboradora](/wp-content/uploads/2024/12/mqdefault.jpg)](https://www.iata.csic.es/es)
-
-[![Entidad colaboradora](/wp-content/uploads/2024/12/falling-walls-lab_0.jpg)](https://falling-walls.com/)
-
-[![Entidad colaboradora](/wp-content/uploads/2024/12/logo-raicex-300x90-1.png)](https://raicex.org/)
-
-[![Entidad colaboradora](/wp-content/uploads/2024/12/Universidad-Europea-Miguel-de-Cervantes.png)](https://www.uemc.es/?utm_source=adwords&utm_medium=ppc&utm_term=universidadeuropeamigueldecervantes&utm_campaign=Branding+UEMC&hsa_src=g&hsa_acc=7872577436&hsa_ver=3&hsa_ad=344916480939&hsa_cam=1643494937&hsa_grp=66843659270&hsa_net=adwords&hsa_mt=p&hsa_kw=universidadeuropeamigueldecervantes&hsa_tgt=kwd-389610582652&gad_source=1&gclid=Cj0KCQiAu8W6BhC-ARIsACEQoDDmus-j8-aXdlEasUMlU8oEyZkNclbT6j6JyGcq3y9vZDGQIHtAupkaAnntEALw_wcB)
-
-[![Entidad colaboradora](/wp-content/uploads/2024/12/logo-verde-horizontal-jpg.jpg)](https://www.ucam.edu/)
-
-[![Entidad colaboradora](/wp-content/uploads/2024/12/logo-AMIT.png)](https://amit-es.org/)
-
-[![Entidad colaboradora](/wp-content/uploads/2024/12/logo2.png)](https://www.ifth.es/)
-
-[![Entidad colaboradora](/wp-content/uploads/2024/12/images-3.png)](https://maldita.es/)
-
-[![Entidad colaboradora](/wp-content/uploads/2024/12/images-2.png)](https://www.ranm.es/)
-
-[![Entidad colaboradora](/wp-content/uploads/2024/12/images-1.png)](https://www.ieee.org/)
-
-[![Entidad colaboradora](/wp-content/uploads/2024/12/COIT_.png)](https://www.coit.es/)
-
-[![Entidad colaboradora](/wp-content/uploads/2024/12/662a49c521ab7.webp)](https://www.muyinteresante.com/fundacion/)
-
-[![Entidad colaboradora](/wp-content/uploads/2026/06/Logo-El-Lago.jpg)](https://www.educa2.madrid.org/web/centro.ies.ellago.madrid)
-
-[![Entidad colaboradora](/wp-content/uploads/2026/01/Imagen9.png)](/wp-content/uploads/2026/01/Imagen9.png)
-
-[![Entidad colaboradora](/wp-content/uploads/2026/06/Diapositiva2-1.jpg)](https://i3a.unizar.es/es/catedras-unizar-i3a/catedra-enia-en-inteligencia-artificial-y-sostenibilidad)
-
-[![Entidad colaboradora](/wp-content/uploads/2026/06/Diapositiva1.jpg)](https://www.bsh-group.com/es/es/innovacion/catedrabsh-uz/)
-
-[![Entidad colaboradora](/wp-content/uploads/2026/06/logo_uz-scaled.png)](https://www.unizar.es/)
-
-[![Entidad colaboradora](/wp-content/uploads/2026/06/logo-xunta-web.jpg)](http://gain.xunta.gal/artigos/380/programa+oportunius)
-
-[![Entidad colaboradora](/wp-content/uploads/2026/01/logo-araid.png)](https://www.araid.es/)
-
-[![Entidad colaboradora](/wp-content/uploads/2025/08/Diapositiva3.jpg)](https://webific.ific.uv.es/web/)
-
-[![Entidad colaboradora](/wp-content/uploads/2025/08/Diapositiva2.jpg)](https://www.icmol.es/)
-
-[![Entidad colaboradora](/wp-content/uploads/2025/08/Diapositiva1.jpg)](https://www.iata.csic.es/es)
-
-[![Entidad colaboradora](/wp-content/uploads/2025/05/Diapositiva1.jpg)](https://catedrasamcananotec.unizar.es/)
-
-[![Entidad colaboradora](/wp-content/uploads/2025/05/Diapositiva2.jpg)](https://www.bsh-group.com/es/innovacion/catedrabsh-uz)
-
-[![Entidad colaboradora](/wp-content/uploads/2025/03/Diapositiva6.jpg)](https://www.nebrija.com/)
-
-[![Entidad colaboradora](/wp-content/uploads/2025/03/Diapositiva5.jpg)](https://www.unizar.es/)
-
-[![Entidad colaboradora](/wp-content/uploads/2025/03/Diapositiva3.jpg)](https://i3a.unizar.es/es)
-
-[![Entidad colaboradora](/wp-content/uploads/2025/03/Diapositiva1.jpg)](https://www.uc3m.es/inicio)
-
-[![Entidad colaboradora](/wp-content/uploads/2025/03/Presentacion1.jpg)](http://gain.xunta.gal/?locale=es_ES)
-
-[![Entidad colaboradora](/wp-content/uploads/2025/01/logo_i3a-vectorizado.png)](https://i3a.unizar.es/es)
-
-[![Entidad colaboradora](/wp-content/uploads/2025/01/AMIT.jpg)](/wp-content/uploads/2025/01/AMIT.jpg)
-
-[![Entidad colaboradora](/wp-content/uploads/2024/12/usc.png)](https://www.usc.gal/es)
-
-[![Entidad colaboradora](/wp-content/uploads/2024/12/URJC_logo.svg_.png)](https://www.urjc.es/)
+<ul class="logos tarj"><li><a href="https://cervantes.org/es"><img src="/wp-content/uploads/2024/12/2048px-Logotipo_del_Instituto_Cervantes.svg_.png" alt="Instituto Cervantes" loading="lazy"></a></li><li><a href="https://sebbm.es/"><img src="/wp-content/uploads/2024/12/Sebbm__jpg.webp" alt="SEBBM" loading="lazy"></a></li><li><a href="https://www.iata.csic.es/es"><img src="/wp-content/uploads/2024/12/mqdefault.jpg" alt="IATA, CSIC" loading="lazy"></a></li><li><a href="https://falling-walls.com/"><img src="/wp-content/uploads/2024/12/falling-walls-lab_0.jpg" alt="Falling Walls" loading="lazy"></a></li><li><a href="https://raicex.org/"><img src="/wp-content/uploads/2024/12/logo-raicex-300x90-1.png" alt="RAICEX" loading="lazy"></a></li><li><a href="https://www.uemc.es/?utm_source=adwords&amp;utm_medium=ppc&amp;utm_term=universidadeuropeamigueldecervantes&amp;utm_campaign=Branding+UEMC&amp;hsa_src=g&amp;hsa_acc=7872577436&amp;hsa_ver=3&amp;hsa_ad=344916480939&amp;hsa_cam=1643494937&amp;hsa_grp=66843659270&amp;hsa_net=adwords&amp;hsa_mt=p&amp;hsa_kw=universidadeuropeamigueldecervantes&amp;hsa_tgt=kwd-389610582652&amp;gad_source=1&amp;gclid=Cj0KCQiAu8W6BhC-ARIsACEQoDDmus-j8-aXdlEasUMlU8oEyZkNclbT6j6JyGcq3y9vZDGQIHtAupkaAnntEALw_wcB"><img src="/wp-content/uploads/2024/12/Universidad-Europea-Miguel-de-Cervantes.png" alt="Universidad Europea Miguel de Cervantes" loading="lazy"></a></li><li><a href="https://www.ucam.edu/"><img src="/wp-content/uploads/2024/12/logo-verde-horizontal-jpg.jpg" alt="UCAM" loading="lazy"></a></li><li><a href="https://amit-es.org/"><img src="/wp-content/uploads/2024/12/logo-AMIT.png" alt="AMIT" loading="lazy"></a></li><li><a href="https://www.ifth.es/"><img src="/wp-content/uploads/2024/12/logo2.png" alt="ifth.es" loading="lazy"></a></li><li><a href="https://maldita.es/"><img src="/wp-content/uploads/2024/12/images-3.png" alt="Fundación Maldita.es" loading="lazy"></a></li><li><a href="https://www.ranm.es/"><img src="/wp-content/uploads/2024/12/images-2.png" alt="Real Academia Nacional de Medicina" loading="lazy"></a></li><li><a href="https://www.ieee.org/"><img src="/wp-content/uploads/2024/12/images-1.png" alt="IEEE" loading="lazy"></a></li><li><a href="https://www.coit.es/"><img src="/wp-content/uploads/2024/12/COIT_.png" alt="Colegio Oficial de Ingenieros de Telecomunicación" loading="lazy"></a></li><li><a href="https://www.muyinteresante.com/fundacion/"><img src="/wp-content/uploads/2024/12/662a49c521ab7.webp" alt="Muy Interesante" loading="lazy"></a></li><li><a href="https://www.educa2.madrid.org/web/centro.ies.ellago.madrid"><img src="/wp-content/uploads/2026/06/Logo-El-Lago.jpg" alt="Centro educativo El Lago" loading="lazy"></a></li><li><a href="/wp-content/uploads/2026/01/Imagen9.png"><img src="/wp-content/uploads/2026/01/Imagen9.png" alt="ANECA" loading="lazy"></a></li><li><a href="https://i3a.unizar.es/es/catedras-unizar-i3a/catedra-enia-en-inteligencia-artificial-y-sostenibilidad"><img src="/wp-content/uploads/2026/06/Diapositiva2-1.jpg" alt="Cátedra ENIA en Inteligencia Artificial y Sostenibilidad" loading="lazy"></a></li><li><a href="https://www.bsh-group.com/es/es/innovacion/catedrabsh-uz/"><img src="/wp-content/uploads/2026/06/Diapositiva1.jpg" alt="Cátedra BSH, Universidad de Zaragoza" loading="lazy"></a></li><li><a href="https://www.unizar.es/"><img src="/wp-content/uploads/2026/06/logo_uz-scaled.png" alt="Universidad de Zaragoza" loading="lazy"></a></li><li><a href="http://gain.xunta.gal/artigos/380/programa+oportunius"><img src="/wp-content/uploads/2026/06/logo-xunta-web.jpg" alt="Xunta de Galicia, Axencia Galega de Innovación" loading="lazy"></a></li><li><a href="https://www.araid.es/"><img src="/wp-content/uploads/2026/01/logo-araid.png" alt="ARAID" loading="lazy"></a></li><li><a href="https://webific.ific.uv.es/web/"><img src="/wp-content/uploads/2025/08/Diapositiva3.jpg" alt="Instituto de Física Corpuscular (IFIC)" loading="lazy"></a></li><li><a href="https://www.icmol.es/"><img src="/wp-content/uploads/2025/08/Diapositiva2.jpg" alt="Instituto de Ciencia Molecular (ICMol)" loading="lazy"></a></li><li><a href="https://www.iata.csic.es/es"><img src="/wp-content/uploads/2025/08/Diapositiva1.jpg" alt="IATA, CSIC" loading="lazy"></a></li><li><a href="https://catedrasamcananotec.unizar.es/"><img src="/wp-content/uploads/2025/05/Diapositiva1.jpg" alt="Cátedra SAMCA de Nanotecnología" loading="lazy"></a></li><li><a href="https://www.bsh-group.com/es/innovacion/catedrabsh-uz"><img src="/wp-content/uploads/2025/05/Diapositiva2.jpg" alt="Cátedra BSH, Universidad de Zaragoza" loading="lazy"></a></li><li><a href="https://www.nebrija.com/"><img src="/wp-content/uploads/2025/03/Diapositiva6.jpg" alt="Universidad Nebrija" loading="lazy"></a></li><li><a href="https://www.unizar.es/"><img src="/wp-content/uploads/2025/03/Diapositiva5.jpg" alt="Universidad de Zaragoza" loading="lazy"></a></li><li><a href="https://i3a.unizar.es/es"><img src="/wp-content/uploads/2025/03/Diapositiva3.jpg" alt="Instituto de Investigación en Ingeniería de Aragón (I3A)" loading="lazy"></a></li><li><a href="https://www.uc3m.es/inicio"><img src="/wp-content/uploads/2025/03/Diapositiva1.jpg" alt="Universidad Carlos III de Madrid" loading="lazy"></a></li><li><a href="http://gain.xunta.gal/?locale=es_ES"><img src="/wp-content/uploads/2025/03/Presentacion1.jpg" alt="Xunta de Galicia, Axencia Galega de Innovación" loading="lazy"></a></li><li><a href="https://i3a.unizar.es/es"><img src="/wp-content/uploads/2025/01/logo_i3a-vectorizado.png" alt="Instituto de Investigación en Ingeniería de Aragón (I3A)" loading="lazy"></a></li><li><a href="/wp-content/uploads/2025/01/AMIT.jpg"><img src="/wp-content/uploads/2025/01/AMIT.jpg" alt="AMIT" loading="lazy"></a></li><li><a href="https://www.usc.gal/es"><img src="/wp-content/uploads/2024/12/usc.png" alt="Universidade de Santiago de Compostela" loading="lazy"></a></li><li><a href="https://www.urjc.es/"><img src="/wp-content/uploads/2024/12/URJC_logo.svg_.png" alt="Universidad Rey Juan Carlos" loading="lazy"></a></li></ul>
 
 ## Amigos de la AJdE
 
-[![Entidad colaboradora](/wp-content/uploads/2024/12/maxresdefault.jpg)](https://ranf.com/)
 
-[![Entidad colaboradora](/wp-content/uploads/2024/12/1561556490_RAIcompleto_Color_OK_P_gina_1.jpg)](https://www.raing.es/)
 
-[![Entidad colaboradora](/wp-content/uploads/2024/12/Logo-Academia-50.png)](https://rac.es/)
+<ul class="logos tarj"><li><a href="https://ranf.com/"><img src="/wp-content/uploads/2024/12/maxresdefault.jpg" alt="Real Academia Nacional de Farmacia" loading="lazy"></a></li><li><a href="https://www.raing.es/"><img src="/wp-content/uploads/2024/12/1561556490_RAIcompleto_Color_OK_P_gina_1.jpg" alt="Real Academia de Ingeniería" loading="lazy"></a></li><li><a href="https://rac.es/"><img src="/wp-content/uploads/2024/12/Logo-Academia-50.png" alt="Real Academia de Ciencias" loading="lazy"></a></li><li><a href="https://www.csic.es/es"><img src="/wp-content/uploads/2024/12/6.Logotipo_del_CSIC.png" alt="CSIC" loading="lazy"></a></li><li><a href="https://www.cchs.csic.es/"><img src="/wp-content/uploads/2024/12/cchs-csic.png" alt="Centro de Ciencias Humanas y Sociales, CSIC" loading="lazy"></a></li><li><a href="https://www.residencia.csic.es/"><img src="/wp-content/uploads/2024/12/patronato_logo.jpg" alt="Residencia de Estudiantes" loading="lazy"></a></li><li><a href="https://www.urjc.es/"><img src="/wp-content/uploads/2024/12/URJC_logo.svg_.png" alt="Universidad Rey Juan Carlos" loading="lazy"></a></li><li><a href="https://www.uclm.es/"><img src="/wp-content/uploads/2024/12/logo_uclm_0.png" alt="Universidad de Castilla-La Mancha" loading="lazy"></a></li><li><a href="https://web.ub.edu/es/"><img src="/wp-content/uploads/2024/12/Logo_Universitat_de_Barcelona.png" alt="Universitat de Barcelona" loading="lazy"></a></li><li><a href="https://www.usc.gal/es"><img src="/wp-content/uploads/2024/12/usc.png" alt="Universidade de Santiago de Compostela" loading="lazy"></a></li><li><a href="https://www.ugr.es/"><img src="/wp-content/uploads/2024/12/7e368951-3daf-48d4-b6ca-9f68567166ec_facebook-aspect-ratio_default_0.jpg" alt="Universidad de Granada" loading="lazy"></a></li><li><a href="https://www.exteriores.gob.es/Embajadas/berlin/es/Paginas/index.aspx"><img src="/wp-content/uploads/2024/12/sHvLmgKs_400x400.png" alt="Ministerio de Asuntos Exteriores" loading="lazy"></a></li><li><a href="https://monodon.es/"><img src="/wp-content/uploads/2024/12/unnamed.jpg" alt="Monodon" loading="lazy"></a></li><li><a href="https://cerfa.de/"><img src="/wp-content/uploads/2024/12/images.png" alt="CERFA" loading="lazy"></a></li><li><a href="https://trbl-services.eu/"><img src="/wp-content/uploads/2024/12/Logo-TRBL-Services.png" alt="TRBL Services" loading="lazy"></a></li><li><a href="https://www.cdti.es/"><img src="/wp-content/uploads/2026/06/Diapositiva4.jpg" alt="CDTI" loading="lazy"></a></li><li><a href="https://www.fecyt.es/"><img src="/wp-content/uploads/2026/06/Diapositiva3.jpg" alt="FECYT" loading="lazy"></a></li><li><a href="https://www.onac.gob.es/Paginas/index.aspx"><img src="/wp-content/uploads/2026/06/Diapositiva2.jpg" alt="Oficina Nacional de Asesoramiento Científico" loading="lazy"></a></li><li><a href="https://www.unizar.es/"><img src="/wp-content/uploads/2026/06/logo_uz-scaled.png" alt="Universidad de Zaragoza" loading="lazy"></a></li><li><a href="https://www.uned.es/universidad/inicio/estudios/idiomas/servicios-estudiante/acceso-campus-y-cursos.html"><img src="/wp-content/uploads/2026/06/LogoUNED-1.jpg" alt="UNED" loading="lazy"></a></li></ul>
 
-[![Entidad colaboradora](/wp-content/uploads/2024/12/6.Logotipo_del_CSIC.png)](https://www.csic.es/es)
-
-[![Entidad colaboradora](/wp-content/uploads/2024/12/cchs-csic.png)](https://www.cchs.csic.es/)
-
-[![Entidad colaboradora](/wp-content/uploads/2024/12/patronato_logo.jpg)](https://www.residencia.csic.es/)
-
-[![Entidad colaboradora](/wp-content/uploads/2024/12/URJC_logo.svg_.png)](https://www.urjc.es/)
-
-[![Entidad colaboradora](/wp-content/uploads/2024/12/logo_uclm_0.png)](https://www.uclm.es/)
-
-[![Entidad colaboradora](/wp-content/uploads/2024/12/Logo_Universitat_de_Barcelona.png)](https://web.ub.edu/es/)
-
-[![Entidad colaboradora](/wp-content/uploads/2024/12/usc.png)](https://www.usc.gal/es)
-
-[![Entidad colaboradora](/wp-content/uploads/2024/12/7e368951-3daf-48d4-b6ca-9f68567166ec_facebook-aspect-ratio_default_0.jpg)](https://www.ugr.es/)
-
-[![Entidad colaboradora](/wp-content/uploads/2024/12/sHvLmgKs_400x400.png)](https://www.exteriores.gob.es/Embajadas/berlin/es/Paginas/index.aspx)
-
-[![Entidad colaboradora](/wp-content/uploads/2024/12/unnamed.jpg)](https://monodon.es/)
-
-[![Entidad colaboradora](/wp-content/uploads/2024/12/images.png)](https://cerfa.de/)
-
-[![Entidad colaboradora](/wp-content/uploads/2024/12/Logo-TRBL-Services.png)](https://trbl-services.eu/)
-
-[![Entidad colaboradora](/wp-content/uploads/2026/06/Diapositiva4.jpg)](https://www.cdti.es/)
-
-[![Entidad colaboradora](/wp-content/uploads/2026/06/Diapositiva3.jpg)](https://www.fecyt.es/)
-
-[![Entidad colaboradora](/wp-content/uploads/2026/06/Diapositiva2.jpg)](https://www.onac.gob.es/Paginas/index.aspx)
-
-[![Entidad colaboradora](/wp-content/uploads/2026/06/logo_uz-scaled.png)](https://www.unizar.es/)
-
-[![Entidad colaboradora](/wp-content/uploads/2026/06/LogoUNED-1.jpg)](https://www.uned.es/universidad/inicio/estudios/idiomas/servicios-estudiante/acceso-campus-y-cursos.html)

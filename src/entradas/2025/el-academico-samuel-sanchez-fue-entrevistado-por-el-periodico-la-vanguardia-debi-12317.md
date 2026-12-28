@@ -1,4 +1,5 @@
 ---
+corto: 'La Vanguardia entrevista a Samuel Sánchez sobre nanorrobots contra el cáncer de vejiga'
 title: >-
   El académico Samuel Sánchez fue entrevistado por el periódico La Vanguardia
   debido a su investigación con nanorobots para el tratamiento del cáncer de

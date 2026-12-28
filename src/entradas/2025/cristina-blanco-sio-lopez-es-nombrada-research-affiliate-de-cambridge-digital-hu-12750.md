@@ -1,4 +1,5 @@
 ---
+corto: 'Cristina Blanco Sío-López, Research Affiliate de Cambridge Digital Humanities'
 title: >-
   La académica correspondiente Cristina Blanco Sío-López es nombrada Research
   Affiliate de Cambridge Digital Humanities (CDH) en la University of

@@ -1,4 +1,5 @@
 ---
+corto: 'Javier García destaca en La Nación la importancia de emprender desde la ciencia'
 title: >-
   El académico correspondiente Javier García fue entrevistado en el diario La
   Nación, conversación en la que destaca la importancia de los emprendedores en

@@ -1,4 +1,5 @@
 ---
+corto: 'Javier García Martínez pide no separar empresa e investigación en El País'
 title: >-
   El presidente de la AJdE, Javier García Martínez destaca en una entrevista
   para el periódico El País la importancia de no separar el mundo entre empresa

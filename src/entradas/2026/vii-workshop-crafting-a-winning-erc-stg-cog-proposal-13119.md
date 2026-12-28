@@ -18,4 +18,4 @@ El 8 de julio a las 12:00 la Academia Joven de España celebrará su VII Worksho
 
 El enlace para la conexión al evento se enviará el día antes.
 
-![](/wp-content/uploads/2026/01/7ERC-workshop-3-700x990.jpg)
+![Imagen de VII Workshop: Crafting a Winning ERC-StG/CoG Proposal](/wp-content/uploads/2026/01/7ERC-workshop-3-700x990.jpg)

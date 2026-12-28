@@ -26,4 +26,4 @@ A partir de los resultados obtenidos, el grupo de trabajo pretende elaborar info
   
 De esta manera, el grupo de trabajo pretende contribuir a la inclusión científica de las personas con necesidades especiales, reconociendo su valor y su potencial, y facilitando su integración y su colaboración en el ámbito de la ciencia.
 
-[![](/wp-content/uploads/2024/01/GT.-COLECTIVOS-VULNERABLES.png)](https://youtu.be/H-YaYVFoc5A)
+[![Imagen de Colectivos vulnerables en la ciencia](/wp-content/uploads/2024/01/GT.-COLECTIVOS-VULNERABLES.png)](https://youtu.be/H-YaYVFoc5A)

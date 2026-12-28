@@ -1,4 +1,5 @@
 ---
+corto: 'Idoia Murga comisaría la exposición «Al bies» junto a Carmen Gaitán Salinas'
 title: >-
   La académica Idoia Murga Castro, en colaboración con Carmen Gaitán Salinas
   comisionan la exposición “Al bies: Las artistas y el diseño de la vanguardia

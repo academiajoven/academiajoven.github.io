@@ -1,4 +1,5 @@
 ---
+corto: 'Cristina Blanco Sío-López escribe sobre el bienestar de los jóvenes investigadores'
 title: >-
   Publicación de la académica Cristina Blanco Sío-López sobre la centralidad del
   bienestar y de la salud mental de los jóvenes investigadores para la

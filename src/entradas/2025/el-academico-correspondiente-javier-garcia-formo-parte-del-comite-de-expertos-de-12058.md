@@ -1,4 +1,5 @@
 ---
+corto: 'Javier García, en el comité de expertos de Constantes y Vitales'
 title: >-
   El académico correspondiente Javier García formó parte del comité de expertos
   de Constantes y Vitales que se reunieron para decidir las acciones que se

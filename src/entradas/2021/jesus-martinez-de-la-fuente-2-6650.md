@@ -1,4 +1,5 @@
 ---
+area: fisicas
 title: Jesús Martínez de la Fuente
 date: 2021-11-02T20:13:36.000Z
 categorias:
@@ -12,7 +13,7 @@ extracto: >-
 permalink: /academicos/academicos-correspondientes/jesus-martinez-de-la-fuente-2/
 ---
 
-![](/wp-content/uploads/2019/10/JesusMFuente.png)
+![Retrato de Jesús Martínez de la Fuente](/wp-content/uploads/2019/10/JesusMFuente.png)
 
 **Académico Fundador**
 

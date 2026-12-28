@@ -1,4 +1,5 @@
 ---
+corto: 'El rector de la Universidad de La Rioja destaca a Javier García como «emprendedor y científico»'
 title: >-
   El rector de la UR Juan Carlos Ayala destaca la doble faceta como «emprendedor
   y científico» de Javier García presidente de la Academia Joven de España

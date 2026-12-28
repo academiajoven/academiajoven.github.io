@@ -10,7 +10,7 @@ extracto: >-
 permalink: /eventos-2024/encuentro-el-idioma-y-el-conocimiento/
 ---
 
-![](/wp-content/uploads/2024/04/El-Idioma-y-El-Conocimiento-Banner-700x350.jpg)
+![Imagen de Encuentro «El Idioma y el Conocimiento»](/wp-content/uploads/2024/04/El-Idioma-y-El-Conocimiento-Banner-700x350.jpg)
 
 En el primer evento organizado por la AJdE (Academia Joven de España) y CERFA (Científicos Españoles en la República Federal de Alemania), una de las asociaciones dentro de RAICEX (Red de Asociaciones de Investigadores y Científicos Españoles en el Exterior), traemos las diferentes voces de científicos reconocidos para debatir del papel de la ciencia en Europa.
 

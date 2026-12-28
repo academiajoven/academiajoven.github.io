@@ -1,4 +1,5 @@
 ---
+corto: 'Jonatan Ruiz identifica una bacteria intestinal que mejora la fuerza muscular'
 title: >-
   El académico correspondiente Jonatan Ruiz, entrevistado por El Independiente
   de Granada por un estudio que identifica una bacteria intestinal capaz de

@@ -1,4 +1,5 @@
 ---
+corto: 'Cristina Blanco Sío-López presenta en Copenhague su investigación sobre personas refugiadas'
 title: >-
   La académica Cristina Blanco Sío-López presenta su investigación sobre
   ‘Histories of Refugeedom’ en el Centre for Advanced Migration Studies de la

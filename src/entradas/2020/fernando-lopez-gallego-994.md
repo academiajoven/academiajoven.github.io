@@ -1,4 +1,5 @@
 ---
+area: vida
 title: Fernando López Gallego
 date: 2020-07-15T18:12:36.000Z
 categorias:

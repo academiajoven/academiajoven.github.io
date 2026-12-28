@@ -1,4 +1,5 @@
 ---
+corto: 'Varios medios recogen el nombramiento de Manuel Souto como académico'
 title: >-
   El recién incorporado académico Manuel Souto fue noticia en varios medios,
   entre ellos La Voz de Galicia, por su nombramiento como académico de número.

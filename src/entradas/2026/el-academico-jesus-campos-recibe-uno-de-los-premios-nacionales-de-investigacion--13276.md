@@ -1,4 +1,5 @@
 ---
+corto: 'Jesús Campos recibe uno de los Premios Nacionales de Investigación 2026'
 title: >-
   El académico Jesús Campos recibe uno de los Premios Nacionales de
   Investigación junto a otro investigador sevillano en la edición 2026. Noticia

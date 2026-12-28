@@ -13,7 +13,7 @@ extracto: >-
 permalink: /actividades/yo-academica/veronica-bolon-canedo-2/
 ---
 
-![](/wp-content/uploads/2023/03/3_Veronica_Bolon-700x393.png)
+![Retrato de Verónica Bolón Canedo](/wp-content/uploads/2023/03/3_Veronica_Bolon-700x393.png)
 
 Aunque nunca tuve una vocación clara por la informática, siempre he sido una persona muy observadora y curiosa, ya desde pequeña. Unas navidades, cuando tenía 4 años y estaba en la escuela infantil, vino a visitarnos Papá Noel. No tardé en darme cuenta de que los zapatos de Papá Noel eran, curiosamente, los mismos que llevaba normalmente mi profesor, Pepe. Más tarde, a los 5 años, decidí morder (no con poca saña) el dedo meñique de mi hermana recién nacida para comprobar si los bebés sentían dolor. Mis padres pensaron que se trataba de celos (puede que tuviesen algo de razón), pero lo que ellos no sabían era que estaba realizando uno de mis primeros experimentos científicos.
 

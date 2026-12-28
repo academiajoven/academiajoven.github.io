@@ -1,4 +1,5 @@
 ---
+corto: 'Marc Güell analiza los riesgos de las redes neuronales en biología sintética'
 title: >-
   El académico Marc Güell, entrevistado como experto en Biología Sintética,
   discute los riesgos de las redes neuronales en el campo de la biología

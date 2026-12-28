@@ -1,4 +1,5 @@
 ---
+corto: 'Verónica Bolón y el éxito de la primera edición de Pint of Science en Carballo'
 title: >-
   La académica Verónica Bolón protagoniza la noticia publicada por el diario La
   Voz de Galicia sobre el éxito de la primera edición Pint of Science en

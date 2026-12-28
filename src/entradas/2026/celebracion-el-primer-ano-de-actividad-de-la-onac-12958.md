@@ -15,4 +15,4 @@ permalink: >-
 
 El Académico Secretario, Daniel García González, asistió a la reunión organizada por la Oficina Nacional de Asesoramiento Científico (ONAC), en representación de la Academia Joven, con motivo del primer aniversario desde su creación.
 
-![](/wp-content/uploads/2026/01/Imagen13.jpg)
+![Imagen de CELEBRACIÓN EL PRIMER AÑO DE ACTIVIDAD DE LA ONAC](/wp-content/uploads/2026/01/Imagen13.jpg)

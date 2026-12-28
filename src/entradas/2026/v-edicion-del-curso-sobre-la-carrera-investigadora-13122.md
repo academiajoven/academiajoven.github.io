@@ -48,4 +48,4 @@ Se entregará **certificado de asistencia emitido como Curso de Especialización
 
 PROGRAMA DEL EVENTO 
 
-![](/wp-content/uploads/2026/01/V-Edicion-del-Curso-de-la-Carrera-Investigadora-AJdE-Unizar-CSIC_2025-6-700x933.jpg)
+![Imagen de V Edición del curso sobre la Carrera Investigadora](/wp-content/uploads/2026/01/V-Edicion-del-Curso-de-la-Carrera-Investigadora-AJdE-Unizar-CSIC_2025-6-700x933.jpg)

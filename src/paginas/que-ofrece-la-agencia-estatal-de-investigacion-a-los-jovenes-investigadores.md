@@ -1,9 +1,10 @@
 ---
 title: ¿Qué ofrece la Agencia Estatal de Investigación a los jóvenes investigadores?
+archivo: true
 permalink: /que-ofrece-la-agencia-estatal-de-investigacion-a-los-jovenes-investigadores/
 ---
 
-![](/wp-content/uploads/2021/10/Workshop-AEI.png)
+![Cartel del taller con la Agencia Estatal de Investigación](/wp-content/uploads/2021/10/Workshop-AEI.png)
 
 La Academia Joven de España organiza el evento con la Agencia Estatal de Investigación (AEI) para tratar las opciones y aspectos generales de convocatorias y evaluaciones de la AEI.
 

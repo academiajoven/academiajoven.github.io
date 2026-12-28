@@ -1,4 +1,5 @@
 ---
+corto: 'Toni Gabaldón lidera en Nature un estudio sobre el origen de las células eucariotas'
 title: >-
   El académico correspondiente Toni Gabaldón, investigador ICREA en el IRB
   Barcelona y el Barcelona Supercomputing Center, lidera el estudio publicado en

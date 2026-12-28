@@ -12,7 +12,7 @@ extracto: >-
 permalink: /eventos-2023/creando-puentes-entre-la-investigacion-y-la-discapacidad/
 ---
 
-![](/wp-content/uploads/2023/04/Creando-Puentes-700x350.png)
+![Imagen de Creando puentes entre la investigación y la discapacidad](/wp-content/uploads/2023/04/Creando-Puentes-700x350.png)
 
 **Fecha:  
 **21 de abril de 2023

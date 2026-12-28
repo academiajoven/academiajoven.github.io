@@ -1,4 +1,5 @@
 ---
+corto: 'Samuel Sánchez participa en el evento de BStartup Health sobre ciencia y salud'
 title: >-
   El académico Samuel Sánchez participa en el evento organizado por
   BStartupHealth, sobre la ciencia y tecnología puntera en prometedores

@@ -1,4 +1,5 @@
 ---
+corto: 'Ignacio Palomo publica «The Voices of Glaciers» con la UNESCO y el IRD'
 title: >-
   El académico Ignacio Palomo publica el libro «The Voices of Glaciers: Stories
   of Grief and Hope amidst Shrinking Glaciers in the Tropics» co-editado por la

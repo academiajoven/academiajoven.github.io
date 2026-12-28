@@ -1,4 +1,5 @@
 ---
+corto: 'Javier M. Moguerza asiste a la toma de posesión del secretario de Estado de Ciencia'
 title: >-
   El académico secretario Javier M. Moguerza acude como invitado a el acto de
   toma de posesión del secretario de Estado de Ciencia, Innovación y

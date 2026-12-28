@@ -1,4 +1,5 @@
 ---
+corto: 'César de la Fuente habla en El País de una posible nueva generación de fármacos'
 title: >-
   El académico César de la Fuente fue entrevistado en el periódico El País sobre
   su estudio en la aplicación sobre una posible nueva generación de fármacos.

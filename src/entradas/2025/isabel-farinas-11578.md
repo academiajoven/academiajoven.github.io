@@ -13,7 +13,7 @@ extracto: >-
 permalink: /actividades/yo-academica/isabel-farinas/
 ---
 
-![](/wp-content/uploads/2025/01/10.jpg)
+![Retrato de Isabel Fariñas](/wp-content/uploads/2025/01/10.jpg)
 
 Isabel Fariñas es catedrática de Biología Celular y coordinadora del grupo de Neurobiología Molecular de la Universidad de Valencia, donde se incorporó tras una estancia de cinco años en la Universidad de California en San Francisco. Su grupo investiga las células madre del cerebro adulto y su posible uso en medicina regenerativa, habiendo realizado estudios pioneros en el área de la neurogénesis adulta. Ha publicado más de 130 trabajos en las mejores revistas internacionales, y se encuentra entre el 2% de científicos más citados del mundo. Su grupo pertenece al Centro de Investigación Biomédica en Red en Enfermedades Neurodegenerativas (CIBERNED) y es grupo de excelencia Prometeo de la Comunidad Valenciana. 
 

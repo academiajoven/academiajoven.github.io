@@ -23,4 +23,4 @@ El grupo de trabajo de Mujeres y Ciencia de la Academia Joven de España trabaja
 
 Actividad destacada:
 
-[![](/wp-content/uploads/2024/01/GT.-MUJER-700x394.png)](https://youtu.be/3Nd19Ju31rw)
+[![Imagen de Mujeres y ciencia](/wp-content/uploads/2024/01/GT.-MUJER-700x394.png)](https://youtu.be/3Nd19Ju31rw)

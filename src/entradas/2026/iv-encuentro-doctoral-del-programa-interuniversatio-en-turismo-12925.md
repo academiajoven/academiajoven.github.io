@@ -17,4 +17,4 @@ La Universidad de Nebrija, organizó este encuentro el 4 de julio, al que invit�
 
 El objetivo de este encuentro era reunir al alumnado del programa de doctorado para presentar, difundir y compartir los avances de sus tesis doctorales, en un debate abierto y de rigor sobre sus investigaciones. Adoptó la forma de seminario de trabajo conjunto entre estudiantes, actividad del programa de doctorado y foro de diálogo y colaboración.
 
-![](/wp-content/uploads/2026/01/IMAGEN10.jpg)
+![Imagen de IV ENCUENTRO DOCTORAL DEL PROGRAMA INTERUNIVERSATIO EN TURISMO](/wp-content/uploads/2026/01/IMAGEN10.jpg)

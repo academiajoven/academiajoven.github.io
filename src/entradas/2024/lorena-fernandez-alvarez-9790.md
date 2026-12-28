@@ -13,7 +13,7 @@ extracto: >-
 permalink: /actividades/yo-academica/lorena-fernandez-alvarez/
 ---
 
-![](/wp-content/uploads/2024/01/25.-Lorena-Fernandez-Alvarez-700x394.jpg)
+![Retrato de Lorena Fernández Álvarez](/wp-content/uploads/2024/01/25.-Lorena-Fernandez-Alvarez-700x394.jpg)
 
 Desde muy pequeña fantaseaba con idear y crear nuevos mundos. De hecho, mi juguete favorito era un _Meccano_. También quería saber cómo funcionaban las cosas, lo que me llevó a “torturar” a todos los dispositivos de la casa que caían en mis manos (aunque luego sobraran piezas al volverlos a montar).
 

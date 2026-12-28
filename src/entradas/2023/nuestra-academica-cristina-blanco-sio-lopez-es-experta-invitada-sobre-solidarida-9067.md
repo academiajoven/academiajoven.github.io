@@ -1,4 +1,5 @@
 ---
+corto: 'Cristina Blanco Sío-López, experta invitada en Florencia sobre solidaridad y libre circulación'
 title: >-
   Nuestra académica Cristina Blanco Sío-López es Experta Invitada sobre
   Solidaridad y Libre Circulación de Personas en la UE en el European University

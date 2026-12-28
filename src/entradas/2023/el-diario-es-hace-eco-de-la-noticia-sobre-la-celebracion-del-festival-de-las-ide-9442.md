@@ -1,4 +1,5 @@
 ---
+corto: 'Verónica Bolón participa en el Festival de las Ideas y la Cultura 2023'
 title: >-
   El Diario.es hace eco de la noticia sobre la celebración del Festival de las
   Ideas y la Cultura 2023 en el que la académica Verónica Bolón participa en una

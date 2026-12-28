@@ -12,15 +12,15 @@ extracto: >-
 permalink: /eventos-2024/iii-curso-sobre-la-carrera-investigadora-ajde-uc3m-csic/
 ---
 
-![](/wp-content/uploads/2024/10/WhatsApp-Image-2024-10-02-at-10.59.14-700x527.jpeg)
+![Imagen de III Curso sobre la Carrera Investigadora AJdE-UC3M-CSIC](/wp-content/uploads/2024/10/WhatsApp-Image-2024-10-02-at-10.59.14-700x527.jpeg)
 
-![](/wp-content/uploads/2024/10/WhatsApp-Image-2024-09-26-at-13.54.17-1-700x525.jpeg)
+![Imagen de III Curso sobre la Carrera Investigadora AJdE-UC3M-CSIC](/wp-content/uploads/2024/10/WhatsApp-Image-2024-09-26-at-13.54.17-1-700x525.jpeg)
 
 **Muy pronto podréis acceder a todas las ponencias a través de esta web y de nuestro canal de YouTube**
 
-![](/wp-content/uploads/2024/09/III-Edicion-del-Curso-de-la-Carrera-Investigadora-AJdE-UC3M-CSIC_2024-700x933.jpg)
+![Imagen de III Curso sobre la Carrera Investigadora AJdE-UC3M-CSIC](/wp-content/uploads/2024/09/III-Edicion-del-Curso-de-la-Carrera-Investigadora-AJdE-UC3M-CSIC_2024-700x933.jpg)
 
-![](/wp-content/uploads/2024/09/Diapositiva2-1-700x933.jpg)
+![Imagen de III Curso sobre la Carrera Investigadora AJdE-UC3M-CSIC](/wp-content/uploads/2024/09/Diapositiva2-1-700x933.jpg)
 
 **Introducción**
 
@@ -50,4 +50,4 @@ El curso abordará los siguientes objetivos específicos:
 
 El curso está orientado tanto a personal investigador que se encuentre en una etapa temprana de su carrera científica (R1 y R2), como a etapas más consolidadas (R3) que quieran desarrollar y potenciar sus habilidades de gestión, coordinación, liderazgo, comunicación y transferencia dentro de sus grupos de investigación. Está abierto a todas las áreas de conocimiento y tanto a personal del sector público como del sector privado.
 
-![](/wp-content/uploads/2024/09/Cartel-700x990.jpg)
+![Imagen de III Curso sobre la Carrera Investigadora AJdE-UC3M-CSIC](/wp-content/uploads/2024/09/Cartel-700x990.jpg)

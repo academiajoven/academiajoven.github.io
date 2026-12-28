@@ -1,4 +1,5 @@
 ---
+corto: 'Idoia Murga participa en una conferencia de la Real Academia de San Quirce'
 title: >-
   La académica Idoia Murga participa en una conferencia organizada por la Real
   Academia de Historia y Arte de San Quirce y la Fundación Lilly. Noticia

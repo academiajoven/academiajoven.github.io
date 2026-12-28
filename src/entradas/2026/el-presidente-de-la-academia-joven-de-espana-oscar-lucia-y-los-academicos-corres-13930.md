@@ -1,4 +1,5 @@
 ---
+corto: 'La Academia, protagonista del programa Ágora de Aragón TV'
 title: >-
   El presidente de la Academia Joven de España, Óscar Lucía, y los académicos
   correspondientes Javier García Martínez, Verónica Bolón y Emma Torró

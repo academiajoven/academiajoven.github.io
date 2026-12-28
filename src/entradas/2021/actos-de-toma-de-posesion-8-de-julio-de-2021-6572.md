@@ -11,7 +11,7 @@ extracto: >-
 permalink: /academicos/tomas-de-posesion/actos-de-toma-de-posesion-8-de-julio-de-2021/
 ---
 
-![](/wp-content/uploads/2019/10/colorldpi.png)
+![Imagen de Actos de toma de posesión: 8 de julio de 2021](/wp-content/uploads/2019/10/colorldpi.png)
 
 Actos de toma de posesión de los académicos de número D. César de la Fuente Núñez, Dª. Laura Laguna Cruañes y Dª. Emma Torró Pastor, en los que presentan su visión de la Academia Joven de España y proyectos a desarrollar en la misma durante su periodo de pertenencia activa.  
 Fecha: Jueves, 8 de julio de 2021  

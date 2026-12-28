@@ -1,4 +1,5 @@
 ---
+area: sociales
 title: Alejandro Tabas Díaz
 date: 2026-07-13T16:36:55.000Z
 categorias:

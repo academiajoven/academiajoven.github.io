@@ -1,4 +1,5 @@
 ---
+corto: 'Entrevista a Cristina Blanco Sío-López sobre diplomacia científica y carrera investigadora'
 title: >-
   Entrevista de la Marie Curie Alumni Association (MCAA) a la académica Cristina
   Blanco Sío-López sobre «Diplomacia Científica y Desarrollo de la Carrera

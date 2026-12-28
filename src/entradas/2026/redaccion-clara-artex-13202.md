@@ -58,6 +58,6 @@ Enlace al videotutorial de YouTube: [https://www.youtube.com/watch?v=eEx84NIrqGc
 
 Enlace al manual de uso: [https://sistema-artext.com/es/doc/manual.pdf](https://sistema-artext.com/es/doc/manual.pdf)
 
-![](/wp-content/uploads/2026/03/Juego_-Tecnologia-y-redaccion-academica-700x495.jpg)
+![Imagen de Redacción clara: arTex](/wp-content/uploads/2026/03/Juego_-Tecnologia-y-redaccion-academica-700x495.jpg)
 
-![](/wp-content/uploads/2026/03/Juego_-Tecnologia-y-redaccion-academica-2-700x495.jpg)
+![Imagen de Redacción clara: arTex](/wp-content/uploads/2026/03/Juego_-Tecnologia-y-redaccion-academica-2-700x495.jpg)

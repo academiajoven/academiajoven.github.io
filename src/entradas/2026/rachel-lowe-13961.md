@@ -13,7 +13,7 @@ extracto: >-
 permalink: /actividades/yo-academica/rachel-lowe/
 ---
 
-![](/wp-content/uploads/2026/12/312.-Rachel-Lowe.jpg)
+![Retrato de Rachel Lowe](/wp-content/uploads/2026/12/312.-Rachel-Lowe.jpg)
 
 De pequeña soñaba con ser actriz, como Kate Winslet. Todo cambió un día en el colegio, cuando un test de orientación profesional me sugirió que podría dedicarme a presentar la información meteorológica en televisión. La idea me entusiasmó.
 

@@ -1,4 +1,5 @@
 ---
+corto: 'RTVE entrevista a Javier García Martínez en «A hombros de gigantes»'
 title: >-
   Javier García Martínez, expresidente de la Academia Joven de España, es
   entrevistado por RTVE como una de las figuras más destacadas en la ciencia a

@@ -1,5 +1,6 @@
 ---
 title: La hora de la ciencia y la tecnología. 10 tecnologías para impulsar España
+archivo: true
 permalink: /la-hora-de-la-ciencia-y-la-tecnologia-10-tecnologias-para-impulsar-espana/
 ---
 

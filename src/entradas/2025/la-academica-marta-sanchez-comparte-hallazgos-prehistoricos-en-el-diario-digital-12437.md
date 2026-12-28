@@ -1,4 +1,5 @@
 ---
+corto: 'Marta Sánchez comparte los hallazgos prehistóricos de la Cova del Parco'
 title: >-
   La académica Marta Sánchez comparte hallazgos prehistóricos en el diario
   digital Segre como una de las directoras de la excavación en la Cova del

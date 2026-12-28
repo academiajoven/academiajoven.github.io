@@ -11,7 +11,7 @@ extracto: >-
 permalink: /eventos-2024/falling-walls-lab-spain-2024/
 ---
 
-![](/wp-content/uploads/2024/03/Lab24_Spain_PosterA2_SaveTheDate-1_page-0001fffff-700x415.jpg)
+![Imagen de Falling Walls Lab Spain 2024](/wp-content/uploads/2024/03/Lab24_Spain_PosterA2_SaveTheDate-1_page-0001fffff-700x415.jpg)
 
 ¿Podrías contar tu investigación en 3 minutos?
 

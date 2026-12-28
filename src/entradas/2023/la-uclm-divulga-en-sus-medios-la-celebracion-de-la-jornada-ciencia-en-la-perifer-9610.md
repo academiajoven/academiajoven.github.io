@@ -1,4 +1,5 @@
 ---
+corto: 'La UCLM difunde la jornada «Ciencia en la periferia» de la Academia'
 title: >-
   La UCLM divulga en sus medios la celebración de la jornada “Ciencia en la
   periferia: del problema particular a la solución multidisciplinar”, celebradas

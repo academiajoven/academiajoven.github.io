@@ -13,7 +13,7 @@ extracto: >-
 permalink: /actividades/yo-academica/laura-laguna-cruanes/
 ---
 
-![](/wp-content/uploads/2023/03/13-Laura-Laguna-700x394.png)
+![Retrato de Laura Laguna Cruañes](/wp-content/uploads/2023/03/13-Laura-Laguna-700x394.png)
 
 Lánzate, el camino no es tan empinado como te imaginas
 

@@ -12,7 +12,7 @@ extracto: >-
 permalink: /eventos-2026/la-academia-joven-responde-formacion-predoctoral/
 ---
 
-![](/wp-content/uploads/2025/12/LAJR_PREDOC-700x350.jpg)
+![Imagen de La Academia Joven responde: Formación predoctoral](/wp-content/uploads/2025/12/LAJR_PREDOC-700x350.jpg)
 
 La Academia Joven de España celebrará una reunión abierta en la que nuestras Académicas y Académicos responderán a personal de investigación  sobre todas aquellas dudas o inquietudes que surgen durante la etapa predoc de la carrera investigadora.
 

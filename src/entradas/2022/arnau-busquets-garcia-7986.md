@@ -1,4 +1,5 @@
 ---
+area: vida
 title: Arnau Busquets-García
 date: 2022-07-13T15:31:12.000Z
 categorias:

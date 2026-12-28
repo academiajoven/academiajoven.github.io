@@ -1,4 +1,5 @@
 ---
+corto: 'Jonatan Ruiz, coautor de un estudio sobre la mejor hora para hacer ejercicio'
 title: >-
   El académico Jonatan Ruíz uno de los autores del estudio que apunta a la
   franja horaria en la que obtener mejores efectos cardiometabólicos. Noticia

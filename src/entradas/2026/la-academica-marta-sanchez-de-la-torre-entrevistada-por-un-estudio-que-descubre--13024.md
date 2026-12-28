@@ -1,4 +1,5 @@
 ---
+corto: 'Marta Sánchez de la Torre descubre redes sociales del Paleolítico'
 title: >-
   La académica Marta Sánchez de la Torre, entrevistada por un estudio que
   descubre redes sociales de miles de kilómetros durante el Paleolítico. Noticia

@@ -1,6 +1,7 @@
 ---
 title: 'La Academia Joven responde: Movilidad predoctoral'
 date: 2026-10-01T04:17:00.000Z
+inscripcion: 'https://docs.google.com/forms/d/e/1FAIpQLSf-8dTvtXtIFX9elnJZmn-XIaX8o1_QGVhEcDnHiLqPSB98Tw/viewform?usp=header'
 evento: '2027-03-17'
 lugar: 'En línea, 12:00'
 categorias:
@@ -14,7 +15,7 @@ extracto: >-
 permalink: /proximos/la-academia-joven-responde-movilidad-predoctoral/
 ---
 
-![](/wp-content/uploads/2026/10/03_17_LAJR_Movilidad-Predoctoral-1-700x350.jpg)
+![Imagen de La Academia Joven responde: Movilidad predoctoral](/wp-content/uploads/2026/10/03_17_LAJR_Movilidad-Predoctoral-1-700x350.jpg)
 
 La Academia Joven de España celebrará una reunión abierta en la que nuestras Académicas y Académicos responderán a personal de investigación  sobre todas aquellas dudas o inquietudes que surgen sobre la movilidad en la época predoctoral, la necesidad de hacer estancias, la posibilidad de hacer el doctorado en el extranjero o la mención internacional en el doctorado.
 

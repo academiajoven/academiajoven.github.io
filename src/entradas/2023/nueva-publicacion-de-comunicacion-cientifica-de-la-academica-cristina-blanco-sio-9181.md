@@ -1,4 +1,5 @@
 ---
+corto: 'Cristina Blanco Sío-López publica sobre derechos de movilidad humana para la MCAA'
 title: >-
   Nueva publicación de comunicación científica de la académica Cristina Blanco
   Sío-López sobre Derechos de Movilidad Humana para la Marie Curie Alumni

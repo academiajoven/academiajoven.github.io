@@ -26,6 +26,6 @@ El proyecto “Saca La Lengua” es un proyecto científico de CIENCIA CIUDADANA
 
 Enlaces de interés: www.sacalalengua.org
 
-![](/wp-content/uploads/2025/03/15-Microbioma-humano-700x495.jpg)
+![Imagen de Juego sobre el Microbioma Humano](/wp-content/uploads/2025/03/15-Microbioma-humano-700x495.jpg)
 
-![](/wp-content/uploads/2025/03/15-Microbioma-humano-2-700x495.jpg)
+![Imagen de Juego sobre el Microbioma Humano](/wp-content/uploads/2025/03/15-Microbioma-humano-2-700x495.jpg)

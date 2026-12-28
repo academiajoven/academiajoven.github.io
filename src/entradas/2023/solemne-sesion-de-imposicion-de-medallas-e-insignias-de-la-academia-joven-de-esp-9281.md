@@ -14,7 +14,7 @@ permalink: >-
   /academicos/tomas-de-posesion/solemne-sesion-de-imposicion-de-medallas-e-insignias-de-la-academia-joven-de-espana-26-de-octubre-de-2023/
 ---
 
-![](/wp-content/uploads/2023/08/Banner-medallas-2023-700x350.png)
+![Imagen de Solemne sesión de imposición de medallas e insignias: 26 de octubre de 2023](/wp-content/uploads/2023/08/Banner-medallas-2023-700x350.png)
 
 ## La Academia Joven de España celebrará el acto de imposición de medallas a las nuevas Académicas y Académicos de número el próximo 26 de octubre.
 

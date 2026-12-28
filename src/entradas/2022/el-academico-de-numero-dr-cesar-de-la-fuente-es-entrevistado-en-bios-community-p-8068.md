@@ -1,4 +1,5 @@
 ---
+corto: 'César de la Fuente habla en Bios Community sobre la cultura emprendedora en el laboratorio'
 title: >-
   El académico de número, Dr. César de la Fuente, es entrevistado en Bios
   Community para hablar de su punto de vista sobre la cultura empresarial en el

@@ -8,4 +8,4 @@ extracto: Secretaría técnica
 permalink: /administracion/trini-romay-pineiro/
 ---
 
-![](/wp-content/uploads/2025/12/WhatsApp-Image-2025-12-10-at-16.24.05-700x933.jpeg)
+![Retrato de Trini Romay Piñeiro](/wp-content/uploads/2025/12/WhatsApp-Image-2025-12-10-at-16.24.05-700x933.jpeg)

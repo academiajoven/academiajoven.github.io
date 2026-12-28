@@ -50,4 +50,4 @@ Los Académicos y Académicas Correspondientes que cambian su cordón son:
 -   **Laura Laguna Cruañes,** Instituto de Agroquímica y Tecnología de Alimentos (IATA) – CSIC.
 -   **Emma Torró Pastor,** Instituto de Física Corpuscular (IFIC).
 
-![](/wp-content/uploads/2026/01/Acto-de-Imposicion-de-Medallas.-26_11_2026_page-0001-700x990.jpg)
+![Imagen de Solemne sesión de imposición de medallas, insignias y diplomas: 26 de noviembre de 2026](/wp-content/uploads/2026/01/Acto-de-Imposicion-de-Medallas.-26_11_2026_page-0001-700x990.jpg)

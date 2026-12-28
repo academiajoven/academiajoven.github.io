@@ -13,7 +13,7 @@ extracto: >-
 permalink: /actividades/yo-academica/guiomar-niso-galan/
 ---
 
-![](/wp-content/uploads/2023/03/5-Guiomar-Niso-700x394.png)
+![Retrato de Guiomar Niso Galán](/wp-content/uploads/2023/03/5-Guiomar-Niso-700x394.png)
 
 De pequeña me gustaba  
 pintar, bailar y jugar,  

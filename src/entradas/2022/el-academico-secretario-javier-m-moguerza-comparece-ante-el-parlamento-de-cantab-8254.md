@@ -1,4 +1,5 @@
 ---
+corto: 'Javier M. Moguerza comparece en el Parlamento de Cantabria sobre la Ley de la Ciencia'
 title: >-
   El académico secretario, Javier M. Moguerza, comparece ante el Parlamento de
   Cantabria para informar sobre el proyecto de la Ley de la Ciencia de Cantabria

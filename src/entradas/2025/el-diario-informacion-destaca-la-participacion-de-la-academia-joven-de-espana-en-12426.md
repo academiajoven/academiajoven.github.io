@@ -1,4 +1,5 @@
 ---
+corto: 'La Academia coorganiza el Fórum Europeo de Alicante'
 title: >-
   El diario Información destaca la participación de la Academia Joven de España
   en la coorganización del Fórum Europeo de Alicante que se celebrará los

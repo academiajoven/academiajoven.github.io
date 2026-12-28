@@ -13,7 +13,7 @@ extracto: >-
 permalink: /eventos-2023/i-ciclo-de-conferencias-de-investigacion-y-creacion/
 ---
 
-![](/wp-content/uploads/2023/05/I-Ciclo-de-Conferencias-de-Investigacion-y-Creacio-jp-700x990.jpg)
+![Imagen de I Ciclo de Conferencias de Investigación y Creación](/wp-content/uploads/2023/05/I-Ciclo-de-Conferencias-de-Investigacion-y-Creacio-jp-700x990.jpg)
 
 El pasado 28 de abril, se celebró el Día Internacional de la Danza. Este día pretende atraer la atención sobre el arte de la danza, así como reunir a todas las personas que la han elegido como un medio de expresión que traspasa las barreras culturales, políticas, sociales y étnicas, celebrando su diversidad. Desde el CSIC y la Academia Joven valoramos también la danza desde la investigación, desarrollando actividades que contribuyan a generar conocimiento, valor, protección y disfrute en nuestra sociedad.
 

@@ -1,4 +1,5 @@
 ---
+corto: 'Carlos Anerillas, seleccionado académico de número en la promoción de 2026'
 title: >-
   El recién académico de número Carlos Anerillas, investigador ARAID en el
   Instituto Aragonés de Ciencias de la Salud y experto en senescencia y

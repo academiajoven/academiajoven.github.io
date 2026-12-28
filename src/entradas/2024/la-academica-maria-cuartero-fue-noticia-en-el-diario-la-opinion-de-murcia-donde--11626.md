@@ -1,4 +1,5 @@
 ---
+corto: 'María Cuartero, entre las investigadoras más influyentes según el ranking de Stanford'
 title: >-
   La académica María Cuartero fue noticia en el diario La Opinión de Murcia
   donde se publica que ha sido incluida como una de las investigadoras más

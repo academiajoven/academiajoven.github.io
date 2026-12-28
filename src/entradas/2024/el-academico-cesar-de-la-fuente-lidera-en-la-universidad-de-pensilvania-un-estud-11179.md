@@ -1,4 +1,5 @@
 ---
+corto: 'César de la Fuente lidera un estudio sobre la utilidad de los smORF'
 title: >-
   El académico César de la Fuente lidera, en la Universidad de Pensilvania, un
   estudio que evidencia la utilidad que tienen los smORFs, unos pequeños

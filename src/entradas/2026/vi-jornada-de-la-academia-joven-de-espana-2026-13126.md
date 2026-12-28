@@ -1,6 +1,7 @@
 ---
 title: VI Jornada de la Academia Joven de España 2026
 date: 2026-01-26T23:27:00.000Z
+inscripcion: 'https://docs.google.com/forms/d/e/1FAIpQLSdoUGPa2YGry8FcGhyHpT8bsv_aZRXqCP447ygwvH9LRsxuFg/viewform?usp=header'
 evento: '2026-11-27'
 lugar: 'Zaragoza'
 categorias:
@@ -50,4 +51,4 @@ Si te vas a conectar remotamente, ten en cuenta que el evento se retransmitirá 
 
 Si vas a asistir presencialmente y tienes alguna necesidad alimentaria, por motivos de planificación, ya no se podrá notificar a la empresa del catering. Hemos reservado un café lo más amplio posible. 
 
-![](/wp-content/uploads/2026/01/JAJdE-2026_ZGZ_IA-y-ciencia-6-700x988.jpg)
+![Imagen de VI Jornada de la Academia Joven de España 2026](/wp-content/uploads/2026/01/JAJdE-2026_ZGZ_IA-y-ciencia-6-700x988.jpg)

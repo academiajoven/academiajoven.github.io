@@ -1,4 +1,5 @@
 ---
+corto: 'Cristina Blanco Sío-López, en el grupo de expertos sobre IA de Florencia'
 title: >-
   La académica Cristina Blanco Sío-López forma parte del grupo de expertos en
   consideraciones históricas, político-legales y económicas de la IA en el IUE

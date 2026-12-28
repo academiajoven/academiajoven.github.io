@@ -163,7 +163,7 @@ Fecha límite de inscripción: viernes 21 de octubre
 
 Para más información sobre el curso diríjase a la dirección de correo electrónico: **[info@academiajoven.es](mailto:info@academiajoven.es)**
 
-![](/wp-content/uploads/2022/09/Escudos-web.jpg)
+![Imagen de La carrera investigadora: de los inicios a la consolidación](/wp-content/uploads/2022/09/Escudos-web.jpg)
 
 [**Cartel del evento**](/wp-content/uploads/2022/09/Curso_Cartel.jpg)
 

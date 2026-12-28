@@ -1,4 +1,5 @@
 ---
+corto: 'Conferencia de Cristina Blanco Sío-López en Florencia sobre Salvador de Madariaga'
 title: >-
   Conferencia de la Académica Cristina Blanco Sío-López sobre el legado
   intelectual de Salvador de Madariaga en el Instituto Universitario Europeo de

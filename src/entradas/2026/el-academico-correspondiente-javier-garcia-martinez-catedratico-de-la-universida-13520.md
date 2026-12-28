@@ -1,4 +1,5 @@
 ---
+corto: 'Javier García Martínez participa en el informe de tecnologías emergentes 2026'
 title: >-
   El académico correspondiente Javier García Martínez, catedrático de la
   Universidad de Alicante y director de la Cátedra Ciencia y Sociedad de la

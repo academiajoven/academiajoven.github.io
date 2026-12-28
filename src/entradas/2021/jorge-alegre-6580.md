@@ -1,4 +1,5 @@
 ---
+area: vida
 title: Jorge Alegre
 date: 2021-07-02T16:38:16.000Z
 categorias:

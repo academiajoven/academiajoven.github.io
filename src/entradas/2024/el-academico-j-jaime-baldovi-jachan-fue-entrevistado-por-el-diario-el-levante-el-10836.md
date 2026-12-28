@@ -1,4 +1,5 @@
 ---
+corto: 'Levante-EMV entrevista a José J. Baldoví por su incorporación a la Academia'
 title: >-
   El académico J. Jaime Baldoví Jachán fue entrevistado por el diario El
   Levante. El Mercantil Valenciano, con motivo de su recién incorporación a la

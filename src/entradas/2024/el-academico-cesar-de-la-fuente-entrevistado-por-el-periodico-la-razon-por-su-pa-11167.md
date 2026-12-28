@@ -1,4 +1,5 @@
 ---
+corto: 'César de la Fuente explica en La Razón el hallazgo de casi un millón de sustancias curativas'
 title: >-
   El académico César de la Fuente entrevistado por el periódico La Razón por su
   participación en la investigación que descubre casi un millón de nuevas

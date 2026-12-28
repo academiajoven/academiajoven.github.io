@@ -19,7 +19,7 @@ November 21st and 22nd
 
 INTA-CEHIPAR
 
-![](/wp-content/uploads/2024/10/TwilightConference_RRSS_banner-700x234.png)
+![Imagen de Scientific Conference on Bioinspired Underwater Robotics, Advanced Intelligent Systems, and Underwater Communications](/wp-content/uploads/2024/10/TwilightConference_RRSS_banner-700x234.png)
 
  The event will feature distinguished speakers, including:
 

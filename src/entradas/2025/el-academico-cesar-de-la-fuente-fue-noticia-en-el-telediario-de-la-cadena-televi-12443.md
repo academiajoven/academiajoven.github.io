@@ -1,4 +1,5 @@
 ---
+corto: 'Antena 3 recoge el hallazgo de antibióticos en venenos animales de César de la Fuente'
 title: >-
   El académico César de la Fuente fue noticia en el telediario de la cadena
   televisiva Antena3 por su investigación en el hallazgo de antibióticos dentro

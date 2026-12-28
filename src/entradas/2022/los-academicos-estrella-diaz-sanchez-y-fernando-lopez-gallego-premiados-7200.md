@@ -16,10 +16,10 @@ El Gobierno de Castilla-La Mancha premia a la académica Estrella Díaz Sánchez
 
 Estrella Díaz Sánchez, investigadora distinguida de la Universidad de Castilla-La Mancha, y Fernando López Gallego, profesor Ikerbasque y director del grupo de biocatálisis heterogénea del CIC biomaGUNE, han sido reconocidos por el Gobierno de Castilla-La Mancha por su gran labor como investigadores en la sección de Jóvenes Investigadores. La ceremonia de entrega de premios será el 6 de mayo en el Museo Paleontológico de Castilla-La Mancha. [**Más información…**](https://www.elespanol.com/eldigitalcastillalamancha/region/20220419/investigadores-instituciones-premiados-gobierno-castilla-la-mancha/666183556_0.html)
 
--   ![](/wp-content/uploads/2022/08/52054382020_8370d52b75_o-700x467.jpg)
+-   ![Imagen de Los académicos Estrella Díaz Sánchez y Fernando López Gallego premiados](/wp-content/uploads/2022/08/52054382020_8370d52b75_o-700x467.jpg)
     
--   ![](/wp-content/uploads/2022/08/FSEce06X0AIg5vN-700x399.jpg)
+-   ![Imagen de Los académicos Estrella Díaz Sánchez y Fernando López Gallego premiados](/wp-content/uploads/2022/08/FSEce06X0AIg5vN-700x399.jpg)
     
--   ![](/wp-content/uploads/2022/08/FSGa5LwXEAEZoSu-700x467.jpg)
+-   ![Imagen de Los académicos Estrella Díaz Sánchez y Fernando López Gallego premiados](/wp-content/uploads/2022/08/FSGa5LwXEAEZoSu-700x467.jpg)
     
--   ![](/wp-content/uploads/2022/08/PHOTO-2022-05-06-13-10-39-700x525.jpg)
+-   ![Imagen de Los académicos Estrella Díaz Sánchez y Fernando López Gallego premiados](/wp-content/uploads/2022/08/PHOTO-2022-05-06-13-10-39-700x525.jpg)

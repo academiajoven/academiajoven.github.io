@@ -15,7 +15,7 @@ permalink: >-
   /eventos-anteriores/ii-webinar-aje-como-la-ciencia-espanola-esta-contribuyendo-a-la-lucha-contra-el-covid-19/
 ---
 
-![](/wp-content/uploads/2020/04/banner-aje-ii-webinar-700x350.jpg)
+![Imagen de II Webinar de la Academia Joven de España: Cómo la ciencia española está contribuyendo a la lucha contra el COVID-19](/wp-content/uploads/2020/04/banner-aje-ii-webinar-700x350.jpg)
 
 **[Programa del evento](/wp-content/uploads/2020/04/banner-aje-ii-webinar.pdf)**
 

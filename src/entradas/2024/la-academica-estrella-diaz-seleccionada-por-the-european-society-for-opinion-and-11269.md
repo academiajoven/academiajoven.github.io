@@ -1,4 +1,5 @@
 ---
+corto: 'La SER entrevista a Edgard Camarós sobre la cultura vikinga'
 title: >-
   El académico Edgard Camarós, es entrevistado por la cadena SER como arqueólogo
   e investigador de la Universidad de Santiago sobre la cultura vikinga y la

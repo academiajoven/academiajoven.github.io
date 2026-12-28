@@ -1,4 +1,5 @@
 ---
+corto: 'Ana Ortega lidera un estudio que crea un mapa molecular de un linfoma'
 title: >-
   La académica de número Ana Ortega Molina, investigadora Ramón y Cajal en el
   Centro de Biología Molecular Severo Ochoa (CSIC), lidera un estudio publicado

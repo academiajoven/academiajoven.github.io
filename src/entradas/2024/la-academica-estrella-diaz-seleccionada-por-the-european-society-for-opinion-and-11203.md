@@ -1,4 +1,5 @@
 ---
+corto: 'Estrella Díaz, entre los 250 profesionales pioneros en marketing e investigación de mercados'
 title: >-
   La académica Estrella Díaz seleccionada por The European Society for Opinion
   and Marketing Research entre los 250 profesionales del mundo pioneros en

@@ -33,6 +33,6 @@ permalink: /ciencias-basica/dsgame/
 **Duración:** De 90 a 120 minutos.  
 **Edad:** A partir de 11 años y hasta edad universitaria. Se pueden organizar sesiones para estudiantes de últimos cursos de educación primaria, ESO, bachillerato y grados universitarios. La actividad se puede plantear para todos los niveles de edad.
 
-![](/wp-content/uploads/2024/08/1-DSGame-700x495.jpg)
+![Imagen de Juego de mesa DSGame](/wp-content/uploads/2024/08/1-DSGame-700x495.jpg)
 
-![](/wp-content/uploads/2024/08/1-DS-Game-700x495.jpg)
+![Imagen de Juego de mesa DSGame](/wp-content/uploads/2024/08/1-DS-Game-700x495.jpg)

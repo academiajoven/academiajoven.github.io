@@ -1,4 +1,5 @@
 ---
+area: fisicas
 title: Pedro Martínez Santos
 date: 2019-07-12T17:00:48.000Z
 categorias:
@@ -8,7 +9,7 @@ extracto: Tesorero y Vocal de la Junta de Gobierno de la Academia Joven de Espa�
 permalink: /academicos/academicos-correspondientes/pedro-martinez-santos/
 ---
 
-![](/wp-content/uploads/2019/07/PedroMartinez.png)
+![Retrato de Pedro Martínez Santos](/wp-content/uploads/2019/07/PedroMartinez.png)
 
 **Académico Fundador**
 

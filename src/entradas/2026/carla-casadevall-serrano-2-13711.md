@@ -13,7 +13,7 @@ extracto: >-
 permalink: /actividades/yo-academica/carla-casadevall-serrano-2/
 ---
 
-![](/wp-content/uploads/2026/10/311.-Carla-Casadevall-700x394.jpg)
+![Retrato de Carla Casadevall Serrano](/wp-content/uploads/2026/10/311.-Carla-Casadevall-700x394.jpg)
 
 Cuando era niña era muy curiosa y siempre quería entender el porqué de las cosas y el mundo que me rodeaba. Nunca imaginé que esa curiosidad y esa pasión acabaría convirtiéndose en mi profesión y que podría dedicarme a esta profesión tan bonita y apasionante que es la investigación científica.
 

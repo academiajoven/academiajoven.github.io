@@ -1,4 +1,5 @@
 ---
+corto: 'Jesús Campos lidera el equipo que estabiliza una molécula excitada de germileno'
 title: >-
   El académico correspondiente Jesús Campos, investigador del CSIC en el
   Instituto de Investigaciones Químicas de Sevilla y Premio Nacional de

@@ -1,4 +1,5 @@
 ---
+corto: 'Manuel Souto acerca la ciencia al alumnado de Vilagarcía de Arousa'
 title: >-
   El académico Manuel Souto acerca la ciencia y la orientación profesional al
   alumnado en las jornadas (In)fórmate de Vilagarcía de Arousa. Noticia

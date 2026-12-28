@@ -1,4 +1,5 @@
 ---
+corto: 'Víctor Vilarrasa explica en RNE cómo guardar agua en acuíferos para la sequía'
 title: >-
   El académico Víctor Vilarrasa entrevistado por Rosa Basteiro, en Radio
   Nacional de España (RNE), sobre cómo almacenar mediante recarga artificial de

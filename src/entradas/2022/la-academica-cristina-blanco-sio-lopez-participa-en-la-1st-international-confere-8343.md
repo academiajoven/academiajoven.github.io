@@ -1,4 +1,5 @@
 ---
+corto: 'Cristina Blanco Sío-López participa en una conferencia sobre salud mental de investigadores'
 title: >-
   La académica Cristina Blanco Sío-López participa en la 1st International
   Conference of the Researcher Mental Health Observatory (ReMO EU H-2020 COST)

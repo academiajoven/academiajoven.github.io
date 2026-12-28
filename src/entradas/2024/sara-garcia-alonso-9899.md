@@ -13,7 +13,7 @@ extracto: >-
 permalink: /actividades/yo-academica/sara-garcia-alonso/
 ---
 
-![](/wp-content/uploads/2024/01/Sara-Garcia-700x394.jpg)
+![Retrato de Sara García Alonso](/wp-content/uploads/2024/01/Sara-Garcia-700x394.jpg)
 
 «De niña sentía tanta curiosidad por el mundo que me rodeaba que, cuando me preguntaban “¿qué quieres ser de mayor?”, respondía astronauta, bióloga, física, química, ingeniera (dependía del día). Aunque era un mar de dudas, parece que mi vocación por las carreras STEM ya había calado, dado que una cosa sí tenía clara: quería dedicarme a una profesión que, a través del avance en el conocimiento y el desarrollo tecnológico, mejorase la vida de las personas y el entorno en el que vivimos.
 

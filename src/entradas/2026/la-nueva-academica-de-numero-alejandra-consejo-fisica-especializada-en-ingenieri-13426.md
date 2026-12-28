@@ -1,4 +1,5 @@
 ---
+corto: 'Alejandra Consejo se incorpora a la Academia en la promoción de 2026'
 title: >-
   La nueva académica de número Alejandra Consejo, física especializada en
   ingeniería biomédica y salud ocular en el I3A de la Universidad de Zaragoza y

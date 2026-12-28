@@ -1,4 +1,5 @@
 ---
+corto: 'César de la Fuente acelera con IA el descubrimiento de antibióticos'
 title: >-
   El académico César de la Fuente lidera avances en el uso de inteligencia
   artificial para el descubrimiento acelerado de nuevos antibióticos. Noticia

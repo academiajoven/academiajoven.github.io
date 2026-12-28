@@ -1,5 +1,6 @@
 ---
 title: 'Educación-Investigación para el futuro: la Academia Joven de España'
+archivo: true
 permalink: /educacion-investigacion-para-el-futuro-la-academia-joven-de-espana/
 ---
 

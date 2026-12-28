@@ -16,7 +16,7 @@ permalink: >-
   /eventos-anteriores/vi-webinar-aje-como-recuperar-la-economia-tras-el-covid-19/
 ---
 
-![](/wp-content/uploads/2020/07/vi-aje-webinar-700x349.png)
+![Imagen de VI Webinar de la Academia Joven de España: Cómo recuperar la economía tras el COVID-19](/wp-content/uploads/2020/07/vi-aje-webinar-700x349.png)
 
 **[Programa](/wp-content/uploads/2020/07/vi-aje-webinar.pdf)**
 

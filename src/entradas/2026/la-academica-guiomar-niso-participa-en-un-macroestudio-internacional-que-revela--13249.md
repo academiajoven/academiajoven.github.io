@@ -1,4 +1,5 @@
 ---
+corto: 'Guiomar Niso participa en un macroestudio sobre análisis de datos científicos'
 title: >-
   La académica Guiomar Niso participa en un macroestudio internacional que
   revela cómo distintos análisis de los mismos datos pueden producir resultados

@@ -1,4 +1,5 @@
 ---
+corto: 'Alberto García-Basteiro, experto en vacunas contra la tuberculosis'
 title: >-
   El nuevo académico Alberto García-Basteiro destaca como experto en vacunas
   contra la tuberculosis, combinando su labor en ISGlobal y en el Hospital

@@ -13,7 +13,7 @@ extracto: >-
 permalink: /actividades/yo-academica/estrella-diaz-sanchez/
 ---
 
-![](/wp-content/uploads/2023/03/10-Estrella-Diaz-700x394.png)
+![Retrato de Estrella Díaz Sánchez](/wp-content/uploads/2023/03/10-Estrella-Diaz-700x394.png)
 
 De niña a investigadora
 

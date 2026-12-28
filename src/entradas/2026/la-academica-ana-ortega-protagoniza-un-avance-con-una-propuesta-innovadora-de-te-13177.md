@@ -1,4 +1,5 @@
 ---
+corto: 'Ana Ortega avanza en una terapia CAR-T contra el cáncer'
 title: >-
   La académica Ana Ortega protagoniza un avance con una propuesta innovadora de
   terapia CAR-T para combatir el cáncer. Noticia publicada por la Red Leonardo

@@ -9,4 +9,4 @@ extracto: Gestor económico
 permalink: /administracion/rafael-garcia-sanz/
 ---
 
-![](/wp-content/uploads/2025/12/WhatsApp-Image-2025-12-10-at-22.13.39-e1765448090996-700x1045.jpeg)
+![Retrato de Rafael García Sanz](/wp-content/uploads/2025/12/WhatsApp-Image-2025-12-10-at-22.13.39-e1765448090996-700x1045.jpeg)

@@ -1,4 +1,5 @@
 ---
+corto: 'Daniel García presenta una tecnología para probar fármacos sin experimentación animal'
 title: >-
   El académico secretario Daniel García, cofundador científico de la spin-off
   60ND surgida de la Universidad Carlos III de Madrid, presenta una tecnología

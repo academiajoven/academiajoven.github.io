@@ -13,7 +13,7 @@ extracto: >-
 permalink: /actividades/yo-academica/susana-al-halabi/
 ---
 
-![](/wp-content/uploads/2025/11/209.-Susana-Al-Halabi_.jpg)
+![Retrato de Susana Al-Halabí](/wp-content/uploads/2025/11/209.-Susana-Al-Halabi_.jpg)
 
 Querida niña, querida adolescente:
 

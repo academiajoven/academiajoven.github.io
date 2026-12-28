@@ -47,6 +47,6 @@ Para niños más pequeños, como los de 4 a 6 años, el enfoque puede ser más e
 Para niños mayores, de 7 a 10 años, se puede agregar una explicación más detallada sobre cómo funciona el experimento, introduciendo el concepto de oxidación y la reacción química entre el ácido del jugo de limón y el oxígeno.  
 En general, este experimento es versátil y puede adaptarse fácilmente a diferentes niveles de edad ajustando la complejidad de las explicaciones y la participación de los niños. ¡Es una forma emocionante de combinar diversión y aprendizaje!
 
-![](/wp-content/uploads/2024/08/6-Tinta-invisible-700x495.jpg)
+![Imagen de Tinta invisible](/wp-content/uploads/2024/08/6-Tinta-invisible-700x495.jpg)
 
-![](/wp-content/uploads/2024/08/6-Tinta-invisible-2-700x495.jpg)
+![Imagen de Tinta invisible](/wp-content/uploads/2024/08/6-Tinta-invisible-2-700x495.jpg)

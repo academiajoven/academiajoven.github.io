@@ -1,4 +1,5 @@
 ---
+corto: 'Radio UNED entrevista a Óscar Lucía sobre la Academia y sus proyectos de investigación'
 title: >-
   El académico Óscar Lucía Gil en una entrevista por Radio UNED habla sobre su
   papel en la Academia y sobre todos los proyectos de investigación, tanto

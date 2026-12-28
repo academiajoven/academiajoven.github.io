@@ -12,7 +12,7 @@ extracto: >-
 permalink: /informes/estado-actual-de-desarrollos-de-vacunas-contra-covid-19/
 ---
 
-![](/wp-content/uploads/2020/05/Informe1-700x287.png)
+![Imagen de Estado actual de desarrollos de vacunas contra COVID-19](/wp-content/uploads/2020/05/Informe1-700x287.png)
 
 La Academia Joven de España realiza periódicamente un informe sobre el estado actual de los desarrollos de vacunas contra la enfermedad COVID-19.
 

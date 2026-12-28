@@ -1,4 +1,5 @@
 ---
+corto: 'El Mundo entrevista a Daniel García González, nuevo académico secretario'
 title: >-
   El nuevo académico secretario Daniel García González es entrevistado por El
   Mundo como uno de los científicos más prometedores en el campo de la

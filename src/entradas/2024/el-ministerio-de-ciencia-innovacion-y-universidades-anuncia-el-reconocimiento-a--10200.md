@@ -1,4 +1,5 @@
 ---
+corto: 'El Ministerio anuncia los Premios Nacionales de Investigación'
 title: >-
   El Ministerio de Ciencia, Innovación y Universidades anuncia el reconocimiento
   a los investigadores e investigadoras de nuestro país en los Premios

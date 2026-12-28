@@ -14,14 +14,14 @@ eleventyComputed:
 <div class="ancho interior">
 <div>
   <h1>{{ l.titulo }}</h1>
-  {% if intros[l.url] %}<div class="texto intro">{{ intros[l.url] | markdown | safe }}</div>{% endif %}
+  {% if intros[l.url] %}<div class="texto intro">{{ intros[l.url] | cierre("2027-02-28") | markdown | safe }}</div>{% endif %}
   {% set gs = collections.entradas | grupos(l) %}
   {% if l.porAnio or l.anio %}<nav class="anios" aria-label="Noticias por año"><a href="/noticias/"{% if l.porAnio %} aria-current="page"{% endif %}>Últimas</a>{% for y in collections.entradas | anios %}<a href="/noticias/{{ y }}/"{% if l.anio == y %} aria-current="page"{% endif %}>{{ y }}</a>{% endfor %}</nav>
   {% elif gs.length > 1 %}<nav class="anios" aria-label="Años">{% for g in gs %}<a href="#g{{ g.titulo }}">{{ g.titulo }}</a>{% endfor %}</nav>{% endif %}
-  {% if l.estilo == "personas" and gs.length and gs[0].entradas.length > 12 %}<label class="filtro">Buscar por nombre <input type="search" id="filtro"></label><p id="sin-resultados" hidden>No hay nadie con ese nombre en esta lista.</p>{% endif %}
+  {% if l.estilo == "personas" and gs.length and gs[0].entradas.length > 12 %}<div class="filtros"><label class="filtro">Buscar por nombre <input type="search" id="filtro"></label>{% if gs[0].entradas[0].data.area %}<label class="filtro">Área <select id="area"><option value="">Todas</option><option value="vida">Ciencias de la vida</option><option value="fisicas">Ciencias físicas e ingeniería</option><option value="sociales">Ciencias sociales y humanidades</option></select></label>{% endif %}</div><p id="sin-resultados" hidden>No hay nadie en esta lista con esos criterios.</p>{% endif %}
   {% for g in gs %}
     {% if g.titulo and gs.length > 1 %}<h2 id="g{{ g.titulo }}">{{ g.titulo }}</h2>{% endif %}
-    <ul class="rejilla {{ l.estilo }}{% if l.url == '/actividades/proximos-eventos/' or l.url == '/actividades/eventos-pasados/' %} carteles{% endif %}">{% for e in g.entradas %}{{ tarjeta(e, l.estilo) }}{% endfor %}</ul>
+    <ul{% if l.estilo == "tarjetas" %} data-tandas{% endif %} class="rejilla {{ l.estilo }}{% if l.url == '/actividades/proximos-eventos/' or l.url == '/actividades/eventos-pasados/' %} carteles{% endif %}">{% for e in g.entradas %}{{ tarjeta(e, l.estilo) }}{% endfor %}</ul>
   {% else %}<p>Ahora mismo no hay nada publicado en este apartado.</p>{% endfor %}
 </div>
 {% include "lateral.njk" %}

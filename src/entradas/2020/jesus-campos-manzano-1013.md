@@ -1,4 +1,5 @@
 ---
+area: fisicas
 title: Jesús Campos Manzano
 date: 2020-07-21T15:55:01.000Z
 categorias:

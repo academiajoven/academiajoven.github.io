@@ -1,4 +1,5 @@
 ---
+corto: 'El País recoge los antibióticos ocultos que descubre el equipo de César de la Fuente'
 title: >-
   El trabajo, dirigido por el académico César de la Fuente, sobre el
   descubrimiento de antibióticos ocultos en proteínas de sistemas ajenos al

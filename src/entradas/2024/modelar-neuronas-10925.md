@@ -51,6 +51,6 @@ Es importante ajustar el nivel de detalle y la complejidad de las explicaciones 
 
 Recuerda siempre supervisar a los niños durante el experimento y asegurarte de que los materiales utilizados sean seguros para su edad. ¡Espero que disfruten construyendo y aprendiendo sobre las neuronas!
 
-![](/wp-content/uploads/2024/08/8-Modelar-neuroras-700x495.jpg)
+![Imagen de Modelar neuronas](/wp-content/uploads/2024/08/8-Modelar-neuroras-700x495.jpg)
 
-![](/wp-content/uploads/2024/08/8-Modelar-neuroras-2-700x495.jpg)
+![Imagen de Modelar neuronas](/wp-content/uploads/2024/08/8-Modelar-neuroras-2-700x495.jpg)

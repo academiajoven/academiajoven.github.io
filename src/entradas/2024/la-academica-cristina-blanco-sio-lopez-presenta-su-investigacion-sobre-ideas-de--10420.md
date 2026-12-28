@@ -1,4 +1,5 @@
 ---
+corto: 'Cristina Blanco Sío-López presenta en Princeton su investigación sobre Salvador de Madariaga'
 title: >-
   La Académica Cristina Blanco Sío-López presenta su investigación sobre ‘Ideas
   de paz global, libre circulación de personas e integración europea en la

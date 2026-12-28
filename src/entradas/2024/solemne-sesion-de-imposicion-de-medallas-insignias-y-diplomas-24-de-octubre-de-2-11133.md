@@ -23,4 +23,4 @@ permalink: >-
 -   _El Prof. Gregory Weiss recogerá su insignia de Académico de Honor_
 -   _Por primera vez se hará entrega de los diplomas de Académicos Correspondientes a los Fundadores de la Academia Joven de España._
 
-![](/wp-content/uploads/2024/10/Acto-de-Imposicion-de-Medallas.-24_10_2024_page-0001-1-700x991.jpg)
+![Imagen de Solemne sesión de imposición de medallas, insignias y diplomas: 24 de octubre de 2024](/wp-content/uploads/2024/10/Acto-de-Imposicion-de-Medallas.-24_10_2024_page-0001-1-700x991.jpg)

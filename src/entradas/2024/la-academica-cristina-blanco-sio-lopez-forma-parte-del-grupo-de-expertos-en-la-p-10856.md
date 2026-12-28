@@ -1,4 +1,5 @@
 ---
+corto: 'Cristina Blanco Sío-López, en el grupo de expertos sobre ampliación de la UE de Florencia'
 title: >-
   La académica Cristina Blanco Sío-López forma parte del grupo de expertos en la
   política de ampliación de la UE del Instituto Universitario Europeo de

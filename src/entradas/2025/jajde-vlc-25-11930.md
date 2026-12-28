@@ -29,6 +29,6 @@ El tercer bloque estará centrado en el papel de la gestión de la información 
 
 Concluiremos la Jornada con una mesa redonda que abordará el futuro de la ciencia ante estos retos con la participación de los y las ponentes de la Jornada junto con personal investigador joven.
 
-![](/wp-content/uploads/2025/03/JAJdE_Valencia_agenda_logosGVA-700x992.jpg)
+![Imagen de V Jornada de la Academia Joven de España 2025](/wp-content/uploads/2025/03/JAJdE_Valencia_agenda_logosGVA-700x992.jpg)
 
-![](/wp-content/uploads/2025/03/JAJdE_Valencia_cartel_logosGVA-700x985.jpg)
+![Imagen de V Jornada de la Academia Joven de España 2025](/wp-content/uploads/2025/03/JAJdE_Valencia_cartel_logosGVA-700x985.jpg)

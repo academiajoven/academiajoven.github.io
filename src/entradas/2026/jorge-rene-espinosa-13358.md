@@ -1,4 +1,5 @@
 ---
+area: fisicas
 title: Jorge Reñé Espinosa
 date: 2026-07-13T16:41:00.000Z
 categorias:

@@ -1,4 +1,5 @@
 ---
+corto: 'Carlos Anerillas reivindica más financiación pública para la ciencia'
 title: >-
   El académico de número Carlos Anerillas, investigador ARAID en el Instituto
   Aragonés de Ciencias de la Salud y primer oscense en incorporarse a la

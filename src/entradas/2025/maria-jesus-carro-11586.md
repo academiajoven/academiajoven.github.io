@@ -13,7 +13,7 @@ extracto: >-
 permalink: /actividades/yo-academica/maria-jesus-carro/
 ---
 
-![](/wp-content/uploads/2025/01/15.jpg)
+![Retrato de María Jesús Carro](/wp-content/uploads/2025/01/15.jpg)
 
 Licenciada en Ciencias Matemáticas por la Universidad de Extremadura (1984). Ese mismo año obtuvo un puesto de Ayudante en la Universidad de Barcelona donde realizó su tesis doctoral (director: Prof. Joan Cerdà) obteniendo su título de Doctora en Ciencias Matemáticas por esa universidad (1988). Estancia postdoctoral de 18 meses en la Universidad de Washington (St. Louis, EE.UU.), bajo la supervisión del Prof. Guido Weiss. En 1991 obtuvo el puesto de Titular de Universidad en la Universidad Autónoma de Barcelona y en 1992 en la Universidad de Barcelona. En esta última Universidad fue Catedrática desde 1993 hasta 2019, y desde agosto de ese año es Catedrática en la Universidad Complutense de Madrid.
 

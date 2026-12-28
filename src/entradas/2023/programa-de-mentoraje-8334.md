@@ -13,7 +13,7 @@ extracto: >-
 permalink: /programas/mentor-aje/programa-de-mentoraje/
 ---
 
-![](/wp-content/uploads/2023/11/Logo-modificado-Mentoraje-1-700x850.png)
+![Imagen de Programa de Mentoraje](/wp-content/uploads/2023/11/Logo-modificado-Mentoraje-1-700x850.png)
 
 El objetivo del **Programa** **Mentoraje** es proporcionar a personal investigador en etapas tempranas e intermedias de su carrera (desde estudiantes de grado a líderes de grupo júnior) una [**figura mentora entre los académicos y académicas de la Academia Joven de España**](/academicos/).
 
@@ -35,4 +35,4 @@ Para más información sobre el Programa Mentoraje diríjase a la dirección de 
 
 ### **[programa.mentoraje@academiajoven.es](mailto:programa.mentoraje@academiajoven.es)**
 
-![](/wp-content/uploads/2023/10/Diapositiva1-1-700x933.jpg)
+![Imagen de Programa de Mentoraje](/wp-content/uploads/2023/10/Diapositiva1-1-700x933.jpg)

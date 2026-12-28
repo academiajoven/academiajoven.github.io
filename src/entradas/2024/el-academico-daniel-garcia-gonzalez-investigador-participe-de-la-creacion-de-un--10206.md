@@ -1,4 +1,5 @@
 ---
+corto: 'Daniel García González participa en un modelo que simula el crecimiento de tumores de mama'
 title: >-
   El académico Daniel García González, investigador partícipe de la creación de
   un modelo computacional que simula el crecimiento biomecánico de los tumores

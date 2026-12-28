@@ -1,4 +1,5 @@
 ---
+area: vida
 title: Toni Gabaldón
 date: 2019-07-12T16:54:58.000Z
 categorias:
@@ -8,7 +9,7 @@ extracto: Vicepresidente de la Academia Joven de España.
 permalink: /academicos/academicos-correspondientes/toni-gabaldon/
 ---
 
-![](/wp-content/uploads/2019/07/ToniGabaldon.png)
+![Retrato de Toni Gabaldón](/wp-content/uploads/2019/07/ToniGabaldon.png)
 
 **Académico Fundador**
 

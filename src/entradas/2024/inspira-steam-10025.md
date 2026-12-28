@@ -13,7 +13,7 @@ extracto: >-
 permalink: /actividades/yo-academica/inspira-steam/
 ---
 
-![](/wp-content/uploads/2024/02/25.-InspiraSTEAM-700x394.jpg)
+![Retrato de Inspira STEAM](/wp-content/uploads/2024/02/25.-InspiraSTEAM-700x394.jpg)
 
 El principal objetivo de Inspira STEAM es incrementar el interés de los jóvenes hacia las áreas STEAM, especialmente entre las chicas, y promover las vocaciones científico-tecnológicas desde educación primaria, proporcionando referentes femeninos cercanos, las mentoras, y trabajando con ellas los aspectos que se han identificado que condicionan la elección de estudios a las chicas (ver figura 1). Estas mujeres (científicas y tecnólogas) trabajan con las chicas y chicos en seis sesiones de una hora de duración aproximada, en horario lectivo, abordando temas como qué son las STEAM y su relevancia en nuestra sociedad, los estereotipos, los estudios y profesiones STEAM, o los referentes femeninos en ciencia y tecnología a lo largo de la historia, actuales y cercanas. El objetivo de estas sesiones es ayudar a disipar las dudas y objeciones sobre estas profesiones, aclarar sus motivaciones y fortalecer su autoestima para iniciar el camino de la carrera, si así lo desean. Desde hace unos años también se han incorporado mentores al equipo de facilitadores, apoyando el trabajo que ellas realizan en el aula y, sobre todo, trabajando con los chicos en la sensibilización, conocimiento y reconocimiento de las áreas STEAM y de la contribución de las mujeres y los hombres a las mismas.
 
@@ -32,7 +32,7 @@ El proyecto se lleva a cabo en el aula, en horario lectivo, a lo largo de 6 sesi
   
 Las claves del proyecto son:
 
-![](/wp-content/uploads/2024/02/inspira-imagen-700x525.jpg)
+![Retrato de Inspira STEAM](/wp-content/uploads/2024/02/inspira-imagen-700x525.jpg)
 
 > [Inspira](https://inspirasteam.net/)
 

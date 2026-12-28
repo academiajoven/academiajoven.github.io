@@ -1,4 +1,5 @@
 ---
+area: vida
 title: Manuel Irimia
 date: 2021-07-02T16:40:30.000Z
 categorias:

@@ -1,4 +1,5 @@
 ---
+corto: 'Javier García Martínez defiende que continúe el desarrollo de la inteligencia artificial'
 title: >-
   Javier García Martínez Presidente de la Academia Joven, se suma a la defensa a
   que el desarrollo de la Inteligencia Artificial debe continuar “por el bien

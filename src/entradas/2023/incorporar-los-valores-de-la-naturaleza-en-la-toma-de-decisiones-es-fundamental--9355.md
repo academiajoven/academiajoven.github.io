@@ -1,4 +1,5 @@
 ---
+corto: 'Nature publica un artículo con Ignacio Palomo sobre los valores de la naturaleza'
 title: >-
   Incorporar los valores de la naturaleza en la toma de decisiones es
   fundamental para la sostenibilidad, según publica hoy Nature en un artículo en

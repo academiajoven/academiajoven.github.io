@@ -18,4 +18,8 @@ enlace: https://periodico.es/articulo
 
 Con `enlace`, la tarjeta lleva a ese sitio. Sin `enlace`, escribe el texto debajo y añade `permalink: /noticias/mi-noticia/`.
 
-Para verla en tu ordenador: `npm install` y `npm start`. `npm run importar` vuelve a traer todo desde WordPress y sobrescribe `src/entradas` y `src/paginas`; úsalo solo durante la migración.
+Campos opcionales: `corto` es el titular breve que se ve en las tarjetas (el completo sigue en `title`). En los eventos, `evento` es la fecha (`2027-03-17`), `lugar` el sitio e `inscripcion` el enlace al formulario. En las fichas de académicos, `area` puede ser `vida`, `fisicas` o `sociales`.
+
+La convocatoria abierta se edita en `src/_data/intros.json` y en `src/index.njk`.
+
+Para verla en tu ordenador: `npm install` y `npm start`.

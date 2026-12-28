@@ -14,4 +14,4 @@ permalink: /eventos-2025/30th-international-conference-on-low-temperatur-physics
 
 El 4 y 5 de agosto, la Academia Joven, de manos del académico correspondiente, Javier M. Moguerza, patrocinó un evento satélite a la 30th International Conference on Low Temperatur Physics, “Quantum Turbulence en Madrid”, celebrado en el campus de Puerta de Toledo de la Universidad Carlos III de Madrid.
 
-![](/wp-content/uploads/2026/01/Imagen6.png)
+![Imagen de 30TH INTERNATIONAL CONFERENCE ON LOW TEMPERATUR PHYSICS](/wp-content/uploads/2026/01/Imagen6.png)

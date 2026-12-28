@@ -1,4 +1,5 @@
 ---
+corto: 'César de la Fuente analiza en ABC el supuesto caso de peste neumónica en Rusia'
 title: >-
   El académico correspondiente César de la Fuente, investigador experto en
   resistencia antibiótica, analiza en ABC el supuesto caso de peste neumónica en

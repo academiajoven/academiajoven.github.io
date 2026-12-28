@@ -1,4 +1,5 @@
 ---
+corto: 'Víctor Vilarrasa publica un artículo en The Conversation'
 title: >-
   Nuestro académico Víctor Vilarasa, Investigador en Geoenergías, Instituto
   Mediterráneo de Estudios Avanzados (IMEDEA – CSIC – UIB), publica un artículo

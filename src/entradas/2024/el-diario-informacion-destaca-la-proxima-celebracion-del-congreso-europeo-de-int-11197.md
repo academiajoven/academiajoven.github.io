@@ -1,4 +1,5 @@
 ---
+corto: 'La Academia participará en el congreso europeo de inteligencia que recoge Información'
 title: >-
   El diario Información destaca la próxima celebración del Congreso Europeo de
   Inteligencia destacando la participación de la Real Academia de Ingeniería de

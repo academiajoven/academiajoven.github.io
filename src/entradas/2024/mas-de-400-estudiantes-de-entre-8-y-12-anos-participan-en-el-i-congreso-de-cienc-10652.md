@@ -1,4 +1,5 @@
 ---
+corto: 'Más de 400 estudiantes participan en el I Congreso de Ciencia para Escolares'
 title: >-
   Más de 400 estudiantes de entre 8 y 12 años participan en el I Congreso de
   Ciencia para Escolares organizado por la AJdE y la UGR.Recoge la noticia el

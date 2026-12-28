@@ -1,4 +1,5 @@
 ---
+corto: 'El secretario de la Academia participa en el foro «Teófilo Hernando» de jóvenes investigadores'
 title: >-
   El Secretario Académico participa en la mesa presidencial del Foro “Teófilo
   Hernando” de Jóvenes Investigadores (XVII conferencia) en la Real Academia

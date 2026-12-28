@@ -1,4 +1,5 @@
 ---
+corto: 'Javier García expondrá sus avances en química verde ante el Comité de los Nobel'
 title: >-
   El académico correspondiente, Javier García, expondrá sus avances en química
   verde ante el Comité de los Premios Nobel. Noticia publicada en la Cadena Ser.

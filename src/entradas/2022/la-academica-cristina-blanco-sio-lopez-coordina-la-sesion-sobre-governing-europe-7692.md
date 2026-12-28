@@ -1,4 +1,5 @@
 ---
+corto: 'Cristina Blanco Sío-López coordina una sesión sobre educación europea en la conferencia del CES'
 title: >-
   La académica Cristina Blanco Sío-López coordina la sesión sobre ‘Governing
   European Education’ en la Conferencia Anual del Council for European Studies

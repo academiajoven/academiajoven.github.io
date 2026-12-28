@@ -1,4 +1,5 @@
 ---
+corto: 'La SER entrevista a Cristina Blanco Sío-López sobre el valor de la Historia'
 title: >-
   Entrevista de la Cadena SER a la Académica Correspondiente Cristina Blanco
   Sío-López sobre el valor de la Historia y las Humanidades frente a la

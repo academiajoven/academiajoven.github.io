@@ -1,4 +1,5 @@
 ---
+corto: 'Cuatro académicos participan en la X edición de «El País con tu futuro»'
 title: >-
   Los académicos Daniel García, Juan Antonio Mayoral, José J. Baldoví y el
   académico correspondiente Javier García participaron en la X Edición El País

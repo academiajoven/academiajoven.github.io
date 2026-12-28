@@ -13,7 +13,7 @@ extracto: >-
 permalink: /actividades/yo-academica/cintia-folgueira-cobos-2/
 ---
 
-![](/wp-content/uploads/2025/11/203.-Cintia-Folgueira-Cobos-700x394.jpg)
+![Retrato de Cintia Folgueira Cobos](/wp-content/uploads/2025/11/203.-Cintia-Folgueira-Cobos-700x394.jpg)
 
 Desde pequeña siempre sentí una gran curiosidad por entender cómo funcionan las cosas. Recuerdo que una vez intenté hacer mi propio experimento: puse unos huevos comprados en el supermercado bajo una manta, convencida de que con el calor podrían nacer pollitos. No fue así, por supuesto, y los huevos acabaron pudriéndose. Fue mi primera decepción científica… pero también la primera lección: en ciencia hay que tener paciencia, persistir y buscar siempre el porqué de las cosas.
 

@@ -1,4 +1,5 @@
 ---
+corto: 'Cristina Blanco Sío-López publica «Wellbeing and Post-Migration» en EuropeNow'
 title: >-
   Artículo de nuestra académica Cristina Blanco Sío-López sobre ‘Wellbeing and
   Post-Migration’ en EuropeNow, publicado por el Council for European Studies

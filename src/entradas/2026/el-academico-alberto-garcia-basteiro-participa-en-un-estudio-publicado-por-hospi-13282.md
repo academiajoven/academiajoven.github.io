@@ -1,4 +1,5 @@
 ---
+corto: 'Alberto García-Basteiro analiza el cribado de tuberculosis en pacientes con VIH'
 title: >-
   El académico Alberto García-Basteiro participa en un estudio publicado por
   Hospital Clínic Barcelona que analiza el impacto del cribado ampliado de

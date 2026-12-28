@@ -1,4 +1,5 @@
 ---
+corto: 'Nerea Zabaleta se incorpora a la Academia en la promoción de 2026'
 title: >-
   La recién nombrada académica de número Nerea Zabaleta, investigadora principal
   del Grupo de Desarrollo de Tecnologías de Transferencia de Genes del Cima

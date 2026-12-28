@@ -12,7 +12,7 @@ extracto: >-
 permalink: /actividades/yo-academica/laura-mezquita/
 ---
 
-![](/wp-content/uploads/2026/03/208.-Laura-Mezquita.jpg)
+![Retrato de Laura Mezquita](/wp-content/uploads/2026/03/208.-Laura-Mezquita.jpg)
 
 Puedes saber más sobre la Dra. Laura Mezquita en:
 

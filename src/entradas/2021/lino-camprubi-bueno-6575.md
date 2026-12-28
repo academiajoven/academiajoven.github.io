@@ -1,4 +1,5 @@
 ---
+area: sociales
 title: Lino Camprubí Bueno
 date: 2021-07-02T13:11:07.000Z
 categorias:

@@ -1,4 +1,5 @@
 ---
+corto: 'César de la Fuente y Luis Pedro Coelho revelan un arsenal contra los microbios resistentes'
 title: >-
   El académico César de la Fuente y el portugués Luis Pedro Coelho revelan con
   computación aplicada a la biología un potencial arsenal contra la resistencia

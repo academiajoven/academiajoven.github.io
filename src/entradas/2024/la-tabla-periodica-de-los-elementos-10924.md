@@ -25,6 +25,6 @@ https://iupac.org/periodic-table-challenge/
 **Coste aproximado:** 0€  
 **Edad:** Estudiantes de primaria y secundaria
 
-![](/wp-content/uploads/2024/08/12-Tabla-periodica-700x495.jpg)
+![Imagen de La tabla periódica de los elementos](/wp-content/uploads/2024/08/12-Tabla-periodica-700x495.jpg)
 
-![](/wp-content/uploads/2024/08/12-Tabla-periodica-2-700x495.jpg)
+![Imagen de La tabla periódica de los elementos](/wp-content/uploads/2024/08/12-Tabla-periodica-2-700x495.jpg)

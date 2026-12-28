@@ -13,7 +13,7 @@ extracto: >-
 permalink: /actividades/yo-academica/aitziber-lopez-cortajarena/
 ---
 
-![](/wp-content/uploads/2025/12/206.-Aitziber-Lopez-Cortajarena.jpg)
+![Retrato de Aitziber López Cortajarena](/wp-content/uploads/2025/12/206.-Aitziber-Lopez-Cortajarena.jpg)
 
 Yo llegué a la ciencia casi por accidente, impulsada por la fascinación que tenía de niña por descubrir cómo funcionan las cosas.  Me interesaba la ciencia, pero en aquel momento no era consciente de que pudiera dedicarme profesionalmente a ella.
 

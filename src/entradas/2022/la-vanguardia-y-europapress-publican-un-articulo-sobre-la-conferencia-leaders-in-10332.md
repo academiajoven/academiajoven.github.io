@@ -1,4 +1,5 @@
 ---
+corto: 'La prensa destaca «Leaders in tech», la conferencia en la que participa Guiomar Niso'
 title: >-
   La Vanguardia y EuropaPress publican un artículo sobre la conferencia ‘Leaders
   in tech’ que tuvo lugar en Bilbao, y donde participa Guiomar Niso, junto con

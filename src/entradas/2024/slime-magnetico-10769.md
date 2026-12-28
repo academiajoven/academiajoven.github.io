@@ -50,6 +50,6 @@ Total: 82,50€
     Duración: 50-60 minutos  
     Edad: Primaria, secundaria y bachillerato, entre 8 y 18 años. La actividad y el grado de profundidad en la explicación del fundamento teórico de la misma se adecuará a la edad y el nivel de compresión de los alumnos y alumnas.
 
-![](/wp-content/uploads/2024/08/2-slime-magnetico-700x495.jpg)
+![Imagen de Slime Magnético](/wp-content/uploads/2024/08/2-slime-magnetico-700x495.jpg)
 
-![](/wp-content/uploads/2024/08/2-slime-magetico-700x495.jpg)
+![Imagen de Slime Magnético](/wp-content/uploads/2024/08/2-slime-magetico-700x495.jpg)

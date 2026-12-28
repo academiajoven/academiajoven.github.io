@@ -1,5 +1,6 @@
 ---
 title: La Academia Joven de España nombra 13 nuevos Académicos
+archivo: true
 permalink: /la-academia-joven-de-espana-nombra-13-nuevos-academicos/
 ---
 

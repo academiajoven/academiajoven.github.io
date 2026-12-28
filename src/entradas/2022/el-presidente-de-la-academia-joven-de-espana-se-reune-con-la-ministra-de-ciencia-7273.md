@@ -18,8 +18,8 @@ permalink: >-
 
 Diana Morant, Ministra de Ciencia e Innovación, recibe al presidente de la Academia Joven de España para abordar retos comunes: visibilizar a los mejores investigadores e investigadoras jóvenes de nuestro país y fomentar las vocaciones científicas en edades tempranas. [**Más información…**](https://twitter.com/DianaMorantR/status/1498306092572499969)
 
--   ![](/wp-content/uploads/2022/08/FMsHeNiWUAEm-ob-700x700.jpg)
+-   ![Imagen de El presidente de la Academia Joven de España se reúne con la Ministra de Ciencia e Innovación, Diana Morant](/wp-content/uploads/2022/08/FMsHeNiWUAEm-ob-700x700.jpg)
     
--   ![](/wp-content/uploads/2022/08/FMsHgyOWUAcOqhh-700x394.jpg)
+-   ![Imagen de El presidente de la Academia Joven de España se reúne con la Ministra de Ciencia e Innovación, Diana Morant](/wp-content/uploads/2022/08/FMsHgyOWUAcOqhh-700x394.jpg)
     
--   ![](/wp-content/uploads/2022/08/FMsHiFKXoAcHxQ5-700x466.jpg)
+-   ![Imagen de El presidente de la Academia Joven de España se reúne con la Ministra de Ciencia e Innovación, Diana Morant](/wp-content/uploads/2022/08/FMsHiFKXoAcHxQ5-700x466.jpg)

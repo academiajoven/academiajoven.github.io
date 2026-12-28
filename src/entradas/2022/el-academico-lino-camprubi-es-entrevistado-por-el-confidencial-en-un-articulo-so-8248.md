@@ -1,4 +1,5 @@
 ---
+corto: 'El Confidencial entrevista a Lino Camprubí sobre el papa Francisco, los jesuitas y el Opus Dei'
 title: >-
   El académico Lino Camprubí es entrevistado por El Confidencial en un artículo
   sobre «Navajazo en El Vaticano: el papa Francisco y el ajuste de cuentas de

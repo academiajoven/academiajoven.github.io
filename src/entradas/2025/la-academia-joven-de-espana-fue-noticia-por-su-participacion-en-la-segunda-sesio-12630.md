@@ -1,4 +1,5 @@
 ---
+corto: 'La Academia participa en el IV Fórum Europeo de Inteligencia Artificial'
 title: >-
   La Academia Joven de España fue noticia por su participación en la segunda
   sesión del IV Fórum Europeo de Inteligencia Artificial, en la que

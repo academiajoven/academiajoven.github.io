@@ -12,7 +12,7 @@ extracto: >-
 permalink: /eventos-2024/i-congreso-de-ciencia-para-escolares/
 ---
 
-![](/wp-content/uploads/2024/03/CARTEL-I-CONGRESO-CIENCIA-ESCOLARES-700x990.jpg)
+![Imagen de I Congreso de Ciencia para Escolares](/wp-content/uploads/2024/03/CARTEL-I-CONGRESO-CIENCIA-ESCOLARES-700x990.jpg)
 
 **Granada, 7 de junio 2024**
 

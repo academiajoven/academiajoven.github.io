@@ -1,4 +1,5 @@
 ---
+corto: 'Borja Franco habla en «Investigadores por el Mundo» sobre el islam en el Mediterráneo'
 title: >-
   El académico Borja Franco Llopis fue entrevistado en el programa de radio
   científico Investigadores por el Mundo, donde compartió su trayectoria

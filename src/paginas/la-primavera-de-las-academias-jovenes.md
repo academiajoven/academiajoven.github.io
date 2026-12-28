@@ -1,5 +1,6 @@
 ---
 title: La Primavera de las Academias Jóvenes
+archivo: true
 permalink: /la-primavera-de-las-academias-jovenes/
 ---
 

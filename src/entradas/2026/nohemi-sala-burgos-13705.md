@@ -13,7 +13,7 @@ extracto: >-
 permalink: /actividades/yo-academica/nohemi-sala-burgos/
 ---
 
-![](/wp-content/uploads/2026/10/308.-Nohemi-Sala.jpg)
+![Retrato de Nohemi Sala Burgos](/wp-content/uploads/2026/10/308.-Nohemi-Sala.jpg)
 
 De pequeña tenía claro que mi mundo estaba en la naturaleza: el campo, explorar, descubrir y hacerme preguntas. Aunque en el colegio no tuve referentes en la paleontología, a lo largo de mi vida he tenido la suerte de cruzarme con personas que me han inspirado y de estar atenta para aprender de ellas. En el instituto,  una profesora, Cristina, me descubrió la geología y me enseñó cuántas preguntas podemos responder simplemente observando nuestro planeta. No lo dudé y estudié Geología. Lo volvería a hacer si volviese a empezar.
 

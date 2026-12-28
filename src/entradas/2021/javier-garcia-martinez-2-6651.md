@@ -1,4 +1,5 @@
 ---
+area: fisicas
 title: Javier García Martínez
 date: 2021-11-02T20:13:36.000Z
 categorias:

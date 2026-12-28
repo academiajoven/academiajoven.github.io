@@ -1,4 +1,5 @@
 ---
+corto: 'Nature Biotechnology entrevista a César de la Fuente, pionero en IA para antibióticos'
 title: >-
   El académico César de la Fuente entrevistado por Nature Biotechnology como uno
   de los pioneros en los campos emergentes de la IA para el descubrimiento de

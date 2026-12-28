@@ -1,4 +1,5 @@
 ---
+corto: 'Cristina Blanco Sío-López, Visiting Fellow y miembro de Clare Hall, en Cambridge'
 title: >-
   La Académica Cristina Blanco Sío-López es seleccionada como Visiting Fellow y
   Miembro de Clare Hall, el College for Advanced Studies de la University of

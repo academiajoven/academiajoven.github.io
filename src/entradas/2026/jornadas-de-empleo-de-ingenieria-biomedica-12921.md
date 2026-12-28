@@ -13,4 +13,4 @@ permalink: /representacion-institucional/jornadas-de-empleo-de-ingenieria-biomed
 
 La Academia Joven, representada por el Académico Secretario, Daniel García González, participó como jurado en el hackathon celebrado ene l campus de la UC3M, donde a los estudiantes se les presentaron retos que debían resolver. 
 
-![](/wp-content/uploads/2026/01/Imagen9.jpg)
+![Imagen de JORNADAS DE EMPLEO DE INGENIERÍA BIOMÉDICA](/wp-content/uploads/2026/01/Imagen9.jpg)

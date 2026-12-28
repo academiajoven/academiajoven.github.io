@@ -13,7 +13,7 @@ extracto: >-
 permalink: /actividades/yo-academica/fundacion-maldita-es/
 ---
 
-![](/wp-content/uploads/2024/04/Maldita-700x394.jpg)
+![Retrato de Fundación Maldita.es](/wp-content/uploads/2024/04/Maldita-700x394.jpg)
 
 ¿Sabías que solamente **una de cada cuatro intervenciones de fuentes científicas en los medios de comunicación es de una mujer**? En Maldita.es no nos es fácil escapar de las inercias del sector, pero lo intentamos.
 

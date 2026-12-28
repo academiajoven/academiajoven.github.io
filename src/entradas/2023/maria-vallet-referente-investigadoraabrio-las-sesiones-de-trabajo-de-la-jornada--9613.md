@@ -1,4 +1,5 @@
 ---
+corto: 'María Vallet abre la jornada «Ciencia en la periferia» de la Academia'
 title: >-
   María Vallet, referente investigadora,abrió las sesiones de trabajo de la
   jornada “Ciencia en la periferia: del problema particular a la solución

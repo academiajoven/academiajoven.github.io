@@ -1,4 +1,5 @@
 ---
+corto: 'Javier García Martínez agradece el recuerdo de su Premio Importantes'
 title: >-
   Javier G. Martínez, presidente de la Academia Joven, agradece al diario
   Información.es por recordar el reconocimiento que recibió Premio Importantes

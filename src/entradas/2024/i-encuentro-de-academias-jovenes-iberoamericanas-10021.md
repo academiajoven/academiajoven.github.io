@@ -11,7 +11,7 @@ extracto: >-
 permalink: /eventos-2024/i-encuentro-de-academias-jovenes-iberoamericanas/
 ---
 
-![](/wp-content/uploads/2024/02/I-Encuentro-AJ-Iberoamericanas2-700x350.jpg)
+![Imagen de I Encuentro de Academias Jóvenes Iberoamericanas](/wp-content/uploads/2024/02/I-Encuentro-AJ-Iberoamericanas2-700x350.jpg)
 
 El pasado 12 de abril tuvo lugar online el I Encuentro de las Academias Jóvenes Iberoamericanas con el objetivo principal de buscar puntos comunes y crear sinergias entre todas.
 
@@ -53,4 +53,4 @@ Se establece como misión principal de este encuentro de Academias Jóvenes iden
 
 Colombia se ocupará de organizar la próxima reunión tentativamente en el mes de junio.
 
-![](/wp-content/uploads/2024/03/unnamed-700x535.png)
+![Imagen de I Encuentro de Academias Jóvenes Iberoamericanas](/wp-content/uploads/2024/03/unnamed-700x535.png)

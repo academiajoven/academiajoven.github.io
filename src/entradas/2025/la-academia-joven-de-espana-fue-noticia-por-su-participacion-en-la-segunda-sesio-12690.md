@@ -1,4 +1,5 @@
 ---
+corto: 'Rosa Fernández lidera FANTASIA, una IA que predice funciones de proteínas'
 title: >-
   La Academia Joven de España fue noticia por su participación en la segunda
   sesión del IV Fórum Europeo de Inteligencia Artificial, en la que La académica

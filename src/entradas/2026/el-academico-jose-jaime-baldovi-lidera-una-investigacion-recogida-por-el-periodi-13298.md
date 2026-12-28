@@ -1,4 +1,5 @@
 ---
+corto: 'José J. Baldoví abre una nueva vía para diseñar materiales altermagnéticos'
 title: >-
   El académico José Jaime Baldoví lidera una investigación, recogida por El
   Periódic, que abre una nueva vía para diseñar materiales altermagnéticos

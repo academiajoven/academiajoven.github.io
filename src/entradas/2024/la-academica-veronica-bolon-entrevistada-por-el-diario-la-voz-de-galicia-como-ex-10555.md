@@ -1,4 +1,5 @@
 ---
+corto: 'La Voz de Galicia entrevista a Verónica Bolón sobre IA de bajo consumo'
 title: >-
   La académica Verónica Bolón entrevistada por el diario La Voz de Galicia, como
   experta en el desarrollo de una inteligencia artificial de bajo consumo.

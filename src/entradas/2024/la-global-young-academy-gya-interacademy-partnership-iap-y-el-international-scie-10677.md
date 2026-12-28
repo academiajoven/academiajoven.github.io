@@ -1,4 +1,5 @@
 ---
+corto: 'Un informe de GYA, IAP e ISC destaca las buenas prácticas de la Academia'
 title: >-
   La Global Young Academy (GYA), InterAcademy Partnership (IAP) y el
   International Science Council (ISC) presentan un informe en el que abordan la

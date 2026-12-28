@@ -1,4 +1,5 @@
 ---
+corto: 'Manuel Souto participa en el desarrollo de semiconductores orgánicos porosos'
 title: >-
   El académico de número Manuel Souto (CiQUS-USC) participa en el desarrollo de
   materiales orgánicos porosos semiconductores que no requieren dopantes,

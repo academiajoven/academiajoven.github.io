@@ -1,4 +1,5 @@
 ---
+corto: 'Cristina Blanco Sío-López, experta invitada sobre «Solidarity as Fairness»'
 title: >-
   La Académica Cristina Blanco Sío-López es Experta Invitada sobre ‘Solidarity
   as Fairness’ para la ESIL, la Odysseus Network y la Human Rights Research

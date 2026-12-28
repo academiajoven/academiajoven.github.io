@@ -1,4 +1,5 @@
 ---
+corto: 'La Voz de Galicia entrevista a Cristina Blanco Sío-López sobre el análisis crítico de la historia'
 title: >-
   Entrevista de La Voz de Galicia a la Académica Correspondiente Cristina Blanco
   Sío-López por su entrevista sobre el valor del análisis crítico de la historia

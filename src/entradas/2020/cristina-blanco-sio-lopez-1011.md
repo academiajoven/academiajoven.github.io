@@ -1,4 +1,5 @@
 ---
+area: sociales
 title: Cristina Blanco Sío-López
 date: 2020-07-21T15:53:17.000Z
 categorias:

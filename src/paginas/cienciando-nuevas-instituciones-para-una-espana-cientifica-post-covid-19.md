@@ -1,5 +1,6 @@
 ---
 title: 'Cienciando: ¿Nuevas instituciones para una España científica post-COVID-19?'
+archivo: true
 permalink: /cienciando-nuevas-instituciones-para-una-espana-cientifica-post-covid-19/
 ---
 

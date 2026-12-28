@@ -1,4 +1,5 @@
 ---
+area: vida
 title: Ignacio Palomo
 date: 2019-07-12T16:59:58.000Z
 categorias:

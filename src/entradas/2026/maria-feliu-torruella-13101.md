@@ -13,7 +13,7 @@ extracto: >-
 permalink: /actividades/yo-academica/maria-feliu-torruella/
 ---
 
-![](/wp-content/uploads/2026/03/301.-Maria-Feliu.jpg)
+![Retrato de Maria Feliu Torruella](/wp-content/uploads/2026/03/301.-Maria-Feliu.jpg)
 
 De pequeña quería ser maestra. ¡¡lo tenía clarísimo!! Me gustaba aprender y enseñar y creo que, esto, me ha acompañado toda la vida. Y creo que siempre he tenido ganas de aprender, las sigo teniendo. De pequeña siempre me preguntaba por el funcionamiento, el origen o la historia de las cosas que me rodeaban y esto me ha llevado, seguramente, a dedicarme a lo que hago. 
 

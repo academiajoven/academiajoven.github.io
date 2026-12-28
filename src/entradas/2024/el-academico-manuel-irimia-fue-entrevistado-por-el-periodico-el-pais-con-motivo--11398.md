@@ -1,4 +1,5 @@
 ---
+corto: 'Manuel Irimia presenta en El País el primer programa de genómica médica evolutiva'
 title: >-
   El académico Manuel Irimia fue entrevistado por el periódico El País con
   motivo de la presentación del primer programa conjunto de investigación en

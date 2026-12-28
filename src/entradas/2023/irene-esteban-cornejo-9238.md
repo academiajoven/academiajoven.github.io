@@ -1,4 +1,5 @@
 ---
+area: vida
 title: Irene Esteban Cornejo
 date: 2023-07-28T14:00:00.000Z
 categorias:

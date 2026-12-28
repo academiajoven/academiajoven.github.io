@@ -1,4 +1,5 @@
 ---
+corto: 'Marta Sánchez explica la movilidad prehistórica en los Pirineos a través del sílex'
 title: >-
   La académica Marta Sánchez fue entrevistada por el equipo de comunicación de
   la revista de la Universidad de Barcelona como experta en el estudio de la

@@ -87,6 +87,6 @@ Los niños y niñas disponen de diversos botes opacos con distintos materiales. 
   
 Enlaces de interés (opcional): Como crear una mesa de luz casera: https://www.youtube.com/watch?v=v-Yvzc2x3aE
 
-![](/wp-content/uploads/2024/08/3-Rincon-de-los-sentidos-700x495.jpg)
+![Imagen de Rincón de los sentidos](/wp-content/uploads/2024/08/3-Rincon-de-los-sentidos-700x495.jpg)
 
-![](/wp-content/uploads/2024/08/3-Rincon-de-los-sentidos-2-700x495.jpg)
+![Imagen de Rincón de los sentidos](/wp-content/uploads/2024/08/3-Rincon-de-los-sentidos-2-700x495.jpg)

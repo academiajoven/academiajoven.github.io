@@ -1,4 +1,5 @@
 ---
+corto: 'Artículo de Cristina Blanco Sío-López sobre inteligencia artificial y humanidades digitales'
 title: >-
   Artículo de la académica Cristina Blanco Sío-López sobre Inteligencia
   Artificial y Humanidades Digitales para el monográfico de la Marie Curie

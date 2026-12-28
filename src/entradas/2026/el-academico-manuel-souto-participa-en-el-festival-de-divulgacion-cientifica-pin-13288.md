@@ -1,4 +1,5 @@
 ---
+corto: 'Manuel Souto participa en Pint of Science en Vigo'
 title: >-
   El académico Manuel Souto participa en el festival de divulgación científica
   Pint of Science en Vigo, acercando la ciencia a los bares en un formato

@@ -1,4 +1,5 @@
 ---
+corto: 'Beatriz Pelaz habla de «La química de las nanomáquinas» en El Diario de Castilla y León'
 title: >-
   El Diario de Castilla y León del periódico el Mundo entrevista a la académica
   Betriz Pelaz en su sección de Personaje Único, para hablar de «La química de

@@ -1,4 +1,5 @@
 ---
+corto: 'Rosa Fernández explica en RNE cómo las especies conquistaron la tierra firme'
 title: >-
   La académica de número Rosa Fernández, científica titular del CSIC en el
   Institut de Biologia Evolutiva (IBE, CSIC-Universitat Pompeu Fabra), participó

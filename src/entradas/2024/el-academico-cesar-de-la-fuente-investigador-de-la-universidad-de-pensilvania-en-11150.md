@@ -1,4 +1,5 @@
 ---
+corto: 'RTVE entrevista a César de la Fuente sobre IA y resistencia a los antibióticos'
 title: >-
   El académico César de la Fuente, investigador de la Universidad de
   Pensilvania, entrevistado por RTVE por su investigación sobre la resistencia

@@ -1,4 +1,5 @@
 ---
+corto: 'Marta Sánchez escribe en The Conversation sobre el yacimiento de Montlleó'
 title: >-
   La académica Marta Sánchez publica un artículo sobre Montlleó un yacimiento
   magdaleniense de alta montaña al aire libre en los Pirineos catalanes en la

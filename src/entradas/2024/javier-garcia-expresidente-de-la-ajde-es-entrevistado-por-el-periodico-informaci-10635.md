@@ -1,4 +1,5 @@
 ---
+corto: 'Javier García Martínez defiende una UE fuerte en ciencia e innovación'
 title: >-
   Javier García Martínez, expresidente de la AJdE, es entrevistado por el
   periódico Información defendiendo una UE fuerte para hacer competencia desde

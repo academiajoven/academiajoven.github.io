@@ -16,4 +16,4 @@ permalink: >-
 
 [https://eventos.urjc.es/148804/detail/cv-40-4th-edition-human-centred-artificial-intelligence-how-to-hallucinate-around-the-turing-trap.html](https://eventos.urjc.es/148804/detail/cv-40-4th-edition-human-centred-artificial-intelligence-how-to-hallucinate-around-the-turing-trap.html)
 
-![](/wp-content/uploads/2026/09/Curso-IA-2026-700x933.jpg)
+![Imagen de 4th Edition Human-centred Artificial Intelligence: How to hallucinate around the Turing Trap?](/wp-content/uploads/2026/09/Curso-IA-2026-700x933.jpg)

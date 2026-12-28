@@ -1,4 +1,5 @@
 ---
+corto: 'Jesús Campos defiende en ABC una carrera investigadora más flexible'
 title: >-
   El académico correspondiente Jesús Campos, defiende en una entrevista con ABC
   de Sevilla que los científicos no deberían ser funcionarios, reivindicando un

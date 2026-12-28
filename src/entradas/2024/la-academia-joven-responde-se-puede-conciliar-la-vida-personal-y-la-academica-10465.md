@@ -13,7 +13,7 @@ permalink: >-
   /eventos-2024/la-academia-joven-responde-se-puede-conciliar-la-vida-personal-y-la-academica/
 ---
 
-![](/wp-content/uploads/2024/09/La-Academia-Joven-Responde-Conciliacion-700x350.jpg)
+![Imagen de La AJdE y AMIT responde: ¿Se puede conciliar la vida personal y la académica?](/wp-content/uploads/2024/09/La-Academia-Joven-Responde-Conciliacion-700x350.jpg)
 
 La Academia Joven de España  y la Asociación de Mujeres Investigadoras y Tecnólogas, celebrarán una reunión abierta en la que nuestras Académicas y Académicos y miembros de AMIT responderán a personal de investigación sobre todas aquellas dudas o inquietudes relacionadas con la conciliación familiar y profesional, tratando temas como la movilidad internacional, la maternidad, la paternidad o los cuidados. 
 

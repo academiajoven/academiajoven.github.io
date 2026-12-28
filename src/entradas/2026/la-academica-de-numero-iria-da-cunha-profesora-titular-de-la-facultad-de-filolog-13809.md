@@ -1,4 +1,5 @@
 ---
+corto: 'Iria da Cunha presenta en Argentina la nueva versión de arText'
 title: >-
   La académica de número Iria da Cunha, profesora titular de la Facultad de
   Filología de la UNED, presentó la nueva versión de arText, un redactor

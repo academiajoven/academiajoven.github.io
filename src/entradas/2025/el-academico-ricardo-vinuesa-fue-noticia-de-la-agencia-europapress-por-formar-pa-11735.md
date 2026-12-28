@@ -1,4 +1,5 @@
 ---
+corto: 'Ricardo Vinuesa evalúa cómo resuelve problemas en catalán la inteligencia artificial'
 title: >-
   El académico Ricardo Vinuesa fue noticia de la agencia Europapress por formar
   parte de un estudio que evalúa el rendimiento de modelos de IA en la

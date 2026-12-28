@@ -14,7 +14,7 @@ permalink: >-
   /eventos-anteriores/iii-webinar-aje-como-la-ciencia-espanola-esta-contribuyendo-a-la-lucha-contra-el-covid-19/
 ---
 
-![](/wp-content/uploads/2020/05/banner-aje-iii-webinar-700x351.jpg)
+![Imagen de III Webinar de la Academia Joven de España: Cómo la ciencia española está contribuyendo a la lucha contra el COVID-19](/wp-content/uploads/2020/05/banner-aje-iii-webinar-700x351.jpg)
 
 La Academia Joven de España organiza el III Webinar sobre cómo la ciencia española está contribuyendo a la lucha contra el COVID-19.  
 Fecha: Martes, 19 de mayo de 2020  

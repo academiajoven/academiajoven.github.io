@@ -13,7 +13,7 @@ extracto: >-
 permalink: /actividades/yo-academica/asociacion-de-mujeres-investigadoras-y-tecnologas/
 ---
 
-![](/wp-content/uploads/2025/01/13.jpg)
+![Retrato de Asociación de Mujeres Investigadoras y Tecnólogas](/wp-content/uploads/2025/01/13.jpg)
 
 Para cumplir sus objetivos, AMIT apoya acciones destinadas a:
 

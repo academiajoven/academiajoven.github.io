@@ -1,9 +1,10 @@
 ---
 title: Crafting a Winning ERC Proposal
+archivo: true
 permalink: /crafting-a-winning-erc-proposal/
 ---
 
-![](/wp-content/uploads/2021/10/Workshop-ERC.png)
+![Cartel del taller Crafting a Winning ERC Proposal](/wp-content/uploads/2021/10/Workshop-ERC.png)
 
 **[The event programme](/wp-content/uploads/2021/10/Workshop-ERC.pdf)**
 

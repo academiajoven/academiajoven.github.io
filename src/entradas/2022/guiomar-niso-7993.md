@@ -1,4 +1,5 @@
 ---
+area: vida
 title: Guiomar Niso
 date: 2022-07-13T15:34:53.000Z
 categorias:

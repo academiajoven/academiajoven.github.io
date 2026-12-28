@@ -1,4 +1,5 @@
 ---
+corto: 'Carlos Anerillas pide no desatender al talento que ha regresado a España'
 title: >-
   El académico de número Carlos Anerillas reclama en una entrevista que no se
   deje desatendido al talento investigador que ha regresado a España. Entrevista

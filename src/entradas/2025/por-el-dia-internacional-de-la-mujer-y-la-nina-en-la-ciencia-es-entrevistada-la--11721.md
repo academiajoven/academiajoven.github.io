@@ -1,4 +1,5 @@
 ---
+corto: 'Entrevista a Katherine Villa por el Día de la Mujer y la Niña en la Ciencia'
 title: >-
   Por el día Internacional de la Mujer y la Niña en la Ciencia es entrevistada
   la académica Katherine Villa como una de las científicas reconocidas por la

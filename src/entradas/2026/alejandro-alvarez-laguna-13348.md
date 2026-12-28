@@ -1,4 +1,5 @@
 ---
+area: fisicas
 title: Alejandro Álvarez Laguna
 date: 2026-07-13T16:37:24.000Z
 categorias:

@@ -1,4 +1,5 @@
 ---
+corto: 'La Sociedad Americana de Microbiología premia a César de la Fuente'
 title: >-
   El académico César de la Fuente recibe el Premio a la investigación básica en
   el inicio de su carrera por La Sociedad Americana de Microbiología (ASM) de su

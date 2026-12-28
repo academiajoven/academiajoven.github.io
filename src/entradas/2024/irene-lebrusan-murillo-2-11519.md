@@ -13,7 +13,7 @@ extracto: >-
 permalink: /actividades/yo-academica/irene-lebrusan-murillo-2/
 ---
 
-![](/wp-content/uploads/2024/12/5-700x394.jpg)
+![Retrato de Irene Lebrusán Murillo](/wp-content/uploads/2024/12/5-700x394.jpg)
 
 Ya de niña sospechaba que el mundo era algo más de lo que podían contemplar mis ojos. Los libros me contaban que existían mundos diversos, llenos de personas diferentes, todas ellas muy distintas de las que podía ver y conocer a mi alrededor. Pronto me imaginé a mí misma como escritora, explorando así las posibilidades de sociedades desconocidas a través del papel y ahondando en las posibilidades de la que creía conocer.
 

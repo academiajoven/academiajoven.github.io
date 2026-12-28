@@ -11,7 +11,7 @@ extracto: >-
 permalink: /informes/suficiencia-sanitaria-y-covid-19/
 ---
 
-![](/wp-content/uploads/2020/12/IS_DSLAB-700x773.png)
+![Imagen de Suficiencia Sanitaria y COVID-19](/wp-content/uploads/2020/12/IS_DSLAB-700x773.png)
 
 La Academia Joven de España, en colaboración con los grupos [**DSLAB**](http://www.datasciencelab.es/research/projects/) y [**methaodos.org**](http://methaodos.org/) de la Universidad Rey Juan Carlos, realiza periódicamente un [**informe**](https://www.datasciencelab.es/research/projects/covid19/reports/covid19-report.html) sobre la evolución del COVID-19. Dicho informe incluye un indicador de suficiencia sanitaria que mide la capacidad que tiene el sistema de salud para dar respuesta a las necesidades derivadas de un creciente número de contagios en un escenario de pandemia. El indicador permite resumir en un solo dato diario la suficiencia del sistema sanitario para encarar la epidemia.
 

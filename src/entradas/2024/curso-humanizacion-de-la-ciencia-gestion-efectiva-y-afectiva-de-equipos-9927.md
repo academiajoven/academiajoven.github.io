@@ -60,4 +60,4 @@ Aprenderán a llevar a sus equipos a la proactividad y no la reactividad que de 
 **Fecha límite de Inscripción:**  
 29 de febrero 2024
 
-![](/wp-content/uploads/2024/01/Banner-modificaciones-2-700x350.jpg)
+![Imagen de Curso Humanización de la ciencia. Gestión efectiva y afectiva de equipos](/wp-content/uploads/2024/01/Banner-modificaciones-2-700x350.jpg)

@@ -1,4 +1,5 @@
 ---
+corto: 'Cristina Blanco Sío-López revisa un informe de la Comisión Europea sobre la adopción de la IA'
 title: >-
   La Académica Cristina Blanco es ‘Expert Peer-reviewer in Digital Humanities
   and Social Sciences’ del Evidence Review Report de la Comisión Europea ‘The

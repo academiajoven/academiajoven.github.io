@@ -13,7 +13,7 @@ permalink: /academicos/tomas-de-posesion/actos-de-toma-de-posesion-21-de-julio-2
 
 \[wpseo\_breadcrumb\]
 
-![](/wp-content/uploads/2019/10/colorldpi.png)
+![Imagen de Actos de toma de posesión: 21 de julio 2020](/wp-content/uploads/2019/10/colorldpi.png)
 
 Actos de toma de posesión de los académicos de número Dª. Cristina Blanco Sío-López , D. Jesús Campos Manzano y D. Samuel Sánchez Ordóñez , en los que presentan su visión de la Academia Joven de España y proyectos a desarrollar en la misma durante su periodo de pertenencia activa.  
 Fecha: Jueves, 21 de julio de 2020  

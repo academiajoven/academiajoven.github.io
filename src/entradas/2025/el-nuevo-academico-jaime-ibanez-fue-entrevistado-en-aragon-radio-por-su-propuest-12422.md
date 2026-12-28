@@ -1,4 +1,5 @@
 ---
+corto: 'Jaime Ibáñez explica en Aragón Radio cómo estudiar el cerebro a través de los músculos'
 title: >-
   El nuevo académico Jaime Ibáñez fue entrevistado en Aragón Radio por su
   propuesta de usar los músculos como vía para estudiar el cerebro, combinando

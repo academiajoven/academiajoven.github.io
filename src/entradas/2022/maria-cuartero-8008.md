@@ -1,4 +1,5 @@
 ---
+area: fisicas
 title: María Cuartero
 date: 2022-07-13T15:42:06.000Z
 categorias:

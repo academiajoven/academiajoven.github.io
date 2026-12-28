@@ -1,4 +1,5 @@
 ---
+corto: 'El Faradio destaca el libro infantil «La Historia de mi evolución», con Edgard Camarós'
 title: >-
   El académico Edgard Camarós es citado en uno de los artículos del periódico El
   Faradio por su participación en el libro «La Historia de mi evolución», un

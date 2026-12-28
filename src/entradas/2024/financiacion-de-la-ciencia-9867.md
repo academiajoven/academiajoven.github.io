@@ -20,4 +20,4 @@ Este grupo de trabajo tiene como objetivos:
 
 Actividad destacada:
 
-[![](/wp-content/uploads/2024/01/GT.-FINANCIACION-700x350.png)](https://youtu.be/gEOeKLhqRP8)
+[![Imagen de Financiación de la ciencia](/wp-content/uploads/2024/01/GT.-FINANCIACION-700x350.png)](https://youtu.be/gEOeKLhqRP8)

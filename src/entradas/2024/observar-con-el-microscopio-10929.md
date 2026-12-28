@@ -58,6 +58,6 @@ Es importante adaptar el nivel de detalle y las explicaciones según la edad y e
 – Microscópios: https://acortar.link/oE6eIB  
 – Muestras preparadas: https://acortar.link/FO4Fmy
 
-![](/wp-content/uploads/2024/08/7-Microscopio-700x495.jpg)
+![Imagen de Observar con el microscopio](/wp-content/uploads/2024/08/7-Microscopio-700x495.jpg)
 
-![](/wp-content/uploads/2024/08/7-Microscopio-2-700x495.jpg)
+![Imagen de Observar con el microscopio](/wp-content/uploads/2024/08/7-Microscopio-2-700x495.jpg)

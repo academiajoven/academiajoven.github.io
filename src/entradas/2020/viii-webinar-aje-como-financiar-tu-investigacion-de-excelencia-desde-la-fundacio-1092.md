@@ -16,7 +16,7 @@ permalink: >-
   /eventos-anteriores/viii-webinar-aje-como-financiar-tu-investigacion-de-excelencia-desde-la-fundacion-la-caixa-opciones-y-dialogo-abierto/
 ---
 
-![](/wp-content/uploads/2020/11/viii-aje-webinar-700x349.png)
+![Imagen de VIII Webinar de la Academia Joven de España: Cómo financiar tu investigación de excelencia desde la Fundación “la Caixa”](/wp-content/uploads/2020/11/viii-aje-webinar-700x349.png)
 
 La Academia Joven de España organiza su VIII Webinar, centrado en cómo financiar la investigación desde la Fundación «la Caixa».  
 Fecha: Jueves, 19 de noviembre de 2020  

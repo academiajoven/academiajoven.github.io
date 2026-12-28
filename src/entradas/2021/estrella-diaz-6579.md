@@ -1,4 +1,5 @@
 ---
+area: sociales
 title: Estrella Díaz
 date: 2021-07-02T16:36:57.000Z
 categorias:

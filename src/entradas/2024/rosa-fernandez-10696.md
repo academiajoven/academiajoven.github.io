@@ -1,4 +1,5 @@
 ---
+area: vida
 title: Rosa Fernández
 date: 2024-07-11T19:00:00.000Z
 categorias:

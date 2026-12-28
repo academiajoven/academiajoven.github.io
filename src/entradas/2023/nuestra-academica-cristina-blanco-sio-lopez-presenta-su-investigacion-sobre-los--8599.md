@@ -1,4 +1,5 @@
 ---
+corto: 'Cristina Blanco Sío-López presenta en la UDC su investigación sobre movilidad humana en la UE'
 title: >-
   Nuestra académica Cristina Blanco Sío-López presenta su investigación sobre
   los legados históricos de los derechos de movilidad humana en la UE en la UDC

@@ -1,4 +1,5 @@
 ---
+corto: 'La SER entrevista a César de la Fuente sobre nuevos fármacos contra las superbacterias'
 title: >-
   El académico César de la Fuente fue entrevistado por la Cadena SER en el
   programa Hoy por Hoy A Coruña, respecto a su investigación en el

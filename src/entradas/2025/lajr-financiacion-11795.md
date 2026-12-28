@@ -12,7 +12,7 @@ extracto: >-
 permalink: /eventos-2025/lajr-financiacion/
 ---
 
-![](/wp-content/uploads/2025/03/LAJR-Financiacion-700x350.jpg)
+![Imagen de La Academia Joven responde: Búsqueda de Financiación](/wp-content/uploads/2025/03/LAJR-Financiacion-700x350.jpg)
 
 La Academia Joven de España celebrará una reunión abierta en la que nuestras Académicas y Académicos responderán a personal de investigación  sobre todas aquellas dudas o inquietudes que surgen sobre la búsqueda de financiación en las diferentes etapas de la carrera investigadora.
 

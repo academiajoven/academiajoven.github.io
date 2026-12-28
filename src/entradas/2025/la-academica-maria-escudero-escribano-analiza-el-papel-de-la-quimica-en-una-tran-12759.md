@@ -1,4 +1,5 @@
 ---
+corto: 'María Escudero Escribano analiza la química en la transición sostenible'
 title: >-
   La académica María Escudero Escribano analiza el papel de la química en una
   transición limpia y sostenible. Artículo publicado por la Fundación Margarita

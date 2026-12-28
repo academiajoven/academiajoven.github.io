@@ -19,6 +19,6 @@ Este grupo trabaja para desarrollar soluciones en beneficio de la sociedad. Nues
 
 Actividades destacadas: 
 
-[![](/wp-content/uploads/2024/01/GT.-TRANSFERENCIA-1-700x394.jpg)](https://youtube.com/live/MX380mF4U74?feature=share)
+[![Imagen de Transferencia, emprendimiento e innovación](/wp-content/uploads/2024/01/GT.-TRANSFERENCIA-1-700x394.jpg)](https://youtube.com/live/MX380mF4U74?feature=share)
 
-[![](/wp-content/uploads/2024/01/GT.-TRANSFERENCIA-2-700x350.png)](https://youtu.be/Yyo2d6g_ojs)
+[![Imagen de Transferencia, emprendimiento e innovación](/wp-content/uploads/2024/01/GT.-TRANSFERENCIA-2-700x350.png)](https://youtu.be/Yyo2d6g_ojs)

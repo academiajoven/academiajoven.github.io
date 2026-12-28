@@ -1,4 +1,5 @@
 ---
+corto: 'Manuel Souto desarrolla un método de química sostenible basado en luz roja'
 title: >-
   El académico Manuel Souto revoluciona la química sostenible con un método
   innovador basado en luz roja. Noticia publicada en el periódico digital

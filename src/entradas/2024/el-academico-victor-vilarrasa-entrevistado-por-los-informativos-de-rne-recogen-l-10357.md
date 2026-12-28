@@ -1,4 +1,5 @@
 ---
+corto: 'Víctor Vilarrasa explica en RNE el almacenamiento geológico de carbono'
 title: >-
   El académico Víctor Vilarrasa, entrevistado por los informativos de RNE,
   recogen la investigación del equipo GEoREST sobre el almacenamiento geológico

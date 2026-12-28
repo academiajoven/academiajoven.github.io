@@ -1,4 +1,5 @@
 ---
+corto: 'Patricia Altea investiga qué células inician la metástasis en el cáncer de mama'
 title: >-
   La académica de número Patricia Altea, directora del grupo de Regulación
   Metabólica y Señalización en Cáncer del CABIMER (Sevilla), investiga qué

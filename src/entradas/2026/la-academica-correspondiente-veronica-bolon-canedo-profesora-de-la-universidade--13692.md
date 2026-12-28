@@ -1,4 +1,5 @@
 ---
+corto: 'Verónica Bolón presenta en Carballo la Noche Europea de los Investigadores'
 title: >-
   La académica correspondiente Verónica Bolón Canedo, profesora de la
   Universidade da Coruña, presentó en el Concello de Carballo la programación de

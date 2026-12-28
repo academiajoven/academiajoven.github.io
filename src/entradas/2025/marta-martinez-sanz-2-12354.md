@@ -13,7 +13,7 @@ extracto: >-
 permalink: /actividades/yo-academica/marta-martinez-sanz-2/
 ---
 
-![](/wp-content/uploads/2025/07/210.-Marta-Martinez-Sanz-700x394.jpg)
+![Retrato de Marta Martínez Sanz](/wp-content/uploads/2025/07/210.-Marta-Martinez-Sanz-700x394.jpg)
 
 Desde muy pequeña sentía una gran curiosidad por comprender en qué consistían los alimentos, cómo se comportaban al mezclar unos con otros, sus texturas, etc., y traía locos a mis padres porque me encantaba hacer mis “experimentos” en la cocina. Cuando empecé a estudiar química en el colegio, me apasionó ese mundo, y me encantaban los juegos de química como Cheminova. No sabía que la ciencia era una opción de carrera profesional, y, de hecho, cuando empecé mi carrera de Ingeniería Química en la universidad, ni siquiera lo contemplaba como una posibilidad. Fue durante este periodo, con la asignatura de química de alimentos, cuando también descubrí que la química y los alimentos están muy relacionados…al fin y al cabo, los alimentos están formados por biomoléculas.
 

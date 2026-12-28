@@ -1,4 +1,5 @@
 ---
+corto: 'Ana Simón Chica, en la final del Falling Walls Lab de Berlín'
 title: >-
   Ana Simón Chica, beneficiaria del premio accésit otorgado por la Academia
   Joven de España en el Falling Walls Lab España, participó en la final del

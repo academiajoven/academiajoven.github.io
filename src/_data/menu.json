@@ -3,12 +3,8 @@
   "t": "La Academia",
   "h": [
    [
-    "Historia",
+    "Historia y fines",
     "/historia/"
-   ],
-   [
-    "Fines y objetivos",
-    "/conocenos/"
    ],
    [
     "Junta de gobierno",
@@ -141,6 +137,10 @@
    [
     "Divulgación",
     "/divulgacion/"
+   ],
+   [
+    "Archivo",
+    "/archivo/"
    ]
   ]
  }

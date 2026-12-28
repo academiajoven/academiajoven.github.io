@@ -13,7 +13,7 @@ extracto: >-
 permalink: /actividades/yo-academica/daniela-corrales-benedetti/
 ---
 
-![](/wp-content/uploads/2024/03/Daniela-Corrales-Bendetti-700x394.jpg)
+![Retrato de Daniela Corrales Benedetti](/wp-content/uploads/2024/03/Daniela-Corrales-Bendetti-700x394.jpg)
 
 Mi nombre es Daniela y desde mi nacimiento he enfrentado el desafío de vivir con una condición médica llamada osteogénesis imperfecta, también conocida como «niños con huesos de cristal». Esto marcó mi vida desde temprana edad, rodeándome de un entorno médico que despertó en mí un profundo interés por la ciencia. Desde que era pequeña, me veía a mí misma con una bata cuando me preguntaban qué quería ser de mayor.
 

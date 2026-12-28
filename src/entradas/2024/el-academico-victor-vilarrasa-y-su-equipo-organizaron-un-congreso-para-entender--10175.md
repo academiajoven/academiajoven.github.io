@@ -1,4 +1,5 @@
 ---
+corto: 'Víctor Vilarrasa y su equipo organizan un congreso sobre sismicidad inducida'
 title: >-
   El académico Víctor Vilarrasa y su equipo, organizaron un congreso para
   entender las causas y conocer las herramientas para predecir la sismicidad

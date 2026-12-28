@@ -14,7 +14,7 @@ extracto: >-
 permalink: /actividades/yo-academica/maria-elena-diez-jorge/
 ---
 
-![](/wp-content/uploads/2026/11/304.-Maria-Elena-Diez-Jorge.jpg)
+![Retrato de María Elena Díez Jorge](/wp-content/uploads/2026/11/304.-Maria-Elena-Diez-Jorge.jpg)
 
 Aunque en el colegio me dijeron que yo iba para matemáticas, siempre quise ser historiadora. Tuve la suerte que en mi casa me dejaron estudiar lo que quisiera, a pesar de que a mi padre le dijeran en más de una ocasión que era una pena que fuera para historia y no aprovechar las dotes científicas. No se entendía que yo quisiera ser científica, pero de la historia, y descubrir cosas detrás de cada obra.  Mi laboratorio son los documentos de archivo, los fondos de museos y las propias obras de arte. En cada obra se esconde un mundo lleno de vivencias, microhistorias, emociones e ideas. Me encaminé en la historia del arte para descubrir el comportamiento humano. ¿No os parece una aventura apasionante?
 

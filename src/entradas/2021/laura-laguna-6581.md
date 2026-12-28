@@ -1,4 +1,5 @@
 ---
+area: vida
 title: Laura Laguna
 date: 2021-07-02T16:39:27.000Z
 categorias:

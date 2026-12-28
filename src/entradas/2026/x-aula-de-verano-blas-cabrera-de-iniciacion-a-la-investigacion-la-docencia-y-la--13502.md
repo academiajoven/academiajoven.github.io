@@ -19,4 +19,4 @@ La académica correspondiente Verónica Bolón Canedo y la académica de número
 
 La participación de la Academia Joven de España en esta iniciativa pone de relieve su compromiso con la formación de jóvenes investigadores y con el impulso de la investigación, la docencia y la innovación científica.
 
-![](/wp-content/uploads/2026/08/UIMP_HPcB2WNXYAACuvp.jpg)
+![Imagen de X AULA DE VERANO «BLAS CABRERA» DE INICIACIÓN A LA INVESTIGACIÓN, LA DOCENCIA Y LA INNOVACIÓN CIENTÍFICA](/wp-content/uploads/2026/08/UIMP_HPcB2WNXYAACuvp.jpg)

@@ -48,6 +48,6 @@ permalink: /ciencias-basica/detectives-del-mar/
 
 **[PUEDES DESCARGAR LAS INSTRUCCIONES AQUÍ](/wp-content/uploads/2025/12/Instrucciones_-Detectives-del-mar.pdf)**
 
-![](/wp-content/uploads/2025/12/Detectives-del-mar-700x495.jpg)
+![Imagen de Detectives del Mar](/wp-content/uploads/2025/12/Detectives-del-mar-700x495.jpg)
 
-![](/wp-content/uploads/2025/12/Detectives-del-mar-2-1-700x495.jpg)
+![Imagen de Detectives del Mar](/wp-content/uploads/2025/12/Detectives-del-mar-2-1-700x495.jpg)

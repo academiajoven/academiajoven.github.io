@@ -1,4 +1,5 @@
 ---
+corto: 'Medios de cinco países recogen el estudio de Jonatan Ruiz sobre ejercicio y glucosa'
 title: >-
   Prestigiosos medios digitales de EEUU, Australia, India, Rusia y Reino Unido
   se han hecho eco de la investigación liderada por el académico Jonatan Ruíz

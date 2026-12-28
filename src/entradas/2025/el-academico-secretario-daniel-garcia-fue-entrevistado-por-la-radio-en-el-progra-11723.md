@@ -1,4 +1,5 @@
 ---
+corto: 'La SER entrevista a Daniel García, beneficiario de una Beca Leonardo 2024'
 title: >-
   El académico secretario Daniel García fue entrevistado por la radio en el
   programa de La Ventana de la SER, como investigador joven beneficiario de una

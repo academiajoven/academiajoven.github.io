@@ -1,4 +1,5 @@
 ---
+corto: 'Eva Blasco repasa en el Diario de Teruel su investigación en impresión 3D y 4D'
 title: >-
   La académica de número Eva Blasco Pomar, catedrática en la Universidad de
   Heidelberg, repasa en el Diario de Teruel su investigación en materiales para

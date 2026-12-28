@@ -24,6 +24,6 @@ El grupo de trabajo de comunicación y difusión de la ciencia de la AJdE está 
 
 Actividad destacada:
 
-[![](/wp-content/uploads/2024/01/GT.-COMUNICACION-700x350.png)](https://youtu.be/tH_1UHJArlM)
+[![Imagen de Comunicación y ciencia](/wp-content/uploads/2024/01/GT.-COMUNICACION-700x350.png)](https://youtu.be/tH_1UHJArlM)
 
-[![](/wp-content/uploads/2024/01/GT.-COMUNICACION-1-700x350.png)](https://youtu.be/tH_1UHJArlM)
+[![Imagen de Comunicación y ciencia](/wp-content/uploads/2024/01/GT.-COMUNICACION-1-700x350.png)](https://youtu.be/tH_1UHJArlM)

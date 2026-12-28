@@ -1,4 +1,5 @@
 ---
+corto: 'Iria da Cunha presenta arText en la I Convención de Lenguaje Claro de la RAE'
 title: >-
   La académica Iria da Cunha presenta el Sistema-arText, en la I Convención de
   la Red Panhispánica de Lenguaje Claro, celebrada en la Real Academia Española

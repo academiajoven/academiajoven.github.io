@@ -1,4 +1,5 @@
 ---
+area: sociales
 title: Borja Franco Llopis
 date: 2022-07-13T15:33:12.000Z
 categorias:

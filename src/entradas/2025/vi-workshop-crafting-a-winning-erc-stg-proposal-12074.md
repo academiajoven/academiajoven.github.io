@@ -16,4 +16,4 @@ INSCRIPCIÓN CERRADA.
 
 El enlace para la conexión al evento se enviará el día antes.
 
-![](/wp-content/uploads/2025/03/StG-700x990.jpg)
+![Imagen de VI Workshop: Crafting a Winning ERC-StG Proposal](/wp-content/uploads/2025/03/StG-700x990.jpg)

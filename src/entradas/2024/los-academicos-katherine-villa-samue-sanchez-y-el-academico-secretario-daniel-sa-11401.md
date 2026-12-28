@@ -1,4 +1,5 @@
 ---
+corto: 'Académicos de la AJdE, ponentes en el foro internacional The Twilight Conference'
 title: >-
   Los académicos Katherine Villa, Samué Sánchez y el académico secretario Daniel
   Sánchez participaron como ponentes en el foro internacional “The Twilight

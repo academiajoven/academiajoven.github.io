@@ -1,4 +1,5 @@
 ---
+corto: 'Irene Esteban Cornejo estudia cómo la fuerza física protege la materia gris'
 title: >-
   La académica Irene Cornejo, fue noticia en El Independiente de Granada por un
   estudio que revela cómo la fuerza física protege el volumen de materia gris

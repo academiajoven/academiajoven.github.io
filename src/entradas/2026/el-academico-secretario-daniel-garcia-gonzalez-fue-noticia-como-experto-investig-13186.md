@@ -1,4 +1,5 @@
 ---
+corto: 'Daniel García González desarrolla un ingenio magnético para laboratorios'
 title: >-
   El académico secretario Daniel García González fue noticia como experto
   investigador por desarrollar un ingenio magnético que revoluciona el trabajo

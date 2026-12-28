@@ -16,7 +16,7 @@ Con el objetivo de complementar nuestro programa Mentoraje, y en un esfuerzo por
 
 **En la parte inferior de esta página podéis encontrar respuesta a preguntas ya planteadas por otros miembros de la comunidad investigadora.**
 
-[![](/wp-content/uploads/2024/03/buzon-preview.png)](/sin-categoria/formulario-de-consulta-buzon-ajde/)
+[![Imagen de Buzón: «La Academia Joven responde»](/wp-content/uploads/2024/03/buzon-preview.png)](/sin-categoria/formulario-de-consulta-buzon-ajde/)
 
 ## ¿No encuentras respuesta a tu pregunta?
 

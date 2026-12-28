@@ -24,4 +24,4 @@ El grupo de trabajo de humanización de la ciencia ha lanzado este año la inici
 
 Porque el cuerpo también piensa, y moverse no es perder tiempo: es ganarlo en salud, equilibrio y creatividad. Además, el ejercicio compartido fortalece vínculos, crea comunidad y multiplica el disfrute. 
 
-![](/wp-content/uploads/2024/01/Imagen1-700x350.jpg)
+![Imagen de Humanización en la ciencia](/wp-content/uploads/2024/01/Imagen1-700x350.jpg)

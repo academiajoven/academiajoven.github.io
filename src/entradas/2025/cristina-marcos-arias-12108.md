@@ -13,7 +13,7 @@ extracto: >-
 permalink: /actividades/yo-academica/cristina-marcos-arias/
 ---
 
-![](/wp-content/uploads/2025/05/Cristina-Marcos-Arias.jpg)
+![Retrato de Cristina Marcos Arias](/wp-content/uploads/2025/05/Cristina-Marcos-Arias.jpg)
 
 “Cuando era pequeña me gustaba dibujar, y me fascinaban los detalles de las ilustraciones de unas enciclopedias de Ciencias Naturales que había en casa. Jugando y siguiendo las instrucciones paso a paso de un libro de Ciencias hice algunos experimentos. El más complejo fue construir una cámara oscura con una caja de zapatos. ¡Y funcionó! Me sentí muy hábil, como si hubiera descubierto el truco de un mago.
 

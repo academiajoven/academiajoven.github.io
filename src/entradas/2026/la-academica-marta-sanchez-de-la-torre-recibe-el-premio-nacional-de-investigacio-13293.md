@@ -1,4 +1,5 @@
 ---
+corto: 'Marta Sánchez de la Torre recibe el Premio Nacional de Investigación para Jóvenes'
 title: >-
   La académica Marta Sánchez de la Torre recibe el Premio Nacional de
   Investigación para Jóvenes 2025 en Humanidades, informa el medio digital La

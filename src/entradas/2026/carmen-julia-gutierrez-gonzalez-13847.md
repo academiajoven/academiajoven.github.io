@@ -13,7 +13,7 @@ extracto: >-
 permalink: /actividades/yo-academica/carmen-julia-gutierrez-gonzalez/
 ---
 
-![](/wp-content/uploads/2026/11/306.-Carmen-Julia-Gutierrez-Gonzalez.jpg)
+![Retrato de Carmen Julia Gutiérrez González](/wp-content/uploads/2026/11/306.-Carmen-Julia-Gutierrez-Gonzalez.jpg)
 
 Aprendí a leer a los tres años y nunca he conseguido parar. Cuando era niña, el peor castigo que podían imponerme en casa era dejarme un día sin leer. Me gustaban tanto los libros que mis padres tenían que racionármelos: no podía leer más de uno al día. La lectura me permitía descubrir otros mundos, otras épocas y otras formas de vivir, y despertó en mí una curiosidad que nunca me ha abandonado. A los cinco años empecé a estudiar música, y esas dos pasiones –lectura y música– acabarían confluyendo en mi profesión.
 

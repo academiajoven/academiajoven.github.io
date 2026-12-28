@@ -1,4 +1,5 @@
 ---
+corto: 'Jonatan Ruiz demuestra que dos horas de frío modifican ciertos lípidos señalizadores'
 title: >-
   El académico Jonatan R Ruiz, demuestra que dos horas de exposición al frío
   pueden modificar los niveles de ciertos lípidos señalizadores. Noticia

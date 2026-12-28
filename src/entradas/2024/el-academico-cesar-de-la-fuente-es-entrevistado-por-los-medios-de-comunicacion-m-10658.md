@@ -1,4 +1,5 @@
 ---
+corto: 'Los medios entrevistan a César de la Fuente por su investigación contra las bacterias'
 title: >-
   El académico César de la Fuente es entrevistado por los medios de comunicación
   más destacados gracias a su investigación por la lucha contra las bacterias.

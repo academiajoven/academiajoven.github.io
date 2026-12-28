@@ -1,4 +1,5 @@
 ---
+corto: 'Cristina Blanco Sío-López, ponente en la conferencia anual 2022 de la MCAA'
 title: >-
   La académica Cristina Blanco Sío-López fue una de las ponentes de la
   Conferencia Anual y de la Asamblea General de la Marie Curie Alumni

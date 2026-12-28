@@ -1,4 +1,5 @@
 ---
+corto: 'Cristina Blanco Sío-López presenta su investigación sobre movilidad humana en el MUNCYT'
 title: >-
   La Académica Cristina Blanco Sío-López presenta su investigación sobre
   Derechos de Movilidad Humana en la European Researchers’ Night de la UDC en el

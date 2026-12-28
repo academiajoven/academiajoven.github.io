@@ -18,4 +18,4 @@ Falling Walls Lab es una competición de presentación oral de primera clase, un
 
 Este año se presentado ideas sobre temáticas como: recursos naturales, medicina, economía, ingeniería, ciencias sociales o humanidades.
 
-![](/wp-content/uploads/2026/01/Imagen4.jpg)
+![Imagen de FALLINS WALLS LAB SPAIN 2025](/wp-content/uploads/2026/01/Imagen4.jpg)

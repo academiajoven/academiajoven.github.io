@@ -45,6 +45,6 @@ Para niños más pequeños, especialmente de 4 a 6 años, el enfoque puede ser m
 Para niños de 7 a 10 años, se puede introducir una explicación más detallada sobre la reacción química entre el bicarbonato de sodio y el vinagre. Esto les brinda una oportunidad para comprender cómo ciertos materiales pueden interactuar y producir cambios observables.  
 En general, la clave es adaptar la actividad según la edad y el nivel de comprensión de los niños, permitiéndoles experimentar y aprender de manera divertida y práctica.
 
-![](/wp-content/uploads/2024/08/4-Volcan-de-lava-700x495.jpg)
+![Imagen de Volcán de lava](/wp-content/uploads/2024/08/4-Volcan-de-lava-700x495.jpg)
 
-![](/wp-content/uploads/2024/08/4-Volcan-de-lava-2-700x495.jpg)
+![Imagen de Volcán de lava](/wp-content/uploads/2024/08/4-Volcan-de-lava-2-700x495.jpg)

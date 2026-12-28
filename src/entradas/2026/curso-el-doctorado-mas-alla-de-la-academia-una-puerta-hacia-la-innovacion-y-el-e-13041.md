@@ -50,4 +50,4 @@ Plazo de inscripción:
 
 ## [Formulario de inscripción](https://docs.google.com/forms/d/e/1FAIpQLSeL8H1gleVlMQ6TQTU0q0UnxUR10cVrg6xBWysyNeZHae1bQQ/viewform?usp=header)
 
-![](/wp-content/uploads/2026/01/Curso-AJdE-CDTI-MAD-2026-3-700x933.jpg)
+![Imagen de Curso: El doctorado más allá de la academia, una puerta hacia la innovación y el emprendimiento](/wp-content/uploads/2026/01/Curso-AJdE-CDTI-MAD-2026-3-700x933.jpg)

@@ -1,4 +1,5 @@
 ---
+corto: 'Ricardo Vinuesa analiza cómo la IA transforma la aviación'
 title: >-
   El académico de número Ricardo Vinuesa, associate chair for research y
   profesor de Ingeniería Aeroespacial en la Universidad de Michigan, analiza en

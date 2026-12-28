@@ -1,4 +1,5 @@
 ---
+corto: 'Cristina Blanco Sío-López, en el panel sobre el Estado de derecho en Europa del EUI'
 title: >-
   Nuestra académica Cristina Blanco Sío-López es Miembro del ‘High-level Panel
   on the Rule of Law in Europe’ en el European University Institute (EUI) en

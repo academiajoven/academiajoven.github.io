@@ -1,4 +1,5 @@
 ---
+corto: 'El conselleiro Román Rodríguez se dirige a la Academia, según El Diario de Santiago'
 title: >-
   El Diario de Santiago destaca las palabras del conselleiro de Educación,
   Ciencia, Universidades y FP de Galicia, Román Rodríguez, hacia la Academia

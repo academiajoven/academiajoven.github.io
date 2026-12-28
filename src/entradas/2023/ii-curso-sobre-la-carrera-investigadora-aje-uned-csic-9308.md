@@ -12,7 +12,7 @@ extracto: >-
 permalink: /eventos-2023/ii-curso-sobre-la-carrera-investigadora-aje-uned-csic/
 ---
 
-![](/wp-content/uploads/2023/09/Carrera-Investigadora-700x350.png)
+![Imagen de II Curso sobre la Carrera Investigadora Academia Joven de España-UNED-CSIC](/wp-content/uploads/2023/09/Carrera-Investigadora-700x350.png)
 
 **Introducción  
 **El paso a través de la carrera investigadora hasta el puesto de dirección de un grupo de investigación es un proceso difícil para el que no existe una formación adecuada. En nuestro país, no hay un programa específico que cubra esta necesidad y las carencias formativas generan problemas y afectan a la eficacia durante toda la carrera profesional del personal investigador. Con el objetivo de ofrecer el contenido y las habilidades necesarias para liderar un grupo con éxito, hemos diseñado un curso de especialización que aborda todos estos aspectos de manera integral. En él se tratarán temas imprescindibles sobre los que no existe un programa de enseñanza. Este curso está pensado para que sea útil en las distintas etapas de la carrera profesional, desde quienes inician el doctorado hasta quienes buscan consolidar sus investigaciones. Entre los temas que se van a tratar podemos destacar: las diferentes etapas de la carrera, la elección del problema sobre el que se va a investigar, la perspectiva de género, la elaboración de proyectos y la conexión entre investigación y mundo empresarial.
@@ -42,7 +42,7 @@ Ponencias y mesas redondas impartidas por personal investigador con experiencia 
 **Público objetivo  
 **El curso está orientado tanto a personal investigador que se encuentre en una etapa temprana de su carrera científica (R1 y R2) como a etapas más consolidadas (R3 y R4) que quieran desarrollar y potenciar sus habilidades de gestión, coordinación, liderazgo, comunicación y transferencia dentro de sus grupos de investigación. Está abierto a todas las áreas de conocimiento y tanto a personal del sector público como del sector privado.
 
-![](/wp-content/uploads/2023/11/Curso-sobre-la-Carrera-Investigadora-700x933.jpg)
+![Imagen de II Curso sobre la Carrera Investigadora Academia Joven de España-UNED-CSIC](/wp-content/uploads/2023/11/Curso-sobre-la-Carrera-Investigadora-700x933.jpg)
 
 <iframe src="https://www.youtube-nocookie.com/embed/P_Uytyejxh8?feature=oembed" title="Ecosistema español de investigación" loading="lazy" allowfullscreen=""></iframe>
 

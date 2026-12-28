@@ -1,4 +1,5 @@
 ---
+area: vida
 title: Marc Güell
 date: 2022-07-13T15:40:54.000Z
 categorias:

@@ -16,6 +16,6 @@ El 3 de octubre a las 9:30 la Academia Joven de España celebrará su V Workshop
 
 **Programa del evento**
 
-![](/wp-content/uploads/2024/10/Cartel-1-700x990.jpg)
+![Imagen de V Workshop: Crafting a Winning ERC-StG Proposal](/wp-content/uploads/2024/10/Cartel-1-700x990.jpg)
 
 Inscripción cerrada

@@ -58,6 +58,6 @@ https://microbiosdigital.com/2020/03/27/modelo-en-papel-del-adn/
 ¡¡¡Hay modelos hasta para hacerlo con chuches!!!  
 https://www.sciencebuddies.org/stem-activities/candy-DNA-model#instructions
 
-![](/wp-content/uploads/2024/08/11-construir-moleculas-700x495.jpg)
+![Imagen de Construyendo moléculas](/wp-content/uploads/2024/08/11-construir-moleculas-700x495.jpg)
 
-![](/wp-content/uploads/2024/08/11-construir-moleculas-2-700x495.jpg)
+![Imagen de Construyendo moléculas](/wp-content/uploads/2024/08/11-construir-moleculas-2-700x495.jpg)

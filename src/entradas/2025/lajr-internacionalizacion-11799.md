@@ -13,7 +13,7 @@ extracto: >-
 permalink: /eventos-2025/lajr-internacionalizacion/
 ---
 
-![](/wp-content/uploads/2025/03/Imagen-de-WhatsApp-2025-03-25-a-las-10.14.00_652e898c-700x350.jpg)
+![Imagen de La Academia Joven responde. Movilidad Internacional: ¿Irse?, ¿Volver?](/wp-content/uploads/2025/03/Imagen-de-WhatsApp-2025-03-25-a-las-10.14.00_652e898c-700x350.jpg)
 
 La Academia Joven de España celebrará una reunión abierta en la que nuestras Académicas y Académicos responderán a personal de investigación  sobre todas aquellas dudas o inquietudes que surgen sobre la movilidad internacional y la internacionalización desde España.
 

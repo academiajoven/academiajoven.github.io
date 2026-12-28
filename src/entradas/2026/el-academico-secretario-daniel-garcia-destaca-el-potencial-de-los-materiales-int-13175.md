@@ -1,4 +1,5 @@
 ---
+corto: 'Daniel García destaca el potencial terapéutico de los materiales inteligentes'
 title: >-
   El académico secretario Daniel García destaca el potencial de los materiales
   inteligentes con capacidad computacional como nuevas dianas terapéuticas.

@@ -1,4 +1,5 @@
 ---
+area: fisicas
 title: Rubén Darío Costa Riquelme
 date: 2020-07-15T18:13:52.000Z
 categorias:

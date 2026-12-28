@@ -1,4 +1,5 @@
 ---
+corto: 'El presidente de la Academia participa en el programa «Marca España» de RTVE'
 title: >-
   El presidente de la Academia Joven de España participa en el programa de radio
   de RTVE «Marca España» para hablar de sus proyectos, de química y de la

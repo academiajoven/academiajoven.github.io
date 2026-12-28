@@ -1,4 +1,5 @@
 ---
+corto: 'La Red Leonardo destaca la investigación de Daniel García entre ingeniería y biología'
 title: >-
   El secretario académico Daniel García destaca en los medios por su innovadora
   investigación, donde fusiona la ingeniería con la biología. Noticia publicada

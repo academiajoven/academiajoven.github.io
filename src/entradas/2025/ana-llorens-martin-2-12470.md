@@ -13,7 +13,7 @@ extracto: >-
 permalink: /actividades/yo-academica/ana-llorens-martin-2/
 ---
 
-![](/wp-content/uploads/2025/09/211.-Ana-Lorens-Martin-700x394.jpg)
+![Retrato de Ana Llorens Martín](/wp-content/uploads/2025/09/211.-Ana-Lorens-Martin-700x394.jpg)
 
 Yo de niña empecé estudiando piano, porque en mi casa la música siempre estuvo presente gracias a mi padre, gran melómano. Aunque disfrutaba, pronto me di cuenta de que el piano no era lo mío. Por una serie de coincidencias acabé con un violonchelo entre las manos, y fue la mejor decisión que pude haber tomado en aquel momento. Desde entonces, mi infancia transcurrió entre el colegio y el conservatorio, siempre con la cabeza llena de música. A veces me sentía la “rara” de mi entorno, pero era feliz en ese mundo sonoro que me acompañaba día y noche.
 

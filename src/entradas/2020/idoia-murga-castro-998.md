@@ -1,4 +1,5 @@
 ---
+area: sociales
 title: Idoia Murga Castro
 date: 2020-07-15T18:15:00.000Z
 categorias:

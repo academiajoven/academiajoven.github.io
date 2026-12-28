@@ -1,4 +1,5 @@
 ---
+corto: 'Víctor Vilarrasa y Neus Sabaté reciben ayudas Proof of Concept del Consejo Europeo de Investigación'
 title: >-
   Nuestro académico Víctor Vilarrasa junto con Neus Sabaté lideran dos proyectos
   del CSIC, recibiendo la ayuda Proof of Concept del Consejo Europeo de

@@ -1,4 +1,5 @@
 ---
+corto: 'Ricardo Vinuesa pide planes de adaptación al calor en The Conversation'
 title: >-
   El académico de número Ricardo Vinuesa, ahora en el Departamento de Ingeniería
   Aeroespacial de la Universidad de Michigan (antes en el KTH de Estocolmo),

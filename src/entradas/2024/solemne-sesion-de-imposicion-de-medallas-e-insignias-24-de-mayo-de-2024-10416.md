@@ -27,4 +27,4 @@ En el mismo acto se impondrá la Medalla de Académico de Número al Dr. Ignacio
 La apertura del acto vendrá de la mano del Prof. Dr. Javier García Martínez, Presidente de la Academia Joven de España.  
 El acto contará con la bienvenida del Excmo. Sr. D. Andrés Ollero Tassara, Secretario General del Instituto de España y Académico de Número de la Real Academia de Ciencias Morales y Políticas y de la Ilma. Sra. Dña. Eva Ortega Paíno, Secretaria General de Investigación del Ministerio de Ciencia, Innovación y Universidades.
 
-![](/wp-content/uploads/2024/05/Acto-de-Imposicion-de-Medallas.-24-05-2024_page-0001-700x991.jpg)
+![Imagen de Solemne sesión de imposición de medallas e insignias: 24 de mayo de 2024](/wp-content/uploads/2024/05/Acto-de-Imposicion-de-Medallas.-24-05-2024_page-0001-700x991.jpg)

@@ -15,4 +15,4 @@ permalink: >-
 
 El Presidente de la Academia Joven, Óscar Lucía Gil, asistió el 15 de septiembre a la Reunión de Coordinación de la Red de Servicios Euraxess Eapaña, celebrada en la sede de la Fundación Española para la Ciencia y la Tecnología (FECYT). El objetivo de este encuentro se centró en intercambiar experiencias, fortalecer la colaboración y avanzar en las prioridades estratégicas de la red.
 
-![](/wp-content/uploads/2026/01/Imagen62.jpg)
+![Imagen de REUNIÓN DE COORDINACIÓN DE LA RED DE SERVICIOS EURAXESS ESPAÑA](/wp-content/uploads/2026/01/Imagen62.jpg)

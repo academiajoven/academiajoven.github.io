@@ -41,6 +41,6 @@ permalink: /cc-experimentales-e-ingenieria/torres-de-hanoi/
 – Se puede jugar online, por ejemplo, aquí: https://www.uterra.com/juegos/torre\_hanoi.php  
 – Se puede usar este recurso recortable para jugar “a mano”: https://marielmatesblog.files.wordpress.com/2016/10/torres-hanoi.pdf
 
-![](/wp-content/uploads/2024/08/10-Torres-de-Hanoi-700x495.jpg)
+![Imagen de Torres de Hanoi](/wp-content/uploads/2024/08/10-Torres-de-Hanoi-700x495.jpg)
 
-![](/wp-content/uploads/2024/08/10-Torres-de-Hanoi-2-700x495.jpg)
+![Imagen de Torres de Hanoi](/wp-content/uploads/2024/08/10-Torres-de-Hanoi-2-700x495.jpg)

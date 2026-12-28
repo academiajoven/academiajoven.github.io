@@ -82,21 +82,21 @@ Se recomienda hacer una pasada despacio para comprobar que todos los estudiantes
 
 Dos entradas (A, B). Salta el **1** si hay exactamente una entrada activa, el **2** si hay dos, y nadie salta si no hay ninguna. Nueve estudiantes en cuatro filas.
 
-![](/wp-content/uploads/2026/11/esquema_1_facil-699x681.png)
+![Imagen de Una red neuronal humana](/wp-content/uploads/2026/11/esquema_1_facil-699x681.png)
 
 Contenido de los rótulos:
 
-![](/wp-content/uploads/2026/11/pequena-699x257.png)
+![Imagen de Una red neuronal humana](/wp-content/uploads/2026/11/pequena-699x257.png)
 
 ## Esquema 2 — versión avanzada: contar hasta 3
 
 Tres entradas (A, B, C) y tres salidas. Veintidós estudiantes en seis filas.
 
-![](/wp-content/uploads/2026/11/esquema_2_avanzado-699x653.png)
+![Imagen de Una red neuronal humana](/wp-content/uploads/2026/11/esquema_2_avanzado-699x653.png)
 
 Contenido de los rótulos:
 
-![](/wp-content/uploads/2026/11/grande-699x614.png)
+![Imagen de Una red neuronal humana](/wp-content/uploads/2026/11/grande-699x614.png)
 
 ## Para comentar después
 
@@ -106,6 +106,6 @@ Contenido de los rótulos:
 -   Las redes neuronales artificiales que hay detrás de un traductor o un generador de imágenes hacen exactamente esto, con las mismas reglas, solo que con millones de nodos y ajustando la fuerza de cada conexión en lugar de fijarla de antemano.
 -   La red humana no puede aprender: las conexiones están fijas. El cerebro y las redes neuronales artificiales usan mecanismos de aprendizaje para establecer redes que implementan operaciones específicas. Las redes no están diseñadas desde cero, se generan automáticamente durante el aprendizaje.
 
-![](/wp-content/uploads/2026/11/neuronas-1-699x494.jpg)
+![Imagen de Una red neuronal humana](/wp-content/uploads/2026/11/neuronas-1-699x494.jpg)
 
-![](/wp-content/uploads/2026/11/neuronas-2-699x494.jpg)
+![Imagen de Una red neuronal humana](/wp-content/uploads/2026/11/neuronas-2-699x494.jpg)

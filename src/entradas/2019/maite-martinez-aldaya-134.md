@@ -1,4 +1,5 @@
 ---
+area: vida
 title: Maite Martínez Aldaya
 date: 2019-07-12T16:59:08.000Z
 categorias:
@@ -8,7 +9,7 @@ extracto: Vocal de la Junta de Gobierno de la Academia Joven de España.
 permalink: /academicos/academicos-correspondientes/maite-martinez-aldaya/
 ---
 
-![](/wp-content/uploads/2019/07/MaiteAldaya-1.png)
+![Retrato de Maite Martínez Aldaya](/wp-content/uploads/2019/07/MaiteAldaya-1.png)
 
 **Académica Fundadora**
 

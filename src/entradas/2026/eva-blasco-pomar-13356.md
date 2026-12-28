@@ -1,4 +1,5 @@
 ---
+area: fisicas
 title: Eva Blasco Pomar
 date: 2026-07-13T16:40:43.000Z
 categorias:

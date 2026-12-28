@@ -1,4 +1,5 @@
 ---
+corto: 'Murcia Diario entrevista a María Cuartero sobre sensores para el estado de las plantas'
 title: >-
   La académica María Cuartero es entrevistada por el periódico Murcia Diario por
   el proyecto de diseño de sensores que visualiza en tiempo real el estado de

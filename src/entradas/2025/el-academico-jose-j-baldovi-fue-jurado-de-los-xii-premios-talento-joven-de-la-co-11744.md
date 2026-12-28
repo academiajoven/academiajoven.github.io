@@ -1,4 +1,5 @@
 ---
+corto: 'José J. Baldoví, jurado de los XII Premios Talento Joven de la Comunitat Valenciana'
 title: >-
   El académico José J. Baldoví fue jurado de los XII Premios Talento Joven de la
   Comunitat Valenciana, organizado por Levante-EMV y CaixaBank. Noticia

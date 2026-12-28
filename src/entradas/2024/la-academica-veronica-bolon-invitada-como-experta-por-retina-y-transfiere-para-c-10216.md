@@ -1,4 +1,5 @@
 ---
+corto: 'Verónica Bolón debate sobre las «deep tech» en Retina y Transfiere'
 title: >-
   La académica Verónica Bolón invitada como experta por Retina y Transfiere para
   conversar sobre el debate de las ‘deep tech’, las tecnologías disruptivas que

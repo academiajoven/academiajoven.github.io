@@ -1,4 +1,5 @@
 ---
+corto: 'Cristina Blanco Sío-López, experta invitada en el Robert Schuman Centre de Florencia'
 title: >-
   La Académica Cristina Blanco Sío-López es Experta Invitada sobre ‘Human Rights
   and European security architectures’ en el Robert Schuman Centre for Advanced

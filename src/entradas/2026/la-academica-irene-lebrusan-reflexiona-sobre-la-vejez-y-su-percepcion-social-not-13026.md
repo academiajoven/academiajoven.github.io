@@ -1,4 +1,5 @@
 ---
+corto: 'Irene Lebrusán reflexiona sobre la vejez y su percepción social'
 title: >-
   La académica Irene Lebrusan, reflexiona sobre la vejez y su percepción social.
   Noticia que publica la revista del Centro Internacional sobre la Longevidad

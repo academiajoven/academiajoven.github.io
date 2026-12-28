@@ -1,4 +1,5 @@
 ---
+area: sociales
 title: Juan Antonio Mayoral Díaz-Asensio
 date: 2022-07-13T15:39:22.000Z
 categorias:

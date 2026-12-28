@@ -15,7 +15,7 @@ permalink: >-
   /eventos-2021/ix-webinar-aje-generacion-de-conocimiento-desde-una-perspectiva-de-genero/
 ---
 
-![](/wp-content/uploads/2021/02/ix-aje-webinar_-700x350.jpg)
+![Imagen de IX Webinar de la Academia Joven: Generación de conocimiento desde una perspectiva de género](/wp-content/uploads/2021/02/ix-aje-webinar_-700x350.jpg)
 
 La Academia Joven de España organiza su IX Webinar, centrado en la generación de conocimiento desde una perspectiva de género.  
 Fecha: Viernes, 12 de febrero de 2021  

@@ -1,4 +1,5 @@
 ---
+corto: 'La Academia, el COIT y la ETSIT-UPM presentan el juego de mesa ¡Conecta!'
 title: >-
   El Colegio Oficial de Ingenieros de Telecomunicación (COIT), la Escuela
   Técnica Superior de Ingenieros de Telecomunicación de la Universidad

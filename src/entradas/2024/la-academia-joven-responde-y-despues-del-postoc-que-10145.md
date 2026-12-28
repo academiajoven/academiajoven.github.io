@@ -12,7 +12,7 @@ extracto: >-
 permalink: /eventos-2024/la-academia-joven-responde-y-despues-del-postoc-que/
 ---
 
-![](/wp-content/uploads/2024/03/La-Academia-Responde-3-700x350.jpg)
+![Imagen de La Academia Joven responde: ¿Y después del Posdoc qué?](/wp-content/uploads/2024/03/La-Academia-Responde-3-700x350.jpg)
 
 La Academia Joven de España celebrará una reunión abierta en la que nuestras Académicas y Académicos responderán a personal de investigación en su etapa postdoctoral sobre todas aquellas dudas o inquietudes que tienen a la hora de tomar decisiones sobre el futuro desarrollo de su carrera investigadora.
 

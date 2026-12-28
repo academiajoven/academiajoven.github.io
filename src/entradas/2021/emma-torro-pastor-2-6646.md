@@ -1,4 +1,5 @@
 ---
+area: fisicas
 title: Emma Torró Pastor
 date: 2021-11-02T20:13:36.000Z
 categorias:

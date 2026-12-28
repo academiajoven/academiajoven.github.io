@@ -10,7 +10,7 @@ extracto: >-
 permalink: /eventos-2025/yomemuevo-activa-tu-cuerpo-cultiva-tu-mente-impulsa-tu-ciencia/
 ---
 
-![](/wp-content/uploads/2025/06/YoMeMuevo-1-700x350.jpg)
+![Imagen de #YoMeMuevo: Activa tu Cuerpo, Cultiva tu Mente, Impulsa tu Ciencia](/wp-content/uploads/2025/06/YoMeMuevo-1-700x350.jpg)
 
 La Academia Joven de España lanza la iniciativa “Muévete por tu salud mental: Yo me muevo” con el objetivo de visibilizar la importancia del ejercicio físico en la vida académica y científica. A través de esta campaña, queremos concienciar sobre el impacto positivo de la actividad física en la salud mental, la gestión del estrés y el bienestar integral, así como reivindicar el valor del tiempo de ocio activo más allá del trabajo intelectual.
 

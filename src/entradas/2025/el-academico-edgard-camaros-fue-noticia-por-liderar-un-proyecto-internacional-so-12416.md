@@ -1,4 +1,5 @@
 ---
+corto: 'Edgard Camarós lidera un proyecto sobre paleopatología en el lago Turkana'
 title: >-
   El académico Edgard Camarós fue noticia por liderar un proyecto internacional
   sobre paleopatología y animales prehistóricos en el lago Turkana, en Kenia.

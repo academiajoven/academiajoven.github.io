@@ -14,13 +14,13 @@ permalink: /eventos-2024/iii-jornada-sobre-divulgacion-cientifica-ajde-uned/
 
 [Enlace al streaming del evento](https://canal.uned.es/live/event/66dac6c80e4c595d3b0dfcf2)
 
-![](/wp-content/uploads/2024/10/1-1-700x350.jpg)
+![Imagen de III Jornada sobre divulgación científica AJdE-UNED](/wp-content/uploads/2024/10/1-1-700x350.jpg)
 
 Es indudable que vivimos en el mundo de las fake news. La multiplicación de los canales de difusión de la información ha hecho que sea muy complejo conocer todos los agentes del proceso de comunicación y, con ello, saber si el contenido de la noticia es verídico o no. Todo ello se agrava si lo llevamos al campo de la divulgación científica. Ciencia y periodismo no están yendo de la mano y, cada vez más, la brecha se agranda. Investigadores que no conocen el lenguaje y/o los medios para publicitar su trabajo y que, con ello, revierta en la sociedad; y periodistas que no siempre contrastan sus fuentes y leen parcialmente los avances de la ciencia. Obviamente, siempre hay excepciones y no debemos plantear esa situación como una lucha entre los agentes citados. Lo que sí que es evidente es que ciencia, periodismo y comunicación deben de ir de la mano a fin de conseguir paliar las deficiencias citadas y conseguir que la ciencia llegue más a la sociedad. Con este fin, el de aunar posturas y discutir sobre cómo realizar una buena divulgación científica, nace el presente seminario donde académicos y expertos en la materia compartirán sus buenas prácticas planteando caminos convergentes para conseguir una ciencia por y para todos/as.
 
 **Programa del evento**
 
-![](/wp-content/uploads/2024/10/III-Jornada-AJdE-UNED-sobre-Divulgacion-Cientifica-6-700x988.jpg)
+![Imagen de III Jornada sobre divulgación científica AJdE-UNED](/wp-content/uploads/2024/10/III-Jornada-AJdE-UNED-sobre-Divulgacion-Cientifica-6-700x988.jpg)
 
 FORMULARIO DE INSCRIPCIÓN:
 

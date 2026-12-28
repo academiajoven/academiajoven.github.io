@@ -13,7 +13,7 @@ extracto: >-
 permalink: /actividades/yo-academica/maria-casanova-acebes-2/
 ---
 
-![](/wp-content/uploads/2023/12/maria-Casanova-Acebes-700x394.jpg)
+![Retrato de María Casanova Acebes](/wp-content/uploads/2023/12/maria-Casanova-Acebes-700x394.jpg)
 
 \-Tío, ¿por qué te gusta tanto las matemáticas, la física y la biología?
 

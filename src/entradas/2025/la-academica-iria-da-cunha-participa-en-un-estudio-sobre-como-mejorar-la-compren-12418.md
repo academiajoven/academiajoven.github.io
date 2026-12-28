@@ -1,4 +1,5 @@
 ---
+corto: 'Iria da Cunha estudia cómo mejorar la comprensión de textos administrativos'
 title: >-
   La académica Iria da Cunha participa en un estudio sobre cómo mejorar la
   comprensión de textos administrativos con la herramienta ‘ArtTex Claro’,

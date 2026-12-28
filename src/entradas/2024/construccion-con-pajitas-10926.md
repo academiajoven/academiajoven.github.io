@@ -30,6 +30,6 @@ En este córner se realizará juego libre con un juego de pajitas y conectores q
 **Duración:** entre 30 y 120 minutos  
 **Edad:** 3-10 años
 
-![](/wp-content/uploads/2024/08/9-Construccion-con-pajitas-1-700x495.jpg)
+![Imagen de Construcción con pajitas](/wp-content/uploads/2024/08/9-Construccion-con-pajitas-1-700x495.jpg)
 
-![](/wp-content/uploads/2024/08/9-Construccion-con-pajitas-2-1-700x495.jpg)
+![Imagen de Construcción con pajitas](/wp-content/uploads/2024/08/9-Construccion-con-pajitas-2-1-700x495.jpg)

@@ -25,4 +25,4 @@ En los últimos años, desde el Ministerio de Ciencia e Innovación se está pro
 
 **INSCRIPCIÓN CERRADA.** Si tienes interés por este evento, contacta con info@academiajoven.es
 
-![](/wp-content/uploads/2026/01/Divulgacion-FECYT-700x350.jpg)
+![Imagen de IV Jornada de divulgación científica AJdE](/wp-content/uploads/2026/01/Divulgacion-FECYT-700x350.jpg)

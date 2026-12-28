@@ -13,7 +13,7 @@ extracto: >-
 permalink: /actividades/yo-academica/amparo-lopez-rubio/
 ---
 
-![](/wp-content/uploads/2026/10/307.-Amparo-Lopez.jpg)
+![Retrato de Amparo López Rubio](/wp-content/uploads/2026/10/307.-Amparo-Lopez.jpg)
 
 De pequeña decía que quería ser «viajante», como mi tío. Él era científico, aunque yo todavía no entendía bien en qué consistía su trabajo. Lo que sí veía era que hablaba de él con entusiasmo: disfrutaba aprendiendo, viajando y compartiendo ideas con otras personas. Sin saberlo, me estaba mostrando que era posible dedicar la vida a algo que te apasiona.  
 Con el tiempo descubrí mi propio camino en la ciencia. Hoy investigo cómo aprovechar mejor los recursos y desarrollar materiales y envases alimentarios más sostenibles. Me gusta pensar que una pregunta aparentemente pequeña —¿podríamos fabricar un envase a partir de lo que ahora desechamos?— puede abrir posibilidades que antes no imaginábamos.  

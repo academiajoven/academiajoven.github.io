@@ -13,7 +13,7 @@ extracto: >-
 permalink: /actividades/yo-academica/patricia-martinez-garzon-2/
 ---
 
-![](/wp-content/uploads/2025/10/Imagen-de-WhatsApp-2025-10-28-a-las-10.18.48_6c965116-700x394.jpg)
+![Retrato de Patricia Martínez Garzón](/wp-content/uploads/2025/10/Imagen-de-WhatsApp-2025-10-28-a-las-10.18.48_6c965116-700x394.jpg)
 
 Si alguien me hubiera conocido de niña, habría visto una pequeña bastante común y alegre, que pasaba las horas entre risas, juegos y amigas. En el colegio, mis notas eran buenas-normales, sin perfección. Con ello quiero decir que no hacen falta dones extraordinarios para labrarse un futuro en la academia, sino una chispa de curiosidad, esa que nos invita a explorar lo que percibimos y nos rodea.
 

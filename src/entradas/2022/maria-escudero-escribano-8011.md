@@ -1,4 +1,5 @@
 ---
+area: fisicas
 title: María Escudero Escribano
 date: 2022-07-13T15:43:41.000Z
 categorias:

@@ -141,7 +141,7 @@ Vice Chair Department of Chemistry, University of California
 
 **Conclusiones y clausura**Ilmo. Sr. D. **Javier García Martínez.** Presidente de la Academia Joven de España
 
-![](/wp-content/uploads/2022/10/Escudos-web-700x111.jpg)
+![Imagen de Jornada de la Academia Joven de España 2022. Cruzando Fronteras: Futuro de la Ciencia, la Cultura y el Conocimiento](/wp-content/uploads/2022/10/Escudos-web-700x111.jpg)
 
 [**Cartel del evento**](/wp-content/uploads/2022/10/CartelJAJE2022.pdf)
 

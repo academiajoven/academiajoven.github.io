@@ -13,7 +13,7 @@ extracto: >-
 permalink: /actividades/yo-academica/cristina-blanco-sio-lopez-2/
 ---
 
-![](/wp-content/uploads/2023/03/16-Cristina-Blanco-700x394.png)
+![Retrato de Cristina Blanco Sío-López](/wp-content/uploads/2023/03/16-Cristina-Blanco-700x394.png)
 
 Nací en una península de la Costa Atlántica, con los ojos llenos de mar, junto a lo que Voltaire llamaba “el sabor salado de la libertad “soñando con espacios y entornos en los que la luz pudiera parecerse a una caricia.
 

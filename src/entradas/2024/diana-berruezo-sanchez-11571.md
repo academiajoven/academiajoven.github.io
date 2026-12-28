@@ -13,7 +13,7 @@ extracto: >-
 permalink: /actividades/yo-academica/diana-berruezo-sanchez/
 ---
 
-![](/wp-content/uploads/2024/12/14.jpg)
+![Retrato de Diana Berruezo-Sánchez](/wp-content/uploads/2024/12/14.jpg)
 
 **Persistí, a pesar de las dudas**
 

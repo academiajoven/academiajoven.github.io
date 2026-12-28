@@ -1,4 +1,5 @@
 ---
+corto: 'Marc Güell participa como ponente en el acto «HispanIA»'
 title: >-
   El académico Marc Güell participa como ponente en el acto «HispanIA: cómo la
   inteligencia artificial mejorará nuestro futuro» a través de su empresa de

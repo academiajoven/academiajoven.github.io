@@ -13,7 +13,7 @@ extracto: >-
 permalink: /actividades/yo-academica/iria-da-cunha-fanego/
 ---
 
-![](/wp-content/uploads/2023/03/12-Iria-da-Cunha-700x394.png)
+![Retrato de Iria da Cunha Fanego](/wp-content/uploads/2023/03/12-Iria-da-Cunha-700x394.png)
 
 Yo nací en A Coruña en 1980, una época marcada por regalos de Reyes como el cinexin, el tragabolas o el gusiluz. En mi caso, mi gusiluz se convirtió en mi juguete favorito cuando aprendí a leer, con seis años (justo la edad que tenía en la foto). ¿Por qué? Básicamente, ¡porque me permitía pasarme horas leyendo por las noches a escondidas bajo las mantas! Después de años siendo fiel amiga del gusiluz, de adolescente tuve que decidir si “iba por ciencias o iba por letras” y, lógicamente, elegí letras.
 

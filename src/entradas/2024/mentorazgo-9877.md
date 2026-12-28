@@ -19,6 +19,6 @@ Este grupo se creó para proporcionar, en su sentido más amplio, guía, ayuda y
 
 Actividades destacadas: Programa Mentoraje y La Academia Responde
 
-![](/wp-content/uploads/2023/10/Diapositiva1.jpg)
+![Imagen de Mentorazgo](/wp-content/uploads/2023/10/Diapositiva1.jpg)
 
-![](/wp-content/uploads/2025/06/RyC-Workshop-2-scaled.jpg)
+![Imagen de Mentorazgo](/wp-content/uploads/2025/06/RyC-Workshop-2-scaled.jpg)

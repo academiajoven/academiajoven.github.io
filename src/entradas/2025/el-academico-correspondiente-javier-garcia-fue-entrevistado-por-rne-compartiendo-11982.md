@@ -1,4 +1,5 @@
 ---
+corto: 'RNE entrevista a Javier García sobre el futuro de la investigación'
 title: >-
   El académico correspondiente Javier García fue entrevistado por RNE
   compartiendo su visión sobre el futuro de la investigación y las nuevas

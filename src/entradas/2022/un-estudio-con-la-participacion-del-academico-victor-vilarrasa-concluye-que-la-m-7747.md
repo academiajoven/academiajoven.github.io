@@ -1,4 +1,5 @@
 ---
+corto: 'Un estudio con Víctor Vilarrasa concluye que en Castor falló la monitorización'
 title: >-
   Un estudio con la participación del académico Víctor Vilarrasa concluye que la
   monitorización inadecuada en Castor impidió anticiparse a los terremotos

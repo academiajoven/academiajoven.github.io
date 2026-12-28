@@ -20,13 +20,31 @@ if (lista) {
   });
 }
 
-const filtro = document.getElementById('filtro');
+const filtro = document.getElementById('filtro'), area = document.getElementById('area');
 if (filtro) {
   const plano = s => s.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase();
   const fichas = [...document.querySelectorAll('.rejilla li')];
-  filtro.addEventListener('input', () => {
+  const filtrar = () => {
     const q = plano(filtro.value.trim());
-    fichas.forEach(f => { f.hidden = !plano(f.dataset.nombre).includes(q); });
+    fichas.forEach(f => { f.hidden = !plano(f.dataset.nombre).includes(q) || !!(area && area.value && f.dataset.area !== area.value); });
     document.getElementById('sin-resultados').hidden = fichas.some(f => !f.hidden);
-  });
+  };
+  filtro.addEventListener('input', filtrar);
+  if (area) area.addEventListener('change', filtrar);
 }
+
+// Listas largas: se muestran de 24 en 24
+document.querySelectorAll('[data-tandas]').forEach(ul => {
+  const li = [...ul.children], TANDA = 24;
+  if (li.length <= TANDA) return;
+  let n = TANDA;
+  const b = document.createElement('button');
+  b.className = 'boton mas'; b.type = 'button';
+  const pintar = () => {
+    li.forEach((x, i) => { x.hidden = i >= n; });
+    b.hidden = n >= li.length;
+    b.textContent = `Mostrar más (quedan ${li.length - n})`;
+  };
+  b.addEventListener('click', () => { const primero = n; n += TANDA; pintar(); li[primero].querySelector('a').focus(); });
+  ul.after(b); pintar();
+});

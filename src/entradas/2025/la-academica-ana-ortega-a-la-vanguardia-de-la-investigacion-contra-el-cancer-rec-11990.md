@@ -1,4 +1,5 @@
 ---
+corto: 'La AECC respalda la investigación de Ana Ortega contra el cáncer'
 title: >-
   La académica Ana Ortega, a la vanguardia de la investigación contra el cáncer,
   recibe el respaldo de la Fundación Científica de la Asociación Española contra

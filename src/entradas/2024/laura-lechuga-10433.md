@@ -14,7 +14,7 @@ extracto: >-
 permalink: /actividades/yo-academica/laura-lechuga/
 ---
 
-![](/wp-content/uploads/2024/05/Laura-Lechuga-1-700x394.jpg)
+![Retrato de Laura Lechuga](/wp-content/uploads/2024/05/Laura-Lechuga-1-700x394.jpg)
 
 “De niña me gustaba estudiar y conocer cómo y porqué funcionaban las cosas”. Siempre fui una buena estudiante en todas las asignaturas, aunque las matemáticas y la biología me fascinaban. Así fue como me orienté desde muy pequeña a las carreras STEM. En mi época no había mujeres científicas o profesionales que sirvieran de modelos a las más jóvenes como yo, pero no me dejé desanimar por las opiniones que trataban de orientarte a carreras o actividades más “femeninas” y decidí orientarme a las tecnologías desde mi Tesis.
 

@@ -1,4 +1,5 @@
 ---
+corto: 'RNE y la SER entrevistan a Marta Sánchez de la Torre por las redes sociales del Paleolítico'
 title: >-
   La académica Marta Sánchez de la Torre fue entrevistada por varios medios de
   comunicación, entre ellos RNE y Cadena SER, sobre el descubrimiento de redes

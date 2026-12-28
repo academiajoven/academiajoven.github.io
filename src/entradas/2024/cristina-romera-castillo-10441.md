@@ -13,7 +13,7 @@ extracto: >-
 permalink: /actividades/yo-academica/cristina-romera-castillo/
 ---
 
-![](/wp-content/uploads/2024/05/Cristina-Romera-700x394.jpg)
+![Retrato de Cristina Romera Castillo](/wp-content/uploads/2024/05/Cristina-Romera-700x394.jpg)
 
 Cristina Romera Castillo es oceanógrafa y trabaja en el Instituto de Ciencias del Mar-CSIC de Barcelona. Licenciada en Química por la Universidad de Jaén y doctora en Ciencias del Mar. Realizó su doctorado en el Instituto de Ciencias del Mar-CSIC de Barcelona. Tras esto, realizó un postdoc en la Florida International University (entre 2012 y 2014). Y posteriormente, realizó otro postdoc en la Universidad de Miami durante un año y medio. En 2016, se trasladó a Austria para hacer otro postdoc en la Universidad de Viena.  
 En 2017, volvió a España, al Instituto de Ciencias del Mar-CSIC, al departamento de Física Oceanográfica y en 2018 continuó su trabajo en el mismo centro, pero en el departamento de Biología Marina y Oceanografía.

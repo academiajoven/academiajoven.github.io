@@ -1,4 +1,5 @@
 ---
+corto: 'Javier García Martínez reflexiona en la SER sobre ciencia y desinformación'
 title: >-
   El académico correspondiente Javier García Martínez reflexiona en una
   entrevista en la Cadena SER sobre el papel de la ciencia en la sociedad y la

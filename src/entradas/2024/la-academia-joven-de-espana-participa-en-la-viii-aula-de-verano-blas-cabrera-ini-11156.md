@@ -1,4 +1,5 @@
 ---
+corto: 'La Academia participa en la VIII Aula de Verano «Blas Cabrera» de la UIMP'
 title: >-
   La Academia Joven de España participa en la VIII Aula de Verano “Blas Cabrera”
   Iniciación a la Docencia Universitaria y la Investigación Científica de la

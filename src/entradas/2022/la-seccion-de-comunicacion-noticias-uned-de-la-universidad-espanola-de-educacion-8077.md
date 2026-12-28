@@ -1,4 +1,5 @@
 ---
+corto: 'Noticias UNED entrevista a los nuevos académicos Iria da Cunha y Borja Franco'
 title: >-
   La sección de Comunicación Noticias UNED, de la Universidad Española de
   Educación a Distancia, entrevista a Iria da Cunha y Borja Franco, profesores

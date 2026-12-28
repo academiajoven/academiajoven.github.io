@@ -1,4 +1,5 @@
 ---
+area: vida
 title: Patricia Altea Manzano
 date: 2026-07-13T16:42:08.000Z
 categorias:

@@ -1,4 +1,5 @@
 ---
+corto: 'Javier García recibe el doctorado honoris causa de la Universidad de La Rioja'
 title: >-
   El presidente de la Academia Joven de España, a su vez presidente de la Unión
   Internacional de Química Pura y Aplicada (IUPAC), Javier García, espera «estar

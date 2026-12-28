@@ -1,4 +1,5 @@
 ---
+corto: 'Marta Sánchez de la Torre explica su investigación en Mujeres con ciencia'
 title: >-
   La académica de número Marta Sánchez de la Torre (Universitat de Barcelona)
   protagoniza la sección «Yo investigo» de Mujeres con ciencia, donde explica su

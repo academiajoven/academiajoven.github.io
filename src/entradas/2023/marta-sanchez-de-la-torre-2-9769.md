@@ -13,7 +13,7 @@ extracto: >-
 permalink: /actividades/yo-academica/marta-sanchez-de-la-torre-2/
 ---
 
-![](/wp-content/uploads/2023/12/Marta-Sanchez-de-la-Torre-700x394.jpg)
+![Retrato de Marta Sánchez de la Torre](/wp-content/uploads/2023/12/Marta-Sanchez-de-la-Torre-700x394.jpg)
 
 Desde niña siempre he sentido atracción por conocer más sobre las gentes que habitaron nuestro territorio antes que nosotros, me fascinaba visitar yacimientos arqueológicos y me maravillaba pensar que alguien había construido aquel poblado o había pintado aquellas pinturas en el interior de una cueva mucho tiempo atrás. Por eso, en mi caso tuve claro desde pequeñita que de mayor quería ser arqueóloga.
 

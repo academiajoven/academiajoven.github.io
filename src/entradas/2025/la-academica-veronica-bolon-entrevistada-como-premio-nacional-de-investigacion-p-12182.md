@@ -1,4 +1,5 @@
 ---
+corto: 'Verónica Bolón habla en El Español de sus algoritmos verdes'
 title: >-
   La académica Verónica Bolón entrevistada como Premio Nacional de Investigación
   para Jóvenes en 2024, destaca por sus trabajos en el desarrollo de algoritmos

@@ -1,4 +1,5 @@
 ---
+corto: 'Clare Hall, de Cambridge, repasa la carrera de Cristina Blanco Sío-López'
 title: >-
   Artículo de Clare Hall, el College of Advanced Studies de la Universidad de
   Cambridge, sobre la carrera y contribuciones de Cristina Blanco Sío-López. Se

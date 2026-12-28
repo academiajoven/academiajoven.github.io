@@ -12,7 +12,7 @@ extracto: >-
 permalink: /eventos-anteriores/inteligencia-artificial-el-valor-de-los-datos-2a-sesion/
 ---
 
--   ![](/wp-content/uploads/2020/02/AcademiaIngenieria_JMM-700x525.jpg)
+-   ![Imagen de Inteligencia Artificial: El valor de los datos (2ª sesión)](/wp-content/uploads/2020/02/AcademiaIngenieria_JMM-700x525.jpg)
     
 
 El Secretario de la Academia Joven de España ha participado como ponente en el evento titulado Inteligencia Artificial: El valor de los datos (2ª sesión), organizado conjuntamente por la Real Academia de Ingeniería, la Real Academia Nacional de Farmacia, la Real Academia de Ciencias Económicas y Financieras y la Academia Joven de España en la sede de la Real Academia de Ingeniería en Madrid el día 19 de febrero de 2020. Se trata de la segunda sesión celebrada en el ámbito de la Inteligencia Artificial. En esta sesión se proponen algunos casos de uso relevantes, con el propósito de facilitar mejores perspectivas y una apropiada comprensión de los fundamentos y los beneficios potenciales, así como de los riesgos que deben controlarse, del desarrollo y la utilización de la IA.

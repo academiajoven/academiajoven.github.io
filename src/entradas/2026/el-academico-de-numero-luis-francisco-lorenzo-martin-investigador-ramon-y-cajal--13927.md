@@ -1,4 +1,5 @@
 ---
+corto: 'Luis Francisco Lorenzo Martín toma posesión como académico de número'
 title: >-
   El académico de número Luis Francisco Lorenzo Martín, investigador Ramón y
   Cajal de la Universidad de Salamanca en el Centro de Investigación del Cáncer,

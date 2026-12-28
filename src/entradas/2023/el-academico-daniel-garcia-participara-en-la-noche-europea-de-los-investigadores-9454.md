@@ -1,4 +1,5 @@
 ---
+corto: 'Daniel García abre su laboratorio en la Noche Europea de los Investigadores de Madrid'
 title: >-
   El académico Daniel García participará en la Noche Europea de los
   Investigadores e Investigadoras de Madrid 2023, abriendo su laboratorio en la

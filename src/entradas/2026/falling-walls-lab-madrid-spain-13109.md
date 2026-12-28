@@ -83,10 +83,10 @@ Mira los vídeos resumen de las ediciones pasadas:
 
  **Organizadores:**
 
-![Logo MNCN 2025](https://www.mncn.csic.es/sites/default/files/inline-images/LogoMCIU-CSIC-MNCN_2025%20%281%29.jpg)![](https://www.mncn.csic.es/sites/default/files/inline-images/image_43.gif)​
+![Logo MNCN 2025](https://www.mncn.csic.es/sites/default/files/inline-images/LogoMCIU-CSIC-MNCN_2025%20%281%29.jpg)![Imagen de FALLING WALLS LAB MADRID, SPAIN](https://www.mncn.csic.es/sites/default/files/inline-images/image_43.gif)​
 
-![SEBBM 2025](https://www.mncn.csic.es/sites/default/files/inline-images/SEBBM%20%281%29.png)​![Embajada Alemana 2025](https://www.mncn.csic.es/sites/default/files/inline-images/Mad_Bo_es_2017_Office_Farbe_es%20%281%29.png)![](https://www.mncn.csic.es/sites/default/files/inline-images/image_44.gif)​![Compluemprende 2025](https://www.mncn.csic.es/sites/default/files/inline-images/Compluemprende%20%281%29.jpg)![](https://www.mncn.csic.es/sites/default/files/inline-images/image_45.gif)​     ![AJE 2025](https://www.mncn.csic.es/sites/default/files/inline-images/aje_0.jpg)​   ![DAAD 2025](https://www.mncn.csic.es/sites/default/files/inline-images/ONLINE_daad_logo_suppl_de%2Ben_h_basic_rgb_0.png)​
+![SEBBM 2025](https://www.mncn.csic.es/sites/default/files/inline-images/SEBBM%20%281%29.png)​![Embajada Alemana 2025](https://www.mncn.csic.es/sites/default/files/inline-images/Mad_Bo_es_2017_Office_Farbe_es%20%281%29.png)![Imagen de FALLING WALLS LAB MADRID, SPAIN](https://www.mncn.csic.es/sites/default/files/inline-images/image_44.gif)​![Compluemprende 2025](https://www.mncn.csic.es/sites/default/files/inline-images/Compluemprende%20%281%29.jpg)![Imagen de FALLING WALLS LAB MADRID, SPAIN](https://www.mncn.csic.es/sites/default/files/inline-images/image_45.gif)​     ![AJE 2025](https://www.mncn.csic.es/sites/default/files/inline-images/aje_0.jpg)​   ![DAAD 2025](https://www.mncn.csic.es/sites/default/files/inline-images/ONLINE_daad_logo_suppl_de%2Ben_h_basic_rgb_0.png)​
 
 ​**¡Síguenos para estar al día!**
 
-_@falling\_walls\_lab\_spain_![](https://www.mncn.csic.es/sites/default/files/inline-images/image_46.gif)
+_@falling\_walls\_lab\_spain_![Imagen de FALLING WALLS LAB MADRID, SPAIN](https://www.mncn.csic.es/sites/default/files/inline-images/image_46.gif)

@@ -11,7 +11,7 @@ extracto: >-
 permalink: /academicos/tomas-de-posesion/actos-de-toma-de-posesion-27-de-julio-de-2023/
 ---
 
-![](/wp-content/uploads/2019/10/colorldpi.png)
+![Imagen de Actos de toma de posesión: 27 de julio de 2023](/wp-content/uploads/2019/10/colorldpi.png)
 
 Actos de toma de posesión de los nuevos académicos y académicas de número, en los que presentan su visión de la Academia Joven de España y proyectos a desarrollar en la misma durante su período de pertenencia activa.
 

@@ -1,4 +1,5 @@
 ---
+corto: 'La Academia participa en una mesa redonda sobre el uso de la IA en la ciencia'
 title: >-
   La Academia Joven participa en una mesa redonda sobre el uso de la IA en la
   ciencia, moderada por Óscar Lucía, presidente de la Academia junto con la

@@ -1,4 +1,5 @@
 ---
+corto: 'Ignacio Palomo participa en un informe de la ONU sobre el valor de la naturaleza'
 title: >-
   El académico Ignacio Palomo participa en un informe de la ONU, dónde se pone
   de manifiesto la importancia de que el ser humano valore la naturaleza más

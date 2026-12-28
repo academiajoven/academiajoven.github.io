@@ -17,7 +17,7 @@ permalink: >-
 
 **_Curso AJdE-CDTI-UAM_**
 
-![](/wp-content/uploads/2026/10/Curdo-DI-banners-700x350.jpg)
+![Imagen de Ciencia con impacto: doctorado más allá de la academia, emprendimiento e innovación](/wp-content/uploads/2026/10/Curdo-DI-banners-700x350.jpg)
 
 EVENTO EN PROCESO DE ORGANIZACIÓN 
 

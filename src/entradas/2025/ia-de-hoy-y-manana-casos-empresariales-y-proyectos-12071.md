@@ -21,4 +21,4 @@ Se podrá asistir presencialmente, hasta completar aforo, y también en remoto a
 
 Para más información, consulte la siguiente página con el [programa y el enlace de inscripción](https://www.uned.es/universidad/inicio/institucional/gobierno-universidad/consejo-social/jornadas.html).
 
-![](/wp-content/uploads/2025/05/2025-05-21-IA-hoy-manana-700x394.jpg)
+![Imagen de IA de hoy y mañana. Casos empresariales y proyectos.](/wp-content/uploads/2025/05/2025-05-21-IA-hoy-manana-700x394.jpg)

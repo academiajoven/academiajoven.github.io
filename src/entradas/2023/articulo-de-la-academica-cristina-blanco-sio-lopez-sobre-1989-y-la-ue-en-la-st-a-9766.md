@@ -1,4 +1,5 @@
 ---
+corto: 'Artículo de Cristina Blanco Sío-López sobre 1989 y la UE en una revista de Oxford'
 title: >-
   Artículo de la Académica Cristina Blanco Sío-López sobre 1989 y la UE en la
   St. Antony’s International Review, el International Affairs Journal de la

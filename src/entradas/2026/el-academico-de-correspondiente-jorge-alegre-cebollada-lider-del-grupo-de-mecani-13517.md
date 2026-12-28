@@ -1,4 +1,5 @@
 ---
+corto: 'Jorge Alegre-Cebollada descubre un mecanismo de la miocardiopatía hipertrófica'
 title: >-
   El académico de correspondiente Jorge Alegre-Cebollada, líder del Grupo de
   Mecánica Molecular del Sistema Cardiovascular del CNIC e investigador del

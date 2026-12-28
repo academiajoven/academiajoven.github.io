@@ -1,4 +1,5 @@
 ---
+area: vida
 title: Cintia Folgueira Cobos
 date: 2025-07-16T18:30:00.000Z
 categorias:

@@ -1,4 +1,5 @@
 ---
+corto: 'Jonatan Ruiz demuestra que el ayuno intermitente reduce la grasa abdominal'
 title: >-
   El académico Jonatan Ruiz Ruiz fue entrevistado gracias a su estudio que
   demuestra cómo el ayuno intermitente reduce la grasa abdominal y mejora la

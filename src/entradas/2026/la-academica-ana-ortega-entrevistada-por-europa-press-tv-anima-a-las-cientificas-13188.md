@@ -1,4 +1,5 @@
 ---
+corto: 'Ana Ortega anima a las científicas a aspirar a puestos de responsabilidad'
 title: >-
   La académica Ana Ortega, entrevistada por Europa Press TV, anima a las
   científicas a aspirar a puestos de responsabilidad con motivo del Día

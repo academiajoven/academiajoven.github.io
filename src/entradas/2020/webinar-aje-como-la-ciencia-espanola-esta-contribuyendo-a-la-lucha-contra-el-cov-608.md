@@ -15,7 +15,7 @@ permalink: >-
   /eventos-anteriores/webinar-aje-como-la-ciencia-espanola-esta-contribuyendo-a-la-lucha-contra-el-covid-19/
 ---
 
-![](/wp-content/uploads/2020/04/COVID-19-Zoom-700x350.jpg)
+![Imagen de Webinar de la Academia Joven de España: Cómo la ciencia española está contribuyendo a la lucha contra el COVID-19](/wp-content/uploads/2020/04/COVID-19-Zoom-700x350.jpg)
 
 **[Noticia del evento](https://www.diarioinformacion.com/universidad/2020/04/15/contribuye-ciencia-espanola-lucha-covid/2255776.html)**
 

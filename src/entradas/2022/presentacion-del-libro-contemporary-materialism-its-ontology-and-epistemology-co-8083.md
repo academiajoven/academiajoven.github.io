@@ -1,4 +1,5 @@
 ---
+corto: 'Lino Camprubí presenta en Sevilla el libro «Contemporary Materialism»'
 title: >-
   Presentación del libro «Contemporary Materialism: its Ontology and
   Epistemology» coescrito por el académico de número Lino Campubrí junto con

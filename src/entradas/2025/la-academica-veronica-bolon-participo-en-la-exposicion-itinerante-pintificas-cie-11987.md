@@ -1,4 +1,5 @@
 ---
+corto: 'Verónica Bolón participa en la exposición itinerante «Pintíficas»'
 title: >-
   La académica Verónica Bolón participó en la exposición itinerante «Pintíficas:
   científicas españolas en tu estación», que con motivo del Día Internacional de

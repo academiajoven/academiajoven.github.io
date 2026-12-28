@@ -1,4 +1,5 @@
 ---
+corto: 'César de la Fuente, el científico más joven en ingresar en la Real Academia de Farmacia de Galicia'
 title: >-
   El académico César de la Fuente entrevistado por la Cadena Ser por su
   nombramiento como el científico más joven en ingresar en la Real Academia de

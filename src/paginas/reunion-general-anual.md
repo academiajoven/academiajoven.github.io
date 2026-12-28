@@ -1,5 +1,6 @@
 ---
 title: Reunión general anual
+archivo: true
 permalink: /reunion-general-anual/
 ---
 

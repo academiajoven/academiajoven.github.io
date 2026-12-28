@@ -1,4 +1,5 @@
 ---
+corto: 'Iria da Cunha, jurado del premio a la mejor tesis en humanidades digitales hispánicas'
 title: >-
   La académica Iria da Cunha forma parte del jurado del Premio Sociedad
   Internacional de Humanidades Digitales Hispánicas – Fundación BBVA a la Mejor

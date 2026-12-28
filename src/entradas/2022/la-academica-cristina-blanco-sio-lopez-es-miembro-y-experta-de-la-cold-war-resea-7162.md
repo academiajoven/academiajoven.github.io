@@ -1,4 +1,5 @@
 ---
+corto: 'Cristina Blanco Sío-López, miembro y experta de la Cold War Research Network'
 title: >-
   La académica Cristina Blanco Sío-López es Miembro y Experta de la «Cold War
   Research Network» (CWRN), creada por las Universidades de Utrecht, Leiden y

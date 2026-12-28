@@ -13,7 +13,7 @@ extracto: >-
 permalink: /actividades/yo-academica/dora-koller/
 ---
 
-![](/wp-content/uploads/2026/10/303.-Dora-Koller.jpg)
+![Retrato de Dora Koller](/wp-content/uploads/2026/10/303.-Dora-Koller.jpg)
 
 _De pequeña era una niña muy curiosa. Quería entenderlo todo y hacía preguntas sin parar, y no me quedaba tranquila hasta conocer todos los detalles. Me pasaba las horas en el jardín investigando las hormigas, las frutas y todos los animales que encontraba._
 

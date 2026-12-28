@@ -1,4 +1,5 @@
 ---
+corto: 'Edgard Camarós coordina el análisis forense de la fosa común de Beira'
 title: >-
   El académico de número Edgard Camarós, investigador Ramón y Cajal en la
   Universidad de Santiago de Compostela (CISPAC), coordina el análisis de

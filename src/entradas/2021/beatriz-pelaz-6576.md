@@ -1,4 +1,5 @@
 ---
+area: fisicas
 title: Beatriz Pelaz
 date: 2021-07-02T16:32:18.000Z
 categorias:

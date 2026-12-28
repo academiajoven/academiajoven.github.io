@@ -12,7 +12,7 @@ extracto: >-
 permalink: /eventos-2023/i-jornada-de-mecenazgo-y-filantropia/
 ---
 
-![](/wp-content/uploads/2023/10/I-Jfilme-700x350.png)
+![Imagen de I Jornada de Filantropía y Mecenazgo](/wp-content/uploads/2023/10/I-Jfilme-700x350.png)
 
 La Academia Joven de España de España celebrará el día 7 de noviembre su Jornada de Filantropía y Mecenazgo. El evento reunirá a algunos de los filántropos y mecenas más relevantes de nuestro país, que darán su visión del apoyo económico a la investigación en España y sus programas y actividades de filantropía. Éstos incluyen el apoyo a la investigación tanto a nivel individual (becas y proyectos individuales) como a colectivos (proyectos colaborativos, ayudas a colectivos vulnerables e instituciones, etc.). La jornada combinará presentaciones con espacios de debate, donde se intercambiarán distintas opiniones y estrategias para mejorar el soporte económico a la investigación en nuestro país y mejorar su competitividad internacional. Desde la Academia Joven de España, os animamos a participar para poder generar un debate rico y diverso que contribuya al desarrollo científico de nuestra comunidad.
 

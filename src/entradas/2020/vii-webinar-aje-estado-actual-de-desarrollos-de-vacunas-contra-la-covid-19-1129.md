@@ -16,7 +16,7 @@ permalink: >-
   /eventos-anteriores/vii-webinar-aje-estado-actual-de-desarrollos-de-vacunas-contra-la-covid-19/
 ---
 
-![](/wp-content/uploads/2020/11/vii_webinar-youtube-700x349.png)
+![Imagen de VII Webinar de la Academia Joven de España: Estado actual de desarrollos de vacunas contra la COVID-19](/wp-content/uploads/2020/11/vii_webinar-youtube-700x349.png)
 
 La Academia Joven de España organiza su VII Webinar, centrado en el estado actual de desarrollos de vacunas contra la COVID-19.  
 Fecha: Miércoles, 2 de diciembre de 2020  

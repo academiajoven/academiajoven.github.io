@@ -1,4 +1,5 @@
 ---
+corto: 'Javier García imparte la conferencia inaugural del Foro Transferencia 2025'
 title: >-
   El académico correspondiente Javier García participó en el Foro Transferencia
   2025 en Málaga, donde impartió la conferencia inaugural. La noticia ha sido

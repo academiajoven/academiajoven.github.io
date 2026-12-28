@@ -1,4 +1,5 @@
 ---
+corto: 'Manuel Souto organiza el simposio Galicia4Energy en Vilagarcía de Arousa'
 title: >-
   El académico de número Manuel Souto, investigador Oportunius del CIQUS de la
   Universidade de Santiago de Compostela, organiza en Vilagarcía de Arousa el

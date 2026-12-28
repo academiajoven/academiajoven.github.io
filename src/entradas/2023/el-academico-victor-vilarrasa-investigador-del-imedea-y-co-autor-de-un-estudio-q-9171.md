@@ -1,4 +1,5 @@
 ---
+corto: 'Víctor Vilarrasa, coautor de un estudio que predice el riesgo sísmico de la energía limpia'
 title: >-
   El académico Víctor Vilarrasa, investigador del IMEDEA y co-autor de un
   estudio que predice el riesgo de sismicidad en la obtención de energía limpia

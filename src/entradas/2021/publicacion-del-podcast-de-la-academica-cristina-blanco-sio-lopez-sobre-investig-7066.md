@@ -1,4 +1,5 @@
 ---
+corto: 'Podcast de Cristina Blanco Sío-López sobre investigación y relaciones transatlánticas'
 title: >-
   Publicación del podcast de la académica Cristina Blanco Sío-López sobre
   ‘Investigación y Relaciones Transatlánticas’ para ECUSA – Spanish Scientists

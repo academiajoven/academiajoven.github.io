@@ -42,6 +42,9 @@ export default function (cfg) {
     }).filter(g => g.entradas.length);
   });
   cfg.addFilter('anios', es => [...porAnio(es.filter(e => cats(e).includes('noticias'))).keys()].sort((a, b) => b - a));
+  cfg.addFilter('futuro', e => !!e.data.evento && e.data.evento >= hoy);
+  cfg.addFilter('pendiente', d => !!d && d >= hoy);
+  cfg.addFilter('cierre', (t, d) => (d >= hoy ? t : t.replace('Convocatoria 2027, abierta', 'Convocatoria 2027, cerrada').replace('se reciben **hasta', 'se recibieron **hasta').replace(', y ese plazo no se ampliará', '').replace('Las solicitudes se envían a', 'Las solicitudes se enviaban a')));
   cfg.addFilter('seccion', (menu, url) => menu.find(m => m.h && m.h.some(h => h[1] === url)));
   cfg.addFilter('es', (cs, c) => (cs || []).some(x => x.startsWith(c)));
   cfg.addFilter('acordeon', html => html.replace(/<h2>([\s\S]*?)<\/h2>([\s\S]*?)(?=<h2>|$)/g, (_, t, c) => {

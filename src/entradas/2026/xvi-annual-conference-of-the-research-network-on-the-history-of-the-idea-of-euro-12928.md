@@ -17,4 +17,4 @@ permalink: >-
 
 La académica correspondiente, Cristina Blanco Sío-López, organizó esta conferencia anual en la Universidade da Coruña. Esta conferencia sirve de unión entre investigadores de diferentes disciplinas, historia intelectual, historia del arte, historia cultural, pensamiento político y estudios sobre legislación europea.
 
-![](/wp-content/uploads/2026/01/Imagen55.jpg)
+![Imagen de XVI ANNUAL CONFERENCE OF THE RESEARCH NETWORK ON THE HISTORY OF THE IDEA OF EUROPE. “EUROPE THROUGH THE ARTS HISTORIES, ](/wp-content/uploads/2026/01/Imagen55.jpg)

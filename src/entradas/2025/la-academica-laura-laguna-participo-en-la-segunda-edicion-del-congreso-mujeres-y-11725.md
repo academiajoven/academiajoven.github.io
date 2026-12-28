@@ -1,4 +1,5 @@
 ---
+corto: 'Laura Laguna participa en el Congreso Mujeres y Tecnología AEPA'
 title: >-
   La académica Laura Laguna participó en la segunda edición del Congreso Mujeres
   y Tecnología AEPA- Comunidad Valenciana. Noticia que destaca el periódico ABC

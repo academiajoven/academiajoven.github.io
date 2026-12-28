@@ -13,7 +13,7 @@ extracto: >-
 permalink: /actividades/yo-academica/lidia-meras/
 ---
 
-![](/wp-content/uploads/2024/12/9-700x394.jpg)
+![Retrato de Lidia Merás](/wp-content/uploads/2024/12/9-700x394.jpg)
 
 Mentiría si dijese que tuve clara mi vocación porque desde niña me han interesado muchas disciplinas. Sin embargo, siempre supuse que me dedicaría a dar clase. Como tantas mujeres de su generación, mi madre fue la primera de su familia en ir a la universidad y estudió Pedagogía. Por la rama materna, hubo muchos maestros, así que puede decirse que he tenido la gran suerte de que el estudio haya sido algo valorado entre los míos.
 
