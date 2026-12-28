@@ -14,7 +14,8 @@ for (const f of await fs.readdir(RAIZ, { recursive: true })) {
     anchos.set(r, Math.max(anchos.get(r) || 0, chica ? 800 : 1600));
   }
 }
-const prioridad = r => /logo_10-1|Diapositiva|buzon-preview|Ministerio|IMG_20221027|logo-AJE-color/.test(r) ? 0 : 1;
+const prioridad = r => /logo_10-1|Diapositiva|buzon-preview|Ministerio|IMG_20221027|logo-AJE-color/.test(r) || primero.has(r) ? 0 : 1;
+const primero = new Set((process.env.PRIMERO ? await fs.readFile(process.env.PRIMERO, 'utf8') : '').split('\n'));
 const cola = [...anchos].sort((a, b) => prioridad(a[0]) - prioridad(b[0])); let hechos = 0;
 async function bajar([ruta, ancho]) {
   const dest = path.join(RAIZ, ruta);
