@@ -1,10 +1,13 @@
 import fs from 'node:fs';
+import crypto from 'node:crypto';
 import MarkdownIt from 'markdown-it';
 export default function (cfg) {
   const md = new MarkdownIt({ html: true, linkify: false }).disable('code');
   // Los títulos llevan un identificador para poder enlazarlos
   const slug = t => t.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
   md.core.ruler.push('ids', st => { const v = new Set(); st.tokens.forEach((t, i) => { if (t.type !== 'heading_open') return; const id = slug((st.tokens[i + 1].children || []).filter(c => c.type === 'text').map(c => c.content).join('')); if (id && !v.has(id)) { v.add(id); t.attrSet('id', id); } }); });
+  // La dirección cambia con el contenido: así el navegador nunca usa estilos antiguos
+  cfg.addFilter('version', r => r + '?v=' + crypto.createHash('md5').update(fs.readFileSync('src' + r)).digest('hex').slice(0, 8));
   cfg.addFilter('slug_es', slug);
   cfg.setLibrary('md', md);
   cfg.addFilter('markdown', s => md.render(s || ''));

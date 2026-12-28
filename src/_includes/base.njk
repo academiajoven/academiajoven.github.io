@@ -18,7 +18,7 @@
 {% if page.url == "/" %}<script type="application/ld+json">{"@context":"https://schema.org","@type":"Organization","name":"Academia Joven de España","alternateName":["AJdE","Young Academy of Spain"],"url":"https://academiajoven.es/","logo":"https://academiajoven.es/marca/emblema.png","email":"info@academiajoven.es","sameAs":["https://twitter.com/academia_joven","https://www.youtube.com/c/AcademiaJoven"]}</script>{% endif %}
 {% if page.url == "/" or page.url == "/en/" %}<link rel="alternate" hreflang="es" href="{{ sitio.url }}/"><link rel="alternate" hreflang="en" href="{{ sitio.url }}/en/">
 {% endif %}<link rel="icon" href="/marca/emblema.png">
-<link rel="stylesheet" href="/css/estilo.css">
+<link rel="stylesheet" href="{{ '/css/estilo.css' | version }}">
 </head>
 <body>
 <a class="saltar" href="#contenido">Ir al contenido</a>
@@ -47,7 +47,7 @@
   </div>
   <p class="ancho legal">© {{ sitio.nombre }} · <a href="/wp-content/uploads/2022/05/AVISO-LEGAL.pdf">Aviso legal</a> · <a href="/politica-de-privacidad/">Privacidad</a> · <a href="/politica-de-cookies/">Cookies</a> · <a href="/historia/#igualdad">Compromiso con la igualdad</a> · <a href="/archivo/">Archivo</a></p>
 </footer>
-<script src="/js/sitio.js" defer></script>
+<script src="{{ '/js/sitio.js' | version }}" defer></script>
 {% if sitio.goatcounter %}<script data-goatcounter="https://{{ sitio.goatcounter }}.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>{% endif %}
 </body>
 </html>
