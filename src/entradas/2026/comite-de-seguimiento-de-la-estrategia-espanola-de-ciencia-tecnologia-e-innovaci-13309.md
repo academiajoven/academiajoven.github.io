@@ -1,4 +1,5 @@
 ---
+corto: 'Comité de Seguimiento de la Estrategia Española de Ciencia, Tecnología e Innovación'
 title: >-
   COMITÉ DE SEGUIMIENTO DE LA ESTRATEGIA ESPAÑOLA DE CIENCIA, TECNOLOGÍA E
   INNOVACIÓN.

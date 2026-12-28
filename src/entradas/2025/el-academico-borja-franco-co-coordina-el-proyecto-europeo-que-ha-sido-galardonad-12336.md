@@ -1,4 +1,5 @@
 ---
+corto: 'Borja Franco co-coordina un proyecto ganador de los Premios Europa Nostra'
 title: >-
   El académico Borja Franco co-coordina el proyecto europeo que ha sido
   galardonado con el Premio Europeo de Patrimonio (Premios Europa Nostra),

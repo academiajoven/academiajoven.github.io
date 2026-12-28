@@ -1,4 +1,5 @@
 ---
+corto: 'Zaragoza acoge la Solemne Sesión de Imposición de Medallas de la Academia'
 title: >-
   El 26 de noviembre, el Paraninfo de la Universidad de Zaragoza acogió la
   Solemne Sesión de Imposición de Medallas, Insignias y Diplomas de la Academia

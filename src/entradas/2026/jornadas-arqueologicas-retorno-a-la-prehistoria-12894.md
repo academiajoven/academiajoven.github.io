@@ -1,4 +1,5 @@
 ---
+corto: 'Jornadas arqueológicas: retorno a la Prehistoria'
 title: 'JORNADAS ARQUEOLÓGICAS: RETORNO A LA PREHISTORIA'
 date: 2026-01-14T16:27:04.000Z
 categorias:

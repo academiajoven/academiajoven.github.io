@@ -13,6 +13,7 @@ eleventyComputed:
 {% set seccionUrl = l.seccion or l.url %}
 <div class="ancho interior">
 <div>
+  {% include "migas.njk" %}
   <h1>{{ l.titulo }}</h1>
   {% if intros[l.url] %}<div class="texto intro">{{ intros[l.url] | cierre("2027-02-28") | markdown | safe }}</div>{% endif %}
   {% set gs = collections.entradas | grupos(l) %}

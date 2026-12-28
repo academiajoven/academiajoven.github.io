@@ -1,4 +1,5 @@
 ---
+corto: 'VII Congreso Internacional Universidad y Discapacidad'
 title: VII CONGRESO INTERNACIONAL UNIVERSIDAD Y DISCAPACIDAD
 date: 2026-01-16T11:00:33.000Z
 categorias:

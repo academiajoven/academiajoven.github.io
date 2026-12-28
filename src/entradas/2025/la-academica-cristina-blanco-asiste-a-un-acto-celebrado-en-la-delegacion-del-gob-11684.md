@@ -1,4 +1,5 @@
 ---
+corto: 'Cristina Blanco asiste al reconocimiento a los Premios Nacionales de Investigación en Galicia'
 title: >-
   La académica Cristina Blanco asiste a un acto celebrado en la Delegación del
   Gobierno de Galicia en reconocimiento a los Premios Nacionales de

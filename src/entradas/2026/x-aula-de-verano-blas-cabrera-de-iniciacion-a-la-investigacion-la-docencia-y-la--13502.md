@@ -1,4 +1,5 @@
 ---
+corto: 'X Aula de Verano «Blas Cabrera»'
 title: >-
   X AULA DE VERANO «BLAS CABRERA» DE INICIACIÓN A LA INVESTIGACIÓN, LA DOCENCIA
   Y LA INNOVACIÓN CIENTÍFICA

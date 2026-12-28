@@ -1,4 +1,5 @@
 ---
+corto: 'Estrella Díaz, directora general de Ordenación del Turismo en Andalucía'
 title: >-
   La académica de correspondiente Estrella Díaz Sánchez, catedrática de
   Comercialización e Investigación de Mercados en la Universidad de Castilla-La

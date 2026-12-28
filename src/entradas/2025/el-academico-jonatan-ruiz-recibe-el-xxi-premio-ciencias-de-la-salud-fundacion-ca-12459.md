@@ -1,4 +1,5 @@
 ---
+corto: 'Jonatan Ruiz recibe el XXI Premio Ciencias de la Salud Fundación Caja Rural Granada'
 title: >-
   El académico Jonatan Ruiz recibe el XXI Premio Ciencias de la Salud Fundación
   Caja Rural Granada por su investigación pionera sobre los beneficios del ayuno

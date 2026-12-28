@@ -1,4 +1,5 @@
 ---
+corto: 'César de la Fuente recibe el Premio 2027 de la Biochemical Society'
 title: >-
   El académico César de la Fuente ha sido galardonado con el Premio 2027 de la
   Biochemical Society (Sociedad Bioquímica del Reino Unido) por su trabajo en el

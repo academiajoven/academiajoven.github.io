@@ -1,4 +1,5 @@
 ---
+corto: 'Leer entre los terremotos: cómo la IA revela procesos ocultos en las fallas'
 title: >-
   Leer entre los terremotos: cómo la inteligencia artificial revela procesos
   ocultos en las fallas, desde el deslizamiento lento hasta la preparación

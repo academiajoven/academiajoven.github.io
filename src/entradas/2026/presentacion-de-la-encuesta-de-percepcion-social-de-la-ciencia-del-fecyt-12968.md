@@ -1,4 +1,5 @@
 ---
+corto: 'Encuesta de Percepción Social de la Ciencia de la FECYT'
 title: PRESENTACIÓN DE LA ENCUESTA DE PERCEPCIÓN SOCIAL DE LA CIENCIA DEL FECYT
 date: 2026-01-16T11:14:44.000Z
 categorias:

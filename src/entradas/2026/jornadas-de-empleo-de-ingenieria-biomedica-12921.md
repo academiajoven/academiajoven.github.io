@@ -1,4 +1,5 @@
 ---
+corto: 'Jornadas de empleo de Ingeniería Biomédica'
 title: JORNADAS DE EMPLEO DE INGENIERÍA BIOMÉDICA
 date: 2026-01-16T10:40:41.000Z
 categorias:

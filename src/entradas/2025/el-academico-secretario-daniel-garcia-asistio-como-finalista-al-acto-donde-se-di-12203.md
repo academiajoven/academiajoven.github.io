@@ -1,4 +1,5 @@
 ---
+corto: 'Daniel García, finalista del Premio Princesa de Girona'
 title: >-
   El académico secretario Daniel García asistió como finalista al acto donde se
   dio a conocer el ganador del Premio Princesa de Girona. Noticia publicada por

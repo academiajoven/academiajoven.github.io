@@ -1,4 +1,5 @@
 ---
+corto: 'Ana Díez Pascual, Javier García y Marc Güell, en el Consejo Asesor de Ciencia'
 title: >-
   Los académicos correspondientes Ana María Díez Pascual, Javier García Martínez
   y el académico de número Marc Güell, formarán parte del Consejo Asesor de

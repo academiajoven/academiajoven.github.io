@@ -1,4 +1,5 @@
 ---
+corto: 'María Casanova Acebes, entre los 23 jóvenes españoles con una Starting Grant 2023'
 title: >-
   La académica María Casanova Acebes entre los 23 jóvenes españoles
   investigadores e investigadoras,elegidos para desarrollar sus proyectos

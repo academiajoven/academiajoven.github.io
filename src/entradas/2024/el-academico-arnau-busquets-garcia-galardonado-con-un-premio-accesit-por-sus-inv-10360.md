@@ -1,4 +1,5 @@
 ---
+corto: 'Arnau Busquets-García, accésit por sus investigaciones en neurociencia'
 title: >-
   El académico Arnau Busquets García, galardonado con un premio accésit por sus
   investigaciones en el ámbito de la neurociencia y los fármacos cannabinoides

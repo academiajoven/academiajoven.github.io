@@ -1,4 +1,5 @@
 ---
+corto: 'César de la Fuente, elegido miembro de la Academia Europea'
 title: >-
   El académico de número César de la Fuente, fue elegido miembro de la Academia
   Europea por su trabajo en el descubrimiento de nuevos antibióticos mediante

@@ -1,4 +1,5 @@
 ---
+corto: 'Javier García Martínez, Col·legiat d’Honor de los químicos de Cataluña'
 title: >-
   El académico correspondiente Javier García Martínez, figura de referencia
   internacional en química e innovación, recibe el nombramiento de Col·legiat

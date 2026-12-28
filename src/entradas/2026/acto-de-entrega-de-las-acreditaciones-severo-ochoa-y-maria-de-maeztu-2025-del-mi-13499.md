@@ -1,4 +1,5 @@
 ---
+corto: 'Entrega de las acreditaciones «Severo Ochoa» y «María de Maeztu» 2025'
 title: >-
   ACTO DE ENTREGA DE LAS ACREDITACIONES «SEVERO OCHOA» Y «MARÍA DE MAEZTU» 2025
   DEL MICIU

@@ -1,4 +1,5 @@
 ---
+corto: 'Tres miembros de la Academia reciben los Premios Nacionales de Investigación 2026'
 title: >-
   Los académicos correspondientes Jesús Martínez de la Fuente y Pablo Alonso
   González y la académica de número Katherine Villa Gómez recibieron el 27 de

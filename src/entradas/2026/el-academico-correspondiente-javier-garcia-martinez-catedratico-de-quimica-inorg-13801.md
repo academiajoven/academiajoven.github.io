@@ -1,4 +1,5 @@
 ---
+corto: 'Javier García Martínez y Mariano Barbacid comparten el I Premio Nacional de Química'
 title: >-
   El académico correspondiente Javier García Martínez, catedrático de Química
   Inorgánica de la Universidad de Alicante, ha sido galardonado ex aequo con

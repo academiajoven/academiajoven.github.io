@@ -1,4 +1,5 @@
 ---
+corto: 'Cristina Blanco Sío-López, en un panel de expertos sobre Europa y democracia de Villa Vigoni'
 title: >-
   La académica Cristina Blanco Sío-López es miembro del Expert Panel ‘Europe,
   Democracy and Notions of Freedom’ para el Centro italo-tedesco per il dialogo

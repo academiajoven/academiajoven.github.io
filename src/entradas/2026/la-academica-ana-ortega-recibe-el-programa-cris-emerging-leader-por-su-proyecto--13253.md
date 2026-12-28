@@ -1,4 +1,5 @@
 ---
+corto: 'Ana Ortega recibe el programa CRIS Emerging Leader por su proyecto sobre linfomas'
 title: >-
   La académica Ana Ortega recibe el programa CRIS Emerging Leader por su
   proyecto sobre metabolismo en linfomas, entregado por la investigadora Marisol

@@ -1,4 +1,5 @@
 ---
+corto: 'Evento «Choose Europe» de la FECYT'
 title: EVENTO «CHOOSE EUROPE» DE LA FECYT.
 date: 2026-04-01T16:50:28.000Z
 categorias:

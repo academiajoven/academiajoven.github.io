@@ -1,4 +1,5 @@
 ---
+corto: 'Alberto García-Basteiro recibe el III Premio Fernando Albericio'
 title: >-
   El académico de número Alberto García-Basteiro, jefe del Servicio de Medicina
   Preventiva y Epidemiología del Hospital Clínic Barcelona e investigador de

@@ -5,7 +5,7 @@ categorias:
   - junta-de-gobierno
 imagen: /wp-content/uploads/2024/04/Daniel-Garcia_1.jpg
 extracto: Secretario de la Academia Joven de España.
-permalink: /academia/junta-de-gobierno/javier-martinez-moguerza/
+permalink: /academia/junta-de-gobierno/daniel-garcia-gonzalez/
 ---
 
 Fecha de toma de posesión: 27 de julio de 2023 ([**vídeo de la sesión**](https://youtu.be/D4cXMWqHcpQ))

@@ -1,4 +1,5 @@
 ---
+corto: 'Apertura del curso académico 2026 de la Real Academia de Doctores de España'
 title: >-
   SOLEMNE SESIÓN DE LA APERTURA DEL CURSO ACADÉMICO 2026 DE LA REAL ACADEMIA DE
   DOCTORES DE ESPAÑA.

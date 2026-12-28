@@ -1,4 +1,5 @@
 ---
+corto: 'Daniel García González obtiene una ayuda EIC Transition 2025'
 title: >-
   El académico secretario Daniel García González fue seleccionado para recibir
   una de las prestigiosas ayudas de la convocatoria EIC Transition 2025 del

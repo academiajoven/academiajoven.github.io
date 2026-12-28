@@ -1,4 +1,5 @@
 ---
+corto: 'Tres Premios Nacionales de Investigación 2026 para miembros de la Academia'
 title: >-
   Tres miembros de la Academia Joven de España distinguidos con los Premios
   Nacionales de Investigación 2026. Pablo Alonso González ha recibido el Premio

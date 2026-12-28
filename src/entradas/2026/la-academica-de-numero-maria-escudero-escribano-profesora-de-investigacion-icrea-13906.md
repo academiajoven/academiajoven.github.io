@@ -1,4 +1,5 @@
 ---
+corto: 'María Escudero-Escribano, Premio Mujeres Excelentes de Extremadura'
 title: >-
   La académica de número María Escudero-Escribano, profesora de investigación
   ICREA y líder del grupo de Nanoelectrocatálisis y Química Sostenible del

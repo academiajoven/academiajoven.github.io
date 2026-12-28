@@ -1,4 +1,5 @@
 ---
+corto: 'Beatriz Pelaz, galardonada en los Premios RAGC-UIE'
 title: >-
   La académica Beatriz Pelaz fue galardonada con uno de los «Premios RAGC-UIE
   para investigadoras e investigadores jóvenes» en la categoría de Ciencias

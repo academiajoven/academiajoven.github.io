@@ -1,4 +1,5 @@
 ---
+corto: 'Javier García Martínez, doctor honoris causa por la Universidad de San Marcos de Perú'
 title: >-
   El académico correspondiente Javier García Martínez, catedrático de Química
   Inorgánica de la Universidad de Alicante, fue investido doctor honoris causa

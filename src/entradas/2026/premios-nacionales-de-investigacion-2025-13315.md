@@ -1,4 +1,5 @@
 ---
+corto: 'Premios Nacionales de Investigación 2025'
 title: PREMIOS NACIONALES DE INVESTIGACIÓN 2025.
 date: 2026-05-04T16:54:02.000Z
 categorias:

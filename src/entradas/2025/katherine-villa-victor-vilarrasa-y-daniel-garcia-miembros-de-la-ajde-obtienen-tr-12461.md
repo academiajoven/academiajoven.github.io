@@ -1,4 +1,5 @@
 ---
+corto: 'Katherine Villa, Víctor Vilarrasa y Daniel García obtienen tres ERC Proof of Concept'
 title: >-
   Katherine Villa, Víctor Vilarrasa y Daniel García, miembros de la AJdE,
   obtienen tres de las ayudas prestigiosas ERC Proof of Concept para sus

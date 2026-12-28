@@ -1,4 +1,5 @@
 ---
+corto: 'Marta Sánchez de la Torre, finalista de los Premios Mujeres a Seguir'
 title: >-
   La académica de número Marta Sánchez de la Torre (Universitat de Barcelona) es
   una de las cinco finalistas en la categoría de Ciencia de los XIII Premios

@@ -1,4 +1,5 @@
 ---
+corto: 'Verónica Bolón recibe el Premio Objetivos de Desarrollo Sostenible'
 title: >-
   La académica correspondiente Verónica Bolón, directora de la Cátedra de IA de
   la UDC, recibe el Premio ‘Objetivos de Desarrollo Sostenible’ del Colegio

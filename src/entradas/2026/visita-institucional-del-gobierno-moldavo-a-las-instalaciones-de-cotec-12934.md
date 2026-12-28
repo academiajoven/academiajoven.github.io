@@ -1,4 +1,5 @@
 ---
+corto: 'Visita institucional del Gobierno moldavo a COTEC'
 title: VISITA INSTITUCIONAL DEL GOBIERNO MOLDAVO A LAS INSTALACIONES DE COTEC
 date: 2026-01-16T10:53:36.000Z
 categorias:

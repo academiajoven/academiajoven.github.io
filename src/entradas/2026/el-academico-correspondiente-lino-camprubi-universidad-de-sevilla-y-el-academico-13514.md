@@ -1,4 +1,5 @@
 ---
+corto: 'Lino Camprubí y Marcos Fernández Martínez obtienen una ERC Proof of Concept 2026'
 title: >-
   El académico correspondiente Lino Camprubí (Universidad de Sevilla) y el
   académico de número Marcos Fernández Martínez (CREAF) figuran entre los

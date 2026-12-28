@@ -1,4 +1,5 @@
 ---
+corto: 'José J. Baldoví, Premio Joven Investigador 2025 de la RSEQ'
 title: >-
   El académico José J. Baldoví fue noticia en la radio de la Cadena Ser por la
   concesión del Premio Joven Investigador 2025 en la modalidad de ‘Líder de

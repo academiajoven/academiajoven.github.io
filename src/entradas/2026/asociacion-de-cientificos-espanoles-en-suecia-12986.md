@@ -1,4 +1,5 @@
 ---
+corto: 'Asociación de Científicos Españoles en Suecia'
 title: ASOCIACIÓN DE CIENTÍFICOS ESPAÑOLES EN SUECIA
 date: 2026-01-16T12:44:54.000Z
 categorias:

@@ -1,4 +1,5 @@
 ---
+corto: 'La RSEQ premia a José J. Baldoví, Manuel Souto y Jesús Campos'
 title: >-
   Este año han sido galardonados con los premios otorgados por la Real Sociedad
   Española de Química los siguientes investigadores: los académicos de número

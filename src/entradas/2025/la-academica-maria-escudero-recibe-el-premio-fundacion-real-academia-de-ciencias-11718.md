@@ -1,4 +1,5 @@
 ---
+corto: 'María Escudero recibe el Premio al Joven Talento Científico Femenino'
 title: >-
   La académica María Escudero recibe el Premio Fundación Real Academia de
   Ciencias de España al Joven Talento Científico Femenino en la categoría de

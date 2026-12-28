@@ -5,7 +5,7 @@ categorias:
   - junta-de-gobierno
 imagen: /wp-content/uploads/2024/10/12_08_24_Marta-Sanchez.jpg
 extracto: Vocal de la Junta de Gobierno de la Academia Joven de España.
-permalink: /academia/junta-de-gobierno/jesus-martinez-de-la-fuente/
+permalink: /academia/junta-de-gobierno/marta-sanchez-de-la-torre/
 ---
 
 Fecha de toma de posesión: 27 de julio de 2023 ([**vídeo de la sesión**](https://youtu.be/-Ox6ZAM2jj4))

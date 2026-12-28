@@ -1,4 +1,5 @@
 ---
+corto: 'Congreso de Psicología, Innovación Tecnológica y Emprendimiento'
 title: 'CONGRESO DE PSICOLOGÍA, INNOVACIÓN TECNOLÓGICA Y EMPRENDIMIENTO'
 date: 2026-04-01T17:27:48.000Z
 categorias:

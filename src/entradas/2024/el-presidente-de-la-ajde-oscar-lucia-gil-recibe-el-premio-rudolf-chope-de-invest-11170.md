@@ -1,4 +1,5 @@
 ---
+corto: 'Óscar Lucía recibe el Premio Rudolf Chope del IEEE'
 title: >-
   El presidente de la AJdE Óscar Lucía Gil recibe el Premio Rudolf Chope de
   Investigación y Desarrollo, premio que otorga el Instituto de Ingenieros

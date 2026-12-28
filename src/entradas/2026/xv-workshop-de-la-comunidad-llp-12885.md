@@ -1,4 +1,5 @@
 ---
+corto: 'XV Workshop de la Comunidad LLP'
 title: XV WORKSHOP DE LA COMUNIDAD LLP
 date: 2026-01-14T16:20:12.000Z
 categorias:

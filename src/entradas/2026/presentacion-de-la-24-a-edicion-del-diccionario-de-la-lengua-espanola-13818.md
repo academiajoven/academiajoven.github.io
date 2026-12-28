@@ -1,4 +1,5 @@
 ---
+corto: 'Presentación de la 24.ª edición del Diccionario de la lengua española'
 title: PRESENTACIÓN DE LA 24.ª EDICIÓN DEL DICCIONARIO DE LA LENGUA ESPAÑOLA
 date: 2026-10-30T12:54:59.000Z
 categorias:

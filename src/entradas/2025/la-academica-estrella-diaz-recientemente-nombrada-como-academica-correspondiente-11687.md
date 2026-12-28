@@ -1,4 +1,5 @@
 ---
+corto: 'Estrella Díaz, académica correspondiente en Castilla-La Mancha'
 title: >-
   La académica Estrella Díaz recientemente nombrada como académica
   correspondiente de la Academia de Ciencias Sociales y Humanidades de

@@ -5,7 +5,7 @@ categorias:
   - junta-de-gobierno
 imagen: /wp-content/uploads/2024/07/borja-franco-llopis.jpg
 extracto: Tesorero y Vocal de Junta de Gobierno de la Academia Joven de España.
-permalink: /academia/junta-de-gobierno/maria-moros-caballero/
+permalink: /academia/junta-de-gobierno/borja-franco-llopis/
 ---
 
 Fecha de toma de posesión: 12 de julio de 2022 ([**vídeo de la sesión**](https://youtu.be/AWrLqfG-wbw))

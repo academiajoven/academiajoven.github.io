@@ -1,4 +1,5 @@
 ---
+corto: 'Conferencias de Academia Europaea y Young Academy of Europe'
 title: CONFERENCES OF ACADEMIA EUROPAEA (AE) Y YOUNG ACADEMY OF EUROPE (YAE)
 date: 2026-01-16T10:58:48.000Z
 categorias:

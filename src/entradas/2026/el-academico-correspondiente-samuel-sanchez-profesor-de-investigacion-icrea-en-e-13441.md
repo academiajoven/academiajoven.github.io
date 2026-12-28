@@ -1,4 +1,5 @@
 ---
+corto: 'Samuel Sánchez recibe el Premio Rei Jaume I de Nuevas Tecnologías 2026'
 title: >-
   El académico correspondiente Samuel Sánchez, profesor de investigación ICREA
   en el Instituto de Bioingeniería de Cataluña, recibe por unanimidad el Premio

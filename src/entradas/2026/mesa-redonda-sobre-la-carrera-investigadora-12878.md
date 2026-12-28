@@ -1,4 +1,5 @@
 ---
+corto: 'Mesa redonda sobre la carrera investigadora'
 title: MESA REDONDA SOBRE LA CARRERA INVESTIGADORA
 date: 2026-01-14T16:14:00.000Z
 categorias:

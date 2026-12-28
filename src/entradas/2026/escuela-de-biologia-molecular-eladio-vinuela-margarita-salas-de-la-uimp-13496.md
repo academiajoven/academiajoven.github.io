@@ -1,4 +1,5 @@
 ---
+corto: 'Escuela de Biología Molecular «Eladio Viñuela-Margarita Salas» de la UIMP'
 title: ESCUELA DE BIOLOGÍA MOLECULAR «ELADIO VIÑUELA-MARGARITA SALAS» DE LA UIMP
 date: 2026-07-23T14:05:17.000Z
 categorias:

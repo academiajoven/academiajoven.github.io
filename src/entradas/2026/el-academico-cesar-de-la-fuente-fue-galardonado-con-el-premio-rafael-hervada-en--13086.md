@@ -1,4 +1,5 @@
 ---
+corto: 'César de la Fuente, Premio Rafael Hervada a la Investigación Biomédica 2025'
 title: >-
   El académico César de la Fuente fue galardonado con el Premio Rafael Hervada
   en la XXXI edición a la Investigación Biomédica 2025. Reconocido por su uso de

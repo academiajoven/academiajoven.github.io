@@ -1,4 +1,5 @@
 ---
+corto: 'El CSIC reconoce a Elena del Corro por su supervisión de tesis doctorales'
 title: >-
   La académica de número Elena del Corro, investigadora del ICN2 en el grupo de
   Materiales Electrónicos Avanzados y Dispositivos y líder del proyecto ERC

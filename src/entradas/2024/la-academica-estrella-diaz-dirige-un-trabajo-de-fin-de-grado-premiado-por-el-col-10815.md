@@ -1,4 +1,5 @@
 ---
+corto: 'Premiado un Trabajo de Fin de Grado dirigido por Estrella Díaz'
 title: >-
   La académica Estrella Díaz dirige un Trabajo de Fin de Grado premiado por el
   Colegio de Economistas de Madrid (CEMAD). Informa de este reconocimiento el

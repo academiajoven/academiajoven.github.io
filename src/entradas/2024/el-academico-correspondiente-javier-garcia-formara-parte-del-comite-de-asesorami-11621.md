@@ -1,4 +1,5 @@
 ---
+corto: 'Javier García asesorará al Instituto de Investigación en Química de La Rioja'
 title: >-
   El académico correspondiente Javier García formará parte del Comité de
   Asesoramiento Científico del recién inaugurado Instituto de Investigación en

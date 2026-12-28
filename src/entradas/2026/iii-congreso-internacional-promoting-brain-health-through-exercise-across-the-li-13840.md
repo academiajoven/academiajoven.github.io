@@ -1,4 +1,5 @@
 ---
+corto: 'III Congreso internacional «Promoting Brain Health through Exercise across the Lifespan»'
 title: >-
   III CONGRESO INTERNACIONAL «PROMOTING BRAIN HEALTH THROUGH EXERCISE ACROSS THE
   LIFESPAN»

@@ -1,4 +1,5 @@
 ---
+corto: 'Toni Gabaldón, elegido Fellow 2025 de la ISCB'
 title: >-
   El académico correspondiente Toni Gabaldón reconocido por el ISCBcomo parte de
   la Clase de Fellows 2025 por sus contribuciones a la evolución del genoma, la

@@ -1,4 +1,5 @@
 ---
+corto: 'Primer año de actividad de la ONAC'
 title: CELEBRACIÓN EL PRIMER AÑO DE ACTIVIDAD DE LA ONAC
 date: 2026-01-16T11:09:06.000Z
 categorias:

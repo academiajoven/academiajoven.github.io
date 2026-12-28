@@ -1,4 +1,5 @@
 ---
+corto: 'Seis miembros de la Academia, Premio Nacional de Investigación para Jóvenes'
 title: >-
   Seis de nuestros académicos de número reciben el Premio Nacional de
   Investigación para Jóvenes Investigadores Víctor Vilarrasa, Cristina Blanco,

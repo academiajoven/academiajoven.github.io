@@ -1,4 +1,5 @@
 ---
+corto: 'La Fundación España Activa premia al grupo Profith, codirigido por Jonatan Ruiz'
 title: >-
   El Grupo de Investigación Profith de la Universidad de Granada, coodirigido
   por el académico Jonatan Ruíz, ha sido premiado por la Fundación España

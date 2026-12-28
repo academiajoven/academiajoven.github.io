@@ -1,4 +1,5 @@
 ---
+corto: 'María Escudero-Escribano, Premio a la Excelencia en Investigación 2026 de la RSEQ'
 title: >-
   La académica de número María Escudero-Escribano recibió el 6 de noviembre, en
   una ceremonia celebrada en la Universidad de Valladolid, el Premio a la

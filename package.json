@@ -4,7 +4,7 @@
   "type": "module",
   "scripts": {
     "importar": "node scripts/importar.mjs && node scripts/descargar.mjs",
-    "build": "rm -rf _site && eleventy && pagefind --site _site",
+    "build": "rm -rf _site && eleventy && node scripts/miniaturas.mjs && pagefind --site _site",
     "start": "eleventy --serve"
   },
   "dependencies": {

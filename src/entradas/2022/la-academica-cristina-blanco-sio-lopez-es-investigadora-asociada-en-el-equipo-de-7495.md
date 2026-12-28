@@ -1,4 +1,5 @@
 ---
+corto: 'Cristina Blanco Sío-López, investigadora asociada en la Universidad de Harvard'
 title: >-
   La académica Cristina Blanco Sío-López es Investigadora Asociada en el Equipo
   de «Historia del Pensamiento Político Global» de la Universidad de Harvard

@@ -1,4 +1,5 @@
 ---
+corto: 'Insignia de Académica de Honor a Ana María Pascual-Leone y medalla a Antonio Verdejo García'
 title: >-
   Solemne Acto de Imposición de Insignia de Académica de Honor a la Exma. Sra.
   Dña. Ana María Pascual-Leone Pascual y Acto de Imposición de Medalla de

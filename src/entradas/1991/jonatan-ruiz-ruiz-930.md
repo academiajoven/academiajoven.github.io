@@ -5,7 +5,7 @@ categorias:
   - junta-de-gobierno
 imagen: /wp-content/uploads/2022/07/Foto_GuiomarNiso.png
 extracto: Vicepresidenta de la Academia Joven de España.
-permalink: /academia/junta-de-gobierno/jonatan-ruiz-ruiz/
+permalink: /academia/junta-de-gobierno/guiomar-niso-galan/
 ---
 
 Fecha de toma de posesión: 12 de julio de 2022 ([**vídeo de la sesión**](https://youtu.be/1xlmK3fjE4s))

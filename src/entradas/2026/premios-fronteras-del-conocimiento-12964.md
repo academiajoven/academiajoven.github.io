@@ -1,4 +1,5 @@
 ---
+corto: 'Premios Fronteras del Conocimiento'
 title: PREMIOS FRONTERAS DEL CONOCIMIENTO
 date: 2026-01-16T11:12:47.000Z
 categorias:

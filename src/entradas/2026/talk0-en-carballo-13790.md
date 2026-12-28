@@ -1,4 +1,5 @@
 ---
+corto: 'TALK0 en Carballo'
 title: TALK0 EN CARBALLO
 date: 2026-10-23T09:49:39.000Z
 categorias:

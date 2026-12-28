@@ -1,4 +1,5 @@
 ---
+corto: 'Talleres sobre la Estrategia Española de Ciencia, Tecnología e Innovación'
 title: 'TALLERES SOBRE LA ESTRATEGIA ESPAÑOLA DE CIENCIA, TECNOLOGÍA E INNOVACIÓN'
 date: 2026-10-22T09:38:21.000Z
 categorias:

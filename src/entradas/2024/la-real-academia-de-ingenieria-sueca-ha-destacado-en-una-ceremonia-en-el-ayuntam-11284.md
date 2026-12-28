@@ -1,4 +1,5 @@
 ---
+corto: 'La Real Academia de Ingeniería sueca destaca el trabajo de Ricardo Vinuesa sobre IA'
 title: >-
   La Real Academia de Ingeniería sueca ha destacado, en una ceremonia en el
   ayuntamiento de Estocolmo, el trabajo del académico Ricardo Vinuesa sobre IA

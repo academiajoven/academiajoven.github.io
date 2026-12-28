@@ -1,4 +1,5 @@
 ---
+corto: 'Reunión de la red de servicios EURAXESS España'
 title: REUNIÓN DE COORDINACIÓN DE LA RED DE SERVICIOS EURAXESS ESPAÑA
 date: 2026-01-16T10:46:06.000Z
 categorias:

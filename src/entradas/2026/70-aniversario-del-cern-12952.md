@@ -1,4 +1,5 @@
 ---
+corto: '70 aniversario del CERN'
 title: 70 ANIVERSARIO DEL CERN
 date: 2026-01-16T11:05:08.000Z
 categorias:

@@ -1,4 +1,5 @@
 ---
+corto: 'Javier García Martínez, finalista de los premios Falling Walls 2024'
 title: >-
   El académico correspondiente Javier García Martínez, finalista de los
   prestigiosos premios Falling Walls Science Breakthroughs of the Year 2024 al

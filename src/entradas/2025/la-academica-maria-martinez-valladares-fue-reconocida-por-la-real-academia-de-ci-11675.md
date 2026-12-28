@@ -1,4 +1,5 @@
 ---
+corto: 'La Real Academia de Ciencias Veterinarias reconoce a María Martínez Valladares'
 title: >-
   La académica María Martínez Valladares fue reconocida por la Real Academia de
   Ciencias Veterinarias de España con el premio XII Premio Andrés Pintaluba, SA

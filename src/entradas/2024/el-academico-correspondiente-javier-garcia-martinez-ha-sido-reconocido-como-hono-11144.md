@@ -1,4 +1,5 @@
 ---
+corto: 'Javier García Martínez, Honorary Fellow de la Royal Society of Chemistry'
 title: >-
   El académico correspondiente Javier García Martínez ha sido reconocido como
   Honorary Fellow de la Royal Society of Chemistry, uno de los mayores honores

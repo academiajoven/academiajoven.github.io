@@ -1,4 +1,5 @@
 ---
+corto: 'Óscar Lucía, elegido miembro distinguido del IEEE'
 title: >-
   El presidente de la AJdE Óscar Lucía Gil fue noticia en el diario Heraldo por
   haber sido elegido nuevo miembro distinguido del Institute of Electrical and

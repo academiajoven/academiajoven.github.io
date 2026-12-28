@@ -1,4 +1,5 @@
 ---
+corto: 'Red de Academias Jóvenes Iberoamericanas'
 title: RED DE ACADEMIA JÓVENES IBEROAMERICANAS
 date: 2026-01-16T12:42:02.000Z
 categorias:

@@ -1,4 +1,5 @@
 ---
+corto: 'Óscar Lucía ingresa en la Academia y recoge el Premio Agustín de Betancourt y Molina'
 title: >-
   Óscar Lucía, investigador del I3A, se incorpora a la Academia Joven de España
   y recoge el Premio Agustín de Betancourt y Molina de la Real Academia de

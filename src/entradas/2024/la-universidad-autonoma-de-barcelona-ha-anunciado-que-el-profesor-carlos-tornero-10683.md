@@ -1,4 +1,5 @@
 ---
+corto: 'Carlos Tornero Dacasa, elegido académico de número'
 title: >-
   La Universidad Autónoma de Barcelona ha anunciado que el profesor Carlos
   Tornero Dacasa ha sido elegido académico de número de la Academia Joven de

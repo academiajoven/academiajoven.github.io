@@ -1,4 +1,5 @@
 ---
+corto: 'Elena del Corro recibe el Premio María Moliner del CSIC'
 title: >-
   La académica de número Elena del Corro García (ICN2) ha recibido el Premio
   María Moliner del CSIC a la supervisión novel de tesis doctorales, entregado

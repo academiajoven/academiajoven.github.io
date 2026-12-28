@@ -1,4 +1,5 @@
 ---
+corto: 'Verónica Bolón y Manuel Souto, distinguidos en los Premios RAGC-UIE'
 title: >-
   Los académicos Verónica Bolón, profesora de la UDC especializada en
   inteligencia artificial, y Manuel Souto, investigador del CiQUS de la USC en

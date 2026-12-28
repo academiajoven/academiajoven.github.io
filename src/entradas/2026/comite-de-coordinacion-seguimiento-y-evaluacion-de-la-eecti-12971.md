@@ -1,4 +1,5 @@
 ---
+corto: 'Comité de Coordinación, Seguimiento y Evaluación de la EECTI'
 title: 'COMITÉ DE COORDINACIÓN, SEGUIMIENTO Y EVALUACIÓN DE LA EECTI'
 date: 2026-01-16T12:35:58.000Z
 categorias:

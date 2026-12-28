@@ -1,4 +1,5 @@
 ---
+corto: 'II Congreso Mujeres y Tecnología AEPA Comunitat Valenciana'
 title: II CONGRESO MUJERES Y TECNOLOGÍA AEPA COMUNITAT VALENCIANA
 date: 2026-01-14T16:47:29.000Z
 categorias:

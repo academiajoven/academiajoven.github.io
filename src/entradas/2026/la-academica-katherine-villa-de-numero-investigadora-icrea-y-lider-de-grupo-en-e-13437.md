@@ -1,4 +1,5 @@
 ---
+corto: 'Katherine Villa recibe el Premio Nacional de Investigación al Talento Joven de Cataluña'
 title: >-
   La académica de número Katherine Villa, investigadora ICREA y líder de grupo
   en el Institut Català d’Investigació Química (ICIQ) de Tarragona, recibe el

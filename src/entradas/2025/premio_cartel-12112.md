@@ -1,4 +1,5 @@
 ---
+corto: 'Concurso para crear el cartel de la V Jornada de la Academia'
 title: >-
   CONVOCATORIA DE UN PREMIO PARA LA CREACIÓN DE UN CARTEL PARA LA V JORNADA DE
   LA ACADEMIA JOVEN DE ESPAÑA

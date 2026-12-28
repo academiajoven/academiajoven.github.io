@@ -1,4 +1,5 @@
 ---
+corto: 'María Llorens recibe una subvención para investigar el alzhéimer'
 title: >-
   La académica María Llorens recibe una subvención del Programa de Investigación
   de la Enfermedad de Alzheimer de la Fundación BrightFocus para explorar los

@@ -1,4 +1,5 @@
 ---
+corto: 'International Science Council'
 title: INTERNATIONAL SCIENCE COUNCIL
 date: 2026-01-16T12:39:31.000Z
 categorias:

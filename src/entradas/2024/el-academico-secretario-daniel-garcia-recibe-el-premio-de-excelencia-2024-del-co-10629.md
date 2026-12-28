@@ -1,4 +1,5 @@
 ---
+corto: 'Daniel García recibe el Premio de Excelencia 2024 de la UC3M'
 title: >-
   El académico secretario Daniel García, recibe el Premio de Excelencia 2024 del
   Consejo Social de la UC3M en la modalidad joven personal investigador doctor.

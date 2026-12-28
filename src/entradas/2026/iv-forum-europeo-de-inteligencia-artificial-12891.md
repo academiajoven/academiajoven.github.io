@@ -1,4 +1,5 @@
 ---
+corto: 'IV Fórum Europeo de Inteligencia Artificial'
 title: IV FORUM EUROPEO DE INTELIGENCIA ARTIFICIAL
 date: 2026-01-14T16:24:51.000Z
 categorias:

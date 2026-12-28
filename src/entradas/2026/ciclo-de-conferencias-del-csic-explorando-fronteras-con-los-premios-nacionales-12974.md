@@ -1,4 +1,5 @@
 ---
+corto: 'Ciclo del CSIC «Explorando fronteras con los Premios Nacionales»'
 title: >-
   CICLO DE CONFERENCIAS DEL CSIC “EXPLORANDO FRONTERAS CON LOS PREMIOS
   NACIONALES”

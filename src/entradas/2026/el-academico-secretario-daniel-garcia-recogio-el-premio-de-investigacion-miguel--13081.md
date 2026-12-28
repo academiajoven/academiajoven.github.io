@@ -1,4 +1,5 @@
 ---
+corto: 'Daniel García recoge el Premio de Investigación Miguel Catalán 2025'
 title: >-
   El académico secretario Daniel García recogió el Premio de Investigación
   Miguel Catalán 2025 en la categoría de investigadores menores de 40 años por

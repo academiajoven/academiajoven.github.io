@@ -1,4 +1,5 @@
 ---
+corto: 'Katherine Villa, en el Consejo de Carrera Temprana de Nano Letters'
 title: >-
   La académica Katherine Villa fue nombrada miembro del Consejo de Carrera
   Temprana de la revista Nano Letters, publicada por la American Chemical

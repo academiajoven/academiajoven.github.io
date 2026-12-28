@@ -5,7 +5,7 @@ categorias:
   - junta-de-gobierno
 imagen: /wp-content/uploads/2024/07/Elena-del-Corro_FOTO-scaled-e1719835672487.jpg
 extracto: Vocal de la Junta de Gobierno de la Academia Joven de España.
-permalink: /academia/junta-de-gobierno/maria-martinez-valladares/
+permalink: /academia/junta-de-gobierno/elena-del-corro/
 ---
 
 Fecha de toma de posesión: 10 de julio de 2024 ([Video de la sesión](https://youtu.be/9KoigeMMam8))

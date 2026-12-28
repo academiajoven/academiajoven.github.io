@@ -1,4 +1,5 @@
 ---
+corto: 'Debate sobre transferencia e intercambio de conocimiento'
 title: DEBATE SOBRE TRANSFERENCIA E INTERCAMBIO DE CONOCIMIENTO
 date: 2026-01-14T16:40:10.000Z
 categorias:

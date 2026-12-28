@@ -1,4 +1,5 @@
 ---
+corto: 'El equipo de Manuel Souto recibe un Premio de Investigación Fundación Barrié-RAGC'
 title: >-
   El equipo dirigido por el académico Manuel Souto recibe uno de los Premios de
   Investigación Fundación Barrié-RAGC en Ciencias Básicas de la Real Academia

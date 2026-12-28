@@ -1,4 +1,5 @@
 ---
+corto: 'Global Young Academy'
 title: GLOBAL YOUNG ACADEMY
 date: 2026-01-16T12:43:33.000Z
 categorias:

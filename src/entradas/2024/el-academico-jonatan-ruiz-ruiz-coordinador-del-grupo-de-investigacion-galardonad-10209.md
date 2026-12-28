@@ -1,4 +1,5 @@
 ---
+corto: 'El grupo de Jonatan Ruiz recibe un Premio Nacional de Investigación en Medicina del Deporte'
 title: >-
   El académico Jonatan Ruiz Ruiz, coordinador del grupo de investigación
   galardonado con uno de los Premios Nacionales de Investigación en Medicina del

@@ -1,4 +1,5 @@
 ---
+corto: 'IV Encuentro Doctoral del Programa Interuniversitario en Turismo'
 title: IV ENCUENTRO DOCTORAL DEL PROGRAMA INTERUNIVERSATIO EN TURISMO
 date: 2026-01-16T10:42:48.000Z
 categorias:

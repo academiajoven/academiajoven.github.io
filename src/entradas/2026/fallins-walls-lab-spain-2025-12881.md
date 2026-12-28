@@ -1,4 +1,5 @@
 ---
+corto: 'Falling Walls Lab Spain 2025'
 title: FALLINS WALLS LAB SPAIN 2025
 date: 2026-01-14T16:16:50.000Z
 categorias:

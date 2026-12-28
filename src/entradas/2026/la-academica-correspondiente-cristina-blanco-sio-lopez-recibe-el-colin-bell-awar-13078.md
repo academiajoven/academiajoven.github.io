@@ -1,4 +1,5 @@
 ---
+corto: 'Cristina Blanco Sío-López recibe el Colin Bell Award 2026 de Cambridge'
 title: >-
   La académica correspondiente Cristina Blanco Sío-López recibe el ‘Colin Bell’
   Award 2026 de la University of Cambridge por su investigación sobre factores

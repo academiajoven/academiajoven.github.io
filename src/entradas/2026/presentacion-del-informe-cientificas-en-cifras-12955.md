@@ -1,4 +1,5 @@
 ---
+corto: 'Presentación del informe «Científicas en cifras»'
 title: 'PRESENTACIÓN DEL INFORME: “CIENTÍFICAS EN CIFRAS”'
 date: 2026-01-16T11:07:24.000Z
 categorias:

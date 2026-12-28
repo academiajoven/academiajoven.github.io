@@ -1,4 +1,5 @@
 ---
+corto: 'V Fórum Europeo de Inteligencia Artificial'
 title: V FORUM EUROPEO DE INTELIGENCIA ARTIFICIAL
 date: 2026-11-12T17:34:11.000Z
 categorias:

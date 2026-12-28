@@ -1,4 +1,5 @@
 ---
+corto: 'Estrella Díaz, entre las 250 líderes mundiales en investigación de mercados'
 title: >-
   La académica Estrella Díaz fue reconocida como una de las 250 líderes e
   innovadoras más destacadas en la investigación de mercados a nivel mundial por

@@ -1,4 +1,5 @@
 ---
+corto: 'Borja Franco coordina al equipo español de una red Marie Curie sobre patrimonio'
 title: >-
   El académico Borja Franco coordina al equipo español que acaba de obtener la
   Marie Curie Staff Exchanges titulada «InClusive valorIsation model foR

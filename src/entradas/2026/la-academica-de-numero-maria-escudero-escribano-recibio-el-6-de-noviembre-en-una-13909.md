@@ -1,4 +1,5 @@
 ---
+corto: 'Javier García Martínez ingresa en la Orden Civil de Alfonso X el Sabio'
 title: >-
   El académico correspondiente Javier García Martínez ingresó en la Orden Civil
   de Alfonso X el Sabio, con la categoría de Encomienda con Placa, en un acto

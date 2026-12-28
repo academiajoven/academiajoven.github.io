@@ -1,4 +1,5 @@
 ---
+corto: 'La RSEQ premia a María Cuartero en la modalidad «Líder de Grupo»'
 title: >-
   «La académica María Cuartero, galardonada por la Real Sociedad Española de
   Química con el premio a Jóvenes Investigadores en la modalidad «Líder de

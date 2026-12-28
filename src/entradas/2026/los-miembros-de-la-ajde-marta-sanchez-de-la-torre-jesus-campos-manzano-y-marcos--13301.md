@@ -1,4 +1,5 @@
 ---
+corto: 'Tres miembros de la Academia, reconocidos en el Palacio de Pedralbes'
 title: >-
   Los miembros de la AJdE, Marta Sánchez de la Torre, Jesús Campos Manzano y
   Marcos Fernández Martínez fueron reconocidos en el acto presidido por Su

@@ -1,4 +1,5 @@
 ---
+corto: 'Katherine Villa, premio al Talento Joven de la Fundación Catalana para la Investigación'
 title: >-
   La académica Katherine Villa fue Premio Nacional de Investigación en el
   Talento Joven. Premios otorgados por el Gobierno y la Fundación Catalana para

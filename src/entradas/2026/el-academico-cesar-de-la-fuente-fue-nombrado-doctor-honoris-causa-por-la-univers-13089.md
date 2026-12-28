@@ -1,4 +1,5 @@
 ---
+corto: 'César de la Fuente, doctor honoris causa por la Universidad de León'
 title: >-
   El académico César de la Fuente fue nombrado Doctor Honoris Causa por la
   Universidad de León, convirtiéndose en uno de los más jóvenes en recibir esta

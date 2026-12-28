@@ -1,4 +1,5 @@
 ---
+corto: 'Conversatorio «Mujeres científicas con discapacidad: presencia, participación y progreso»'
 title: >-
   CONVERSATORIO “MUJERES CIENTÍFICAS CON DISCAPACIDAD: PRESENCIA, PARTICIPACIÓN
   Y PROGRESO

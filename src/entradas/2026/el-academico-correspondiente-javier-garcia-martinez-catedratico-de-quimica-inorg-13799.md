@@ -1,4 +1,5 @@
 ---
+corto: 'Javier García Martínez, premiado en Proyección Internacional por Unión Profesional de Valencia'
 title: >-
   El académico correspondiente Javier García Martínez, catedrático de Química
   Inorgánica de la Universidad de Alicante, ha sido galardonado en la categoría

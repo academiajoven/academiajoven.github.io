@@ -1,4 +1,5 @@
 ---
+corto: 'Javier García Martínez pide trasladar el conocimiento al tejido productivo'
 title: >-
   El presidente de la AJdE, Javier García Martínez, Premio Nacional de
   Investigación, incide en la necesidad de trasladar el conocimiento al tejido

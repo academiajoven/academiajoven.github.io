@@ -1,4 +1,5 @@
 ---
+corto: 'Marc Güell y F. Pelayo García de Arquer, premiados por la Fundación Banco Sabadell'
 title: >-
   Los académicos de número Marc Güell (ICREA-UPF) y F. Pelayo García de Arquer
   (ICFO) han sido galardonados con el XXI Premio Fundación Banco Sabadell a la

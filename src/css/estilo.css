@@ -142,3 +142,10 @@ button.boton{border:0;cursor:pointer}.boton.mas{margin-top:30px}.boton.mas[hidde
 .texto .rejilla .t{color:var(--tinta)}.texto .rejilla.personas img{aspect-ratio:1;height:auto}
 .tema>:not(summary):not(.videos){margin-left:0}.tema>p:first-of-type{margin-top:14px}
 .grupo+h2{margin:60px 0 14px}.grupo .tema .rejilla{padding:16px 0 26px}
+.migas{display:flex;flex-wrap:wrap;font-size:.88rem;color:var(--gris);margin-top:34px}.migas>*+*:before{content:"/";margin:0 9px;color:#8590a6}.migas a{display:inline-block;text-decoration:none}.migas a:hover{text-decoration:underline}.migas+h1{margin-top:10px}.interior:has(.migas) .lateral{margin-top:40px}
+.pie-foto{font-size:.9rem;color:var(--gris)}main:focus{outline:none}
+.texto [data-n="4"],.texto [data-n="5"]{font-size:1.2rem;margin:26px 0 10px}.texto [data-n="3"]{font-size:1.25rem}
+@media(prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}}
+@media print{.cabecera,.lateral,.boletin-pie,.migas,.filtros,.tipos,.anios,.mas{display:none!important}.interior{display:block}details>*{display:block}}
+@media(max-width:1080px){.interior:has(.migas) .lateral{margin-top:56px}}
+.texto th{text-align:left}

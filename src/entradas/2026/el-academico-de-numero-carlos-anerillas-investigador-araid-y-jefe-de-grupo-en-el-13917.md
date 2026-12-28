@@ -1,4 +1,5 @@
 ---
+corto: 'Carlos Anerillas recibe el Premio Aragón Investiga para jóvenes investigadores'
 title: >-
   El académico de número Carlos Anerillas, investigador ARAID y jefe de grupo en
   el Instituto Aragonés de Ciencias de la Salud (IACS), recibió el 25 de

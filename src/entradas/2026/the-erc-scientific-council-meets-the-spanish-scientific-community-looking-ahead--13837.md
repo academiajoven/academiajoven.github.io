@@ -1,4 +1,5 @@
 ---
+corto: 'The ERC Scientific Council meets the Spanish scientific community'
 title: >-
   THE ERC SCIENTIFIC COUNCIL MEETS THE SPANISH SCIENTIFIC COMMUNITY: LOOKING
   AHEAD TO FP10

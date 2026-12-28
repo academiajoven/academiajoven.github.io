@@ -1,4 +1,5 @@
 ---
+corto: 'César de la Fuente recibirá el Young Investigator Award 2024 de Sigma Xi'
 title: >-
   El académico César de la Fuente, recibirá el premio Young Investigator Award
   2024 de Sigma Xi y será uno de los oradores principales en la conferencia

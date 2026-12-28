@@ -1,4 +1,5 @@
 ---
+corto: 'María Casanova, premiada en los VII Premios Jóvenes Investigadores en Oncología'
 title: >-
   La académica María Casanova, recibe el premio en la categoría de Oncología,
   Medicina de Precisión e Inmunooncología en los VII

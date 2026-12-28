@@ -1,4 +1,5 @@
 ---
+corto: 'Alberto García-Basteiro y Jorge Reñé obtienen Becas Leonardo 2026'
 title: >-
   Los académicos de número Alberto García-Basteiro (ISGlobal) y Jorge Reñé
   Espinosa (Universidad Complutense de Madrid) han sido distinguidos con sendas

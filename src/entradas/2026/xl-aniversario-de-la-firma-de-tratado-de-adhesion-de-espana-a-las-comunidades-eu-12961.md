@@ -1,4 +1,5 @@
 ---
+corto: 'XL aniversario de la firma del Tratado de Adhesión a las Comunidades Europeas'
 title: >-
   XL ANIVERSARIO DE LA FIRMA DE TRATADO DE ADHESIÓN DE ESPAÑA A LAS COMUNIDADES
   EUROPEAS

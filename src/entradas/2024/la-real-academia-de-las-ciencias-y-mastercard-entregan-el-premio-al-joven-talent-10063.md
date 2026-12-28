@@ -1,4 +1,5 @@
 ---
+corto: 'Irene Valenzuela recibe el premio al Joven Talento Científico Femenino'
 title: >-
   La Real Academia de las Ciencias y Mastercard entregan el premio al Joven
   Talento Científico Femenino a Irene Valenzuela en la categoría de Física y

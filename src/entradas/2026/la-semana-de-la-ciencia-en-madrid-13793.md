@@ -1,4 +1,5 @@
 ---
+corto: 'La Semana de la Ciencia en Madrid'
 title: LA SEMANA DE LA CIENCIA EN MADRID
 date: 2026-11-24T10:12:27.000Z
 categorias:

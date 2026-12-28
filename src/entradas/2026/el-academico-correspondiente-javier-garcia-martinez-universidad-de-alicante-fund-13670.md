@@ -1,4 +1,5 @@
 ---
+corto: 'Javier García Martínez, primer español en el Órgano de Gobierno del ISC'
 title: >-
   El académico correspondiente Javier García Martínez (Universidad de Alicante),
   fundador de la Academia Joven de España, se convierte en el primer español

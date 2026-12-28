@@ -68,6 +68,21 @@ export default function (cfg) {
     }).filter(g => g.entradas.length);
   });
   cfg.addFilter('anios', es => [...porAnio(deTipo(es, 'todas')).keys()].sort((a, b) => b - a));
+  // Los títulos del texto bajan de nivel de uno en uno, sin saltos; los h6 eran pies de foto
+  cfg.addTransform('jerarquia', function (html) {
+    if (!(this.page.outputPath || '').endsWith('.html')) return html;
+    return html.replace(/(<article[^>]*>)([\s\S]*?)(<\/article>)/, (_, a, c, z) => {
+      c = c.replace(/<h6[^>]*>([\s\S]*?)<\/h6>/g, '<p class="pie-foto">$1</p>');
+      const pila = []; let prev = 1, fin = [];
+      c = c.replace(/<(\/?)h([2-5])([^>]*)>/g, (m, cierre, n, r) => {
+        if (cierre) return `</h${fin.pop()}>`;
+        n = +n; while (pila.length && pila[pila.length - 1][0] >= n) pila.pop();
+        const nivel = pila.length ? pila[pila.length - 1][1] + 1 : 2; pila.push([n, nivel]); fin.push(nivel);
+        return `<h${nivel}${r}${nivel !== n ? ` data-n="${n}"` : ''}>`;
+      });
+      return a + c + z;
+    });
+  });
   // Páginas compuestas: <!--lista cats="..." estilo="..." orden="..."--> y <!--entrada ID-->
   cfg.addFilter('partes', html => html.split(/(<!--(?:lista|entrada) [^>]*-->)/).map(h => {
     let m = h.match(/^<!--entrada (\d+)-->$/); if (m) return { entrada: m[1] };

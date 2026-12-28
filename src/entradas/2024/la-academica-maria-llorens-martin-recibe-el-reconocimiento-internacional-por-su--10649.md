@@ -1,4 +1,5 @@
 ---
+corto: 'Reconocimiento internacional a María Llorens-Martín por su trabajo sobre nuevas neuronas'
 title: >-
   La académica María Llorens-Martín recibe el reconocimiento internacional por
   su trabajo sobre generación de nuevas neuronas y cree que puede ser de

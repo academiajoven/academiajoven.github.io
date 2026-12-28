@@ -1,5 +1,5 @@
-node_modules/
-_site/
+*.tmp
 *.xml
 .cache/
-*.tmp
+_site/
+node_modules/

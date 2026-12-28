@@ -1,4 +1,5 @@
 ---
+corto: 'María Cuartero, «Estrella Emergente en Ciencias de la Medición» 2024'
 title: >-
   La académica María Cuartero ha sido nombrada una de las «Estrellas Emergentes
   en Ciencias de la Medición» en 2024 por la revista internacional ACS

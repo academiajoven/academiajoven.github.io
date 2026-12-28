@@ -1,4 +1,5 @@
 ---
+corto: 'Reunión de las Academias Jóvenes Iberoamericanas'
 title: REUNIÓN DE LAS ACADEMIAS JÓVENES IBEROAMERICANAS.
 date: 2026-05-26T16:58:33.000Z
 categorias:

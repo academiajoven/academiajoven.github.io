@@ -1,4 +1,5 @@
 ---
+corto: 'Jaime Ibáñez recibe una ERC Proof of Concept sobre trastornos del movimiento'
 title: >-
   El académico Jaime Ibañez recibe una ayuda ERC Proof of Concept para
   desarrollar un dispositivo que mejore el diagnóstico de trastornos del

@@ -5,7 +5,7 @@ categorias:
   - junta-de-gobierno
 imagen: /wp-content/uploads/2022/07/WhatsApp-Image-2026-09-17-at-16.46.29.png
 extracto: Presidente de la Academia Joven de España.
-permalink: /academia/junta-de-gobierno/javier-garcia-martinez/
+permalink: /academia/junta-de-gobierno/oscar-lucia-gil/
 ---
 
 Fecha de toma de posesión: 12 de julio de 2022 [(vídeo de la sesión)](https://www.youtube.com/watch?v=WPUJuV7fVlM "(vídeo de la sesión)")

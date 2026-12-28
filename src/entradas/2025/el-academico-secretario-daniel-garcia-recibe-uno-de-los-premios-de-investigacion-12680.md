@@ -1,4 +1,5 @@
 ---
+corto: 'Daniel García recibe el Premio de Investigación «Miguel Catalán» de la Comunidad de Madrid'
 title: >-
   El académico secretario, Daniel García, recibe uno de los Premios de
   Investigación 2025 de la Comunidad de Madrid. El Premio “Miguel Catalán” como
