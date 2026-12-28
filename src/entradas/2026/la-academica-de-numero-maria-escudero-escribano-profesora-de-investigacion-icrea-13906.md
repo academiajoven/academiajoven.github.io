@@ -8,7 +8,7 @@ title: >-
 date: 2026-11-05T17:00:45.000Z
 categorias:
   - pr26
-imagen: /wp-content/uploads/2026/12/Escudero__7_.jpg.jpg.jpg
+imagen: /wp-content/uploads/2026/12/Escudero__7_.jpg.jpg
 enlace: >-
   https://icn2.cat/es/noticias/prof-maria-escudero-escribano-recibe-el-premio-mujeres-excelentes-de-extremadura
 ---

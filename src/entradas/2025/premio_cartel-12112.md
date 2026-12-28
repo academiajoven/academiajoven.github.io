@@ -80,7 +80,7 @@ Carteles de los tres últimos eventos:
 
 ![](/wp-content/uploads/2025/05/2024-1-scaled.jpg)
 
-![](/wp-content/uploads/2025/05/2022.jpeg-1.jpg-700x990.jpg)
+![](/wp-content/uploads/2025/05/2022.jpeg-1.jpg)
 
 Y en los siguientes enlaces podéis encontrar información sobre todas las Jornadas:
 
