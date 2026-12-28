@@ -1,0 +1,20 @@
+{
+  "name": "academiajoven-web",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "importar": "node scripts/importar.mjs",
+    "build": "rm -rf _site && eleventy && pagefind --site _site",
+    "start": "eleventy --serve"
+  },
+  "dependencies": {
+    "@11ty/eleventy": "^3.2.0",
+    "@fontsource/open-sans": "^6.0.1",
+    "cheerio": "^1.2.0",
+    "gray-matter": "^4.0.3",
+    "pagefind": "^1.6.0",
+    "sharp": "^0.35.6",
+    "turndown": "^7.2.5",
+    "turndown-plugin-gfm": "^1.0.2"
+  }
+}

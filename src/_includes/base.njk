@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{% if title %}{{ title }} | {% endif %}{{ sitio.nombre }}</title>
+<meta name="description" content="{{ extracto or sitio.descripcion }}">
+<link rel="canonical" href="{{ sitio.url }}{{ page.url }}">
+<meta property="og:title" content="{{ title or sitio.nombre }}">
+<meta property="og:site_name" content="{{ sitio.nombre }}">
+{% if imagen %}<meta property="og:image" content="{{ sitio.url }}{{ imagen }}">{% endif %}
+<link rel="icon" href="/wp-content/uploads/2022/06/logo-AJE-color.jpg">
+<link rel="stylesheet" href="/css/estilo.css">
+</head>
+<body>
+<a class="saltar" href="#contenido">Ir al contenido</a>
+<header class="cabecera">
+  <div class="ancho barra">
+    <a class="logo" href="/"><img src="/wp-content/uploads/2021/10/logo_10-1.png" alt="{{ sitio.nombre }}" height="56"></a>
+    <button class="hamburguesa" aria-expanded="false" aria-controls="menu">Menú</button>
+    <nav id="menu" aria-label="Principal">
+      <ul>{% for m in menu %}
+        <li>{% if m.h %}<button aria-expanded="false">{{ m.t }}</button><ul>{% for h in m.h %}<li><a href="{{ h[1] }}"{% if h[1] == page.url %} aria-current="page"{% endif %}>{{ h[0] }}</a></li>{% endfor %}</ul>{% else %}<a href="{{ m.u }}"{% if m.u == page.url %} aria-current="page"{% endif %}>{{ m.t }}</a>{% endif %}</li>{% endfor %}
+        <li><a href="/buscar/">Buscar</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+<main id="contenido">{% block cuerpo %}{% endblock %}</main>
+<footer class="pie">
+  <div class="ancho pie-rejilla">
+    <div><a href="https://www.ciencia.gob.es/"><img src="/wp-content/uploads/2024/01/Ministerio.png" alt="Ministerio de Ciencia, Innovación y Universidades" loading="lazy" width="260"></a></div>
+    <p>La Academia Joven de España tiene el compromiso de fomentar la participación paritaria en sus actividades y trabaja para que las mujeres científicas puedan estar representadas en igualdad de condiciones en todas las áreas de conocimiento.</p>
+    <div>
+      <p>{{ sitio.direccion }}<br><a href="mailto:{{ sitio.correo }}">{{ sitio.correo }}</a></p>
+      <p><a href="https://twitter.com/academia_joven">X</a> · <a href="https://www.youtube.com/c/AcademiaJoven">YouTube</a></p>
+      <label>Idioma <select id="idioma"><option value="">Español</option><option value="en">English</option><option value="fr">Français</option><option value="de">Deutsch</option><option value="zh-CN">中文</option><option value="ar">العربية</option></select></label>
+    </div>
+  </div>
+  <p class="ancho legal">© {{ sitio.nombre }} · <a href="/wp-content/uploads/2022/05/AVISO-LEGAL.pdf">Aviso legal</a> · <a href="/politica-de-privacidad/">Privacidad</a> · <a href="/politica-de-cookies/">Cookies</a></p>
+</footer>
+<script src="/js/sitio.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,5 @@
+{% macro tarjeta(e, estilo) %}<li><a href="{{ e | destino }}"{% if e.data.enlace %} rel="noopener"{% endif %}>
+{% if estilo != "lista" %}{% if e.data.imagen %}<img src="{{ e.data.imagen }}" alt="" loading="lazy">{% else %}<span class="sin-imagen"></span>{% endif %}{% endif %}
+<span class="t">{{ e.data.title }}</span>
+{% if estilo == "personas" %}{% if "junta-de-gobierno" in e.data.categorias or "administracion" in e.data.categorias %}<span class="s">{{ e.data.extracto }}</span>{% endif %}{% else %}<time class="s" datetime="{{ e.date | iso }}">{{ e.date | fecha }}</time>{% endif %}
+</a></li>{% endmacro %}

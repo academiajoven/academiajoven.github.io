@@ -1,0 +1,23 @@
+---
+pagination:
+  data: listados
+  size: 1
+  alias: l
+permalink: "{{ l.url }}"
+eleventyComputed:
+  title: "{{ l.titulo }}"
+---
+{% extends "base.njk" %}
+{% from "tarjeta.njk" import tarjeta %}
+{% block cuerpo %}
+<div class="ancho">
+  <h1>{{ l.titulo }}</h1>
+  {% if intros[l.url] %}<div class="texto intro">{{ intros[l.url] | markdown | safe }}</div>{% endif %}
+  {% set gs = collections.entradas | grupos(l) %}
+  {% if gs.length > 1 %}<nav class="anios" aria-label="Años">{% for g in gs %}<a href="#g{{ g.titulo }}">{{ g.titulo }}</a>{% endfor %}</nav>{% endif %}
+  {% for g in gs %}
+    {% if g.titulo and gs.length > 1 %}<h2 id="g{{ g.titulo }}">{{ g.titulo }}</h2>{% endif %}
+    <ul class="rejilla {{ l.estilo }}">{% for e in g.entradas %}{{ tarjeta(e, l.estilo) }}{% endfor %}</ul>
+  {% else %}<p>No hay publicaciones en este apartado.</p>{% endfor %}
+</div>
+{% endblock %}

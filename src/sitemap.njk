@@ -1,0 +1,5 @@
+---
+permalink: /sitemap.xml
+---
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"><url><loc>{{ sitio.url }}/</loc></url>{% for l in listados %}<url><loc>{{ sitio.url }}{{ l.url }}</loc></url>{% endfor %}{% for e in collections.all %}{% if e.url and (e.data.categorias or e.data.layout == "pagina.njk") %}<url><loc>{{ sitio.url }}{{ e.url }}</loc></url>{% endif %}{% endfor %}</urlset>

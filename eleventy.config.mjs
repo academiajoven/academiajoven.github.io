@@ -1,0 +1,20 @@
+import MarkdownIt from 'markdown-it';
+export default function (cfg) {
+  const md = new MarkdownIt({ html: true, linkify: false }).disable('code');
+  cfg.setLibrary('md', md);
+  cfg.addFilter('markdown', s => md.render(s || ''));
+  cfg.addPassthroughCopy({ 'src/css': 'css', 'src/js': 'js', 'src/wp-content': 'wp-content', 'node_modules/@fontsource/open-sans/files/open-sans-latin-{400,600,700}-normal.woff2': 'fuentes' });
+  cfg.addFilter('fecha', d => new Intl.DateTimeFormat('es-ES', { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' }).format(new Date(d)));
+  cfg.addFilter('iso', d => new Date(d).toISOString().slice(0, 10));
+  cfg.addFilter('destino', e => e.data.enlace || e.url);
+  cfg.addFilter('grupos', (entradas, l) => l.grupos.flatMap(g => {
+    const x = entradas.filter(e => (e.data.categorias || []).some(c => g.cats.includes(c)));
+    x.sort(l.orden === 'nombre' ? (a, b) => a.data.title.localeCompare(b.data.title, 'es') : (a, b) => b.date - a.date);
+    if (!l.porAnio) return [{ titulo: g.titulo, entradas: x }];
+    const m = new Map(); x.forEach(e => { const y = e.date.getUTCFullYear(); m.set(y, [...(m.get(y) || []), e]); });
+    return [...m].map(([titulo, entradas]) => ({ titulo, entradas }));
+  }).filter(g => g.entradas.length));
+  cfg.addCollection('entradas', c => c.getFilteredByGlob('src/entradas/**/*.md'));
+  cfg.addCollection('ultimas', c => c.getFilteredByGlob('src/entradas/**/*.md').filter(e => (e.data.categorias || []).includes('noticias')).sort((a, b) => b.date - a.date).slice(0, 6));
+  return { dir: { input: 'src', output: '_site' }, markdownTemplateEngine: false, htmlTemplateEngine: 'njk' };
+}

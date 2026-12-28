@@ -1,0 +1,21 @@
+[
+{"url":"/academicos/","titulo":"Académicos de número","estilo":"personas","orden":"nombre","grupos":[{"cats":["academicos-academicos"]}]},
+{"url":"/academicos-correspondientes/","titulo":"Académicos correspondientes","estilo":"personas","orden":"nombre","grupos":[{"cats":["academicos-correspondientes"]}]},
+{"url":"/academicos-de-honor/","titulo":"Académicos de honor","estilo":"personas","orden":"nombre","grupos":[{"cats":["academicos-honor"]}]},
+{"url":"/academicos-de-honor-in-memoriam/","titulo":"Académicos de honor «In Memoriam»","estilo":"personas","orden":"nombre","grupos":[{"cats":["academicos-de-honor-in-memoriam","academicos-de-honor-in-memoriam-academicos"]}]},
+{"url":"/junta-de-gobierno/","titulo":"Junta de gobierno","estilo":"personas","orden":"fecha","grupos":[{"cats":["junta-de-gobierno"]}]},
+{"url":"/administracion/","titulo":"Administración","estilo":"personas","orden":"fecha","grupos":[{"cats":["administracion"]}]},
+{"url":"/tomas-de-posesion/","titulo":"Tomas de posesión","estilo":"tarjetas","orden":"fecha","grupos":[{"cats":["tomas-de-posesion"]}]},
+{"url":"/provision-de-plazas/","titulo":"Provisión de nuevas plazas","estilo":"lista","orden":"fecha","grupos":[{"cats":["convocatorias"]}]},
+{"url":"/actividades/proximos-eventos/","titulo":"Próximos eventos","estilo":"tarjetas","orden":"fecha","grupos":[{"cats":["proximos"]}]},
+{"url":"/actividades/eventos-pasados/","titulo":"Eventos pasados","estilo":"tarjetas","orden":"fecha","grupos":[{"titulo":"2026","cats":["eventos-2026"]},{"titulo":"2025","cats":["eventos-2025"]},{"titulo":"2024","cats":["eventos-2024"]},{"titulo":"2023","cats":["eventos-2023"]},{"titulo":"2022","cats":["eventos-2022"]},{"titulo":"2021","cats":["eventos-2021"]},{"titulo":"Anteriores","cats":["eventos-anteriores"]}]},
+{"url":"/noticias/","titulo":"Noticias","estilo":"tarjetas","orden":"fecha","porAnio":true,"grupos":[{"cats":["noticias"]}]},
+{"url":"/premios-y-reconocimientos/","titulo":"Premios y reconocimientos","estilo":"tarjetas","orden":"fecha","grupos":[{"titulo":"2026","cats":["pr26"]},{"titulo":"2025","cats":["pr25"]},{"titulo":"2024","cats":["pr24"]},{"titulo":"2023","cats":["pr23"]},{"titulo":"2022","cats":["pr22"]},{"titulo":"2021","cats":["pr21"]},{"titulo":"2020","cats":["pr20"]}]},
+{"url":"/representacion-institucional/","titulo":"Representación institucional","estilo":"tarjetas","orden":"fecha","grupos":[{"titulo":"2026","cats":["ri2026"]},{"titulo":"2025","cats":["representacion-institucional"]}]},
+{"url":"/actividades/yo-academica/","titulo":"Yo Académica","estilo":"personas","orden":"fecha","grupos":[{"cats":["yo-academica"]}]},
+{"url":"/grupos-trabajo/","titulo":"Grupos de trabajo","estilo":"tarjetas","orden":"fecha","grupos":[{"cats":["grupos-trabajo"]}]},
+{"url":"/informes/","titulo":"Informes","estilo":"tarjetas","orden":"fecha","grupos":[{"cats":["informes"]}]},
+{"url":"/programas/","titulo":"Programas","estilo":"tarjetas","orden":"fecha","grupos":[{"cats":["programas"]}]},
+{"url":"/radio-uned/","titulo":"Radio UNED","estilo":"tarjetas","orden":"fecha","grupos":[{"cats":["radio-uned"]}]},
+{"url":"/fundacion-muy-interesante/","titulo":"Fundación Muy Interesante","estilo":"tarjetas","orden":"fecha","grupos":[{"cats":["fundacion-muy-interesante"]}]}
+]

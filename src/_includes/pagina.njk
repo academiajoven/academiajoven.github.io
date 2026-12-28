@@ -1,0 +1,9 @@
+{% extends "base.njk" %}
+{% block cuerpo %}
+<article class="ancho texto" data-pagefind-body>
+  <h1>{{ title }}</h1>
+  {% if categorias %}<p class="fecha"><time datetime="{{ page.date | iso }}">{{ page.date | fecha }}</time></p>{% endif %}
+  {% if categorias and imagen and not (content and imagen in content) and "<img" not in content %}<img class="destacada" src="{{ imagen }}" alt="{{ alt }}">{% endif %}
+  {{ content | safe }}
+</article>
+{% endblock %}
