@@ -76,11 +76,11 @@ La Jornada concluirá con una mesa redonda que abordará el futuro de la ciencia
 
 Carteles de los tres últimos eventos:
 
-![](/wp-content/uploads/2025/05/2023-700x991.jpg)
+![](/wp-content/uploads/2025/05/2023-1-scaled.jpg)
 
-![](/wp-content/uploads/2025/05/2024-700x990.jpg)
+![](/wp-content/uploads/2025/05/2024-1-scaled.jpg)
 
-![](/wp-content/uploads/2025/05/2022.jpeg-700x990.jpg)
+![](/wp-content/uploads/2025/05/2022.jpeg-1.jpg-700x990.jpg)
 
 Y en los siguientes enlaces podéis encontrar información sobre todas las Jornadas:
 

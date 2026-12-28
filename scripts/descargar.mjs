@@ -8,7 +8,7 @@ for (const f of await fs.readdir(RAIZ, { recursive: true })) {
   if (!/\.(md|njk|json)$/.test(f)) continue;
   const t = await fs.readFile(path.join(RAIZ, f), 'utf8');
   const chica = /^enlace:/m.test(t);
-  for (let [r] of t.matchAll(/\/wp-content\/uploads\/[^"'<>\n?#]+?\.(?:jpe?g|png|webp|gif|svg|pdf|docx?|xlsx?|pptx?|odt|zip|mp[34]|avif)\b/gi)) {
+  for (let [r] of t.matchAll(/(?<![\w])\/wp-content\/uploads\/[^"'<>\n?#]+?\.(?:jpe?g|png|webp|gif|svg|pdf|docx?|xlsx?|pptx?|odt|zip|mp[34]|avif)(?![\w.-]*\.(?:jpe?g|png|webp|pdf)\b)\b/gi)) {
     try { r = decodeURI(r); } catch {}
     r = r.replace(/\\([()_*\[\]])/g, '$1');
     anchos.set(r, Math.max(anchos.get(r) || 0, chica ? 800 : 1600));

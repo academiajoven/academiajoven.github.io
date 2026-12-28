@@ -40,4 +40,4 @@ Una de las características que distinguen a la Academia Joven de España es que
 
 Desde su fundación, la Academia Joven de España ha elaborado distintos informes que ha remitido al Ministerio de Ciencia e Innovación sobre el desarrollo de nuevas vacunas, la prevalencia del SARS-CoV-2 en distintos medios y la suficiencia sanitaria en España. Además, ha organizado una serie de webinars para dar a conocer la contribución de la ciencia española a la lucha contra la COVID-19 e informar sobre aspectos relacionados con la investigación nacional.
 
-[**Nota de prensa**](/wp-content/uploads/2021/06/2021_nota_AJE.pdf)
+[**Nota de prensa**](/wp-content/uploads/2021/10/2021_nota_AJE.pdf)

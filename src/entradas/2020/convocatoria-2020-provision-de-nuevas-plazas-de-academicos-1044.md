@@ -14,7 +14,7 @@ permalink: >-
 
 **CONVOCATORIA CERRADA**
 
-Se ha resuelto la **[convocatoria para la provisión de 13 plazas de académicas y académicos de número](/wp-content/uploads/2019/11/2019_11_27_convocatoria_def_web.pdf)**, que tomarán posesión en el año 2020.
+Se ha resuelto la **[convocatoria para la provisión de 13 plazas de académicas y académicos de número](/wp-content/uploads/2021/10/2019_11_27_convocatoria_def_web.pdf)**, que tomarán posesión en el año 2020.
 
 Los nuevos miembros electos son:
 
