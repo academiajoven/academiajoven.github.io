@@ -23,4 +23,6 @@ El 28 de abril a las 12:00 CET, la Academia Joven celebrará en formato online e
 
 El enlace para la conexión al evento se enviará el día antes, por favor, revisar las carpetas de spam.
 
-![Imagen de La Academia Joven responde: La entrevista para las ERC grants](/wp-content/uploads/2026/11/04_28_LAJR_-Entrevista-ERC-700x350.jpg)
+![Cartel: La entrevista para las ERC grants, 28 de abril, 12:00, en línea](/wp-content/uploads/2026/11/04_28_LAJR_-Entrevista-ERC-700x350.jpg)
+
+Participarán personas con ayudas ERC de los tres paneles: Physical Sciences and Engineering (PE), Social Sciences and Humanities (SH) y Life Sciences (LS).

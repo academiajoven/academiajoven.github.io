@@ -1,0 +1,45 @@
+---
+permalink: /en/
+lang: en
+title: Young Academy of Spain
+extracto: The Young Academy of Spain gives visibility to outstanding early-career researchers and encourages scientific vocations across all fields of knowledge.
+---
+{% extends "base.njk" %}
+{% block cuerpo %}
+<div class="ancho interior sin-lateral"><article class="texto" data-pagefind-body data-pagefind-filter="Tipo:Páginas">
+<h1>Young Academy of Spain</h1>
+<p>The Young Academy of Spain (Academia Joven de España, AJdE) gives visibility to outstanding early-career researchers in our country and encourages scientific vocations from an early age, in all fields of knowledge.</p>
+<img src="/wp-content/uploads/2024/10/VISITA-MINISTRA.jpeg" alt="Members of the Academy with Diana Morant, Minister of Science, Innovation and Universities">
+
+{% if "2027-02-28" | pendiente %}<div class="abierta"><h2>2027 call: ten new members</h2><p>Applications are open <strong>until 28 February 2027</strong>. The deadline will not be extended.</p>
+<p>Candidates must hold Spanish nationality, wherever they live, have obtained their PhD in 2015 or later, and have been born in 1987 or later. The two date limits can be extended in the cases set out in the Academy’s internal regulations.</p>
+<p>The research summary, the statement of motivation and the CV must be written in English.</p>
+<p class="acciones"><a class="boton" href="/wp-content/uploads/2026/09/Convocatoria_provision_2027.pdf" hreflang="es">Full call (PDF, Spanish)</a> <a class="boton sec" href="mailto:convocatoria2027@academiajoven.es">convocatoria2027@academiajoven.es</a></p></div>{% endif %}
+
+<h2>What we do</h2>
+<ul>
+<li>We promote science as a career by presenting excellent young researchers as role models, and we propose policies to remove the barriers faced by women, people with disabilities and minorities.</li>
+<li>We represent young scientists, take part in science policy and issue reports on matters of national and international relevance.</li>
+<li>We support scientific training and exchange between young researchers from different institutions, in Spain and abroad.</li>
+<li>We encourage new approaches that help solve problems of national and international importance.</li>
+</ul>
+
+<h2>Members</h2>
+<p>The Academy has {{ collections.entradas | cuantos("academicos-academicos") }} full members. They are elected on merit for a five-year term, around the start of their independent research career. When the term ends they become corresponding members. <a href="/academicos/">See the directory</a> (in Spanish).</p>
+
+<h2>Programmes for researchers</h2>
+<ul>
+<li><a href="/erc/">ERC grants</a>: recorded workshops on preparing a proposal, many of them in English, and a list of members holding ERC grants.</li>
+<li><a href="/carrerainvestigadora/">Research careers</a>: a video course, from the PhD to leading a group (in Spanish).</li>
+<li><a href="/mentoraje/">Mentoring</a>: members of the Academy mentor early-career researchers (in Spanish).</li>
+</ul>
+
+<h2>History and affiliations</h2>
+<p>The Academy was created by Royal Decree 80/2019 of 22 February, after an initiative led by the Spanish members of the Global Young Academy. Its founding members took office on 29 May 2019. In April 2024 it became an associate academy of the Instituto de España.</p>
+<p>It belongs to ALLEA, the International Science Council (ISC) and the InterAcademy Partnership (IAP), and works closely with young academies around the world.</p>
+<p><a href="/wp-content/uploads/2021/11/statutes_young_academy_spain_def.pdf">Statutes of the Young Academy of Spain (PDF, English)</a></p>
+
+<h2>Contact</h2>
+<p>Academia Joven de España<br>Ronda de Toledo, 1, Despacho 2B 04<br>28005 Madrid, Spain<br><a href="mailto:info@academiajoven.es">info@academiajoven.es</a></p>
+</article></div>
+{% endblock %}

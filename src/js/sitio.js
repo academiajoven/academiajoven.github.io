@@ -54,3 +54,15 @@ document.querySelectorAll('[data-tandas]').forEach(ul => {
 // Abre el desplegable al que apunta la dirección
 const abrir = () => { const d = location.hash && document.getElementById(decodeURIComponent(location.hash.slice(1))); if (d && d.tagName === 'DETAILS') { d.open = true; d.scrollIntoView(); } };
 addEventListener('hashchange', abrir); abrir();
+
+// Vídeos y contenidos externos: se cargan al pulsar
+document.addEventListener('click', e => {
+  const a = e.target.closest('a.demanda');
+  if (!a || e.ctrlKey || e.metaKey || e.shiftKey) return;
+  e.preventDefault();
+  const f = document.createElement('iframe'), u = new URL(a.dataset.src);
+  if (u.hostname.includes('youtube')) u.searchParams.set('autoplay', '1');
+  f.src = u; f.title = a.querySelector('span:not(.play)').textContent; f.allow = 'autoplay; encrypted-media; picture-in-picture; fullscreen'; f.allowFullscreen = true;
+  f.referrerPolicy = 'strict-origin-when-cross-origin';
+  a.replaceWith(f); f.focus();
+});

@@ -17,8 +17,10 @@ permalink: >-
 
 **_Curso AJdE-CDTI-UAM_**
 
-![Imagen de Ciencia con impacto: doctorado más allá de la academia, emprendimiento e innovación](/wp-content/uploads/2026/10/Curdo-DI-banners-700x350.jpg)
+![Cartel del curso Ciencia con impacto: doctorado más allá de la academia, emprendimiento e innovación](/wp-content/uploads/2026/10/Curdo-DI-banners-700x350.jpg)
 
 EVENTO EN PROCESO DE ORGANIZACIÓN 
 
 #### Inscripción no abierta
+
+Es un curso de la Academia Joven de España, el CDTI y la Universidad Autónoma de Madrid.

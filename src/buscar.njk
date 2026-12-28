@@ -4,4 +4,4 @@ title: Buscar
 ---
 {% extends "base.njk" %}
 {% block cuerpo %}<div class="ancho"><h1>Buscar</h1><link rel="stylesheet" href="/pagefind/pagefind-ui.css"><div id="buscador"></div>
-<script src="/pagefind/pagefind-ui.js"></script><script>new PagefindUI({element:'#buscador',showImages:false,autofocus:true,translations:{placeholder:'Buscar en la web'}});document.querySelector('#buscador input')?.setAttribute('aria-label','Buscar en la web')</script></div>{% endblock %}
+<script src="/pagefind/pagefind-ui.js"></script><script>new PagefindUI({element:'#buscador',showImages:false,showSubResults:false,openFilters:['Tipo'],excerptLength:22,autofocus:true,translations:{placeholder:'Buscar en la web'}});document.querySelector('#buscador input')?.setAttribute('aria-label','Buscar en la web')</script></div>{% endblock %}

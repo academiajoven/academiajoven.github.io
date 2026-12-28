@@ -26,4 +26,8 @@ Campos opcionales: `corto` es el titular breve que se ve en las tarjetas (el com
 
 La convocatoria abierta se edita en `src/_data/intros.json` y en `src/index.njk`.
 
+Estadísticas sin cookies: crea una cuenta en goatcounter.com y escribe tu código en `goatcounter`, dentro de `src/_data/sitio.json`. Mientras esté vacío no se mide nada.
+
+La página en inglés es `src/en.njk`.
+
 Para verla en tu ordenador: `npm install` y `npm start`.

@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="es">
+<html lang="{{ lang or "es" }}">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -16,7 +16,8 @@
 <meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#13233f">
 {% if page.url == "/" %}<script type="application/ld+json">{"@context":"https://schema.org","@type":"Organization","name":"Academia Joven de España","alternateName":["AJdE","Young Academy of Spain"],"url":"https://academiajoven.es/","logo":"https://academiajoven.es/marca/emblema.png","email":"info@academiajoven.es","sameAs":["https://twitter.com/academia_joven","https://www.youtube.com/c/AcademiaJoven"]}</script>{% endif %}
-<link rel="icon" href="/marca/emblema.png">
+{% if page.url == "/" or page.url == "/en/" %}<link rel="alternate" hreflang="es" href="{{ sitio.url }}/"><link rel="alternate" hreflang="en" href="{{ sitio.url }}/en/">
+{% endif %}<link rel="icon" href="/marca/emblema.png">
 <link rel="stylesheet" href="/css/estilo.css">
 </head>
 <body>
@@ -26,7 +27,7 @@
     <a class="logo" href="/"><img src="/marca/emblema.png" alt="" height="84"><span>Academia<br>Joven<br>de España</span></a>
     <button class="hamburguesa" aria-expanded="false" aria-controls="menu">Menú</button>
     <nav id="menu" aria-label="Principal">
-      <ul class="utiles"><li><a href="/buscar/">Buscar</a></li><li><a href="/colabora/">Colabora</a></li><li><a href="/contacto/">Contacto</a></li></ul>
+      <ul class="utiles"><li><a href="/buscar/">Buscar</a></li><li><a href="/colabora/">Colabora</a></li><li><a href="/contacto/">Contacto</a></li><li>{% if lang == "en" %}<a href="/" lang="es" hreflang="es">Español</a>{% else %}<a href="/en/" lang="en" hreflang="en">English</a>{% endif %}</li></ul>
       <ul class="principal">{% for m in menu %}
         <li>{% if m.h %}<button aria-expanded="false">{{ m.t }}</button><ul>{% for h in m.h %}<li><a href="{{ h[1] }}"{% if h[1] == page.url %} aria-current="page"{% endif %}>{{ h[0] }}</a></li>{% endfor %}</ul>{% else %}<a href="{{ m.u }}"{% if m.u == page.url %} aria-current="page"{% endif %}>{{ m.t }}</a>{% endif %}</li>{% endfor %}
       </ul>
@@ -48,5 +49,6 @@
   <p class="ancho legal">© {{ sitio.nombre }} · <a href="/wp-content/uploads/2022/05/AVISO-LEGAL.pdf">Aviso legal</a> · <a href="/politica-de-privacidad/">Privacidad</a> · <a href="/politica-de-cookies/">Cookies</a> · <a href="/archivo/">Archivo</a></p>
 </footer>
 <script src="/js/sitio.js" defer></script>
+{% if sitio.goatcounter %}<script data-goatcounter="https://{{ sitio.goatcounter }}.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>{% endif %}
 </body>
 </html>

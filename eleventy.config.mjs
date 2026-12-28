@@ -83,6 +83,16 @@ export default function (cfg) {
       return a + c + z;
     });
   });
+  // Los vídeos y otros contenidos externos no cargan nada hasta que se pulsa en ellos
+  cfg.addTransform('bajo-demanda', function (html) {
+    if (!(this.page.outputPath || '').endsWith('.html')) return html;
+    return html.replace(/<iframe[^>]*\bsrc="([^"]+)"[^>]*><\/iframe>/g, (m, src) => {
+      const t = (m.match(/title="([^"]*)"/) || [])[1] || '', yt = src.match(/youtube-nocookie\.com\/embed\/([\w-]+)/);
+      const sitio = yt ? 'YouTube' : new URL(src).hostname.replace(/^www\./, '');
+      const en = yt ? `https://www.youtube.com/watch?v=${yt[1]}` : src;
+      return `<a class="demanda" href="${en}" data-src="${src}"><span class="play" aria-hidden="true"></span><span>${!t || t === 'Contenido incrustado' ? (yt ? 'Ver vídeo' : 'Ver contenido') : t}</span><small>${yt ? 'Vídeo' : 'Contenido'} de ${sitio}. Se conecta al pulsar</small></a>`;
+    });
+  });
   // Páginas compuestas: <!--lista cats="..." estilo="..." orden="..."--> y <!--entrada ID-->
   cfg.addFilter('partes', html => html.split(/(<!--(?:lista|entrada) [^>]*-->)/).map(h => {
     let m = h.match(/^<!--entrada (\d+)-->$/); if (m) return { entrada: m[1] };
@@ -95,6 +105,18 @@ export default function (cfg) {
     const base = u => u.split('/').pop().replace(/\.\w+$/, '').replace(/-\d+x\d+$|-\d$|-scaled$/g, '').toLowerCase();
     const i = e.data.imagen, ya = !i || [...e.rawInput.matchAll(/\]\((\/wp-content[^)]+)\)/g)].some(m => base(m[1]) === base(i));
     return (ya ? '' : `<img src="${i}" alt="" loading="lazy">`) + md.render(e.rawInput);
+  });
+  cfg.addFilter('tipoBusqueda', (cs, evento) => {
+    const c = cs || [], hay = r => c.some(x => r.test(x));
+    if (hay(/^(academicos-|junta-de|administracion)/)) return 'Personas';
+    if (hay(/^yo-academica$/)) return 'Yo Académica';
+    if (evento || hay(/^(eventos-|proximos|tomas-de)/)) return 'Eventos';
+    if (hay(/^convocatorias$/)) return 'Convocatorias';
+    if (hay(TIPOS.premios)) return 'Premios';
+    if (hay(TIPOS.representacion)) return 'Representación';
+    if (hay(TIPOS.divulgacion)) return 'Divulgación';
+    if (hay(TIPOS.medios)) return 'En los medios';
+    return 'Páginas';
   });
   cfg.addFilter('seccionDe', (cs, url, archivo, evento) => {
     const c = cs || [], hay = r => c.some(x => r.test(x));

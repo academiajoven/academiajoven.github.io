@@ -4,7 +4,7 @@
 {% set persona = (categorias | es("academicos-")) or (categorias | es("junta-de-gobierno")) or (categorias | es("administracion")) %}
 {% set seccionUrl = categorias | seccionDe(page.url, archivo, evento) %}
 <div class="ancho interior{% if not (menu | seccion(seccionUrl)) %} sin-lateral{% endif %}">
-<article class="texto{% if persona %} ficha{% endif %}" data-pagefind-body>
+<article class="texto{% if persona %} ficha{% endif %}" data-pagefind-body data-pagefind-filter="Tipo:{{ categorias | tipoBusqueda(evento) }}">
   {% include "migas.njk" %}
   <h1>{{ title }}</h1>
   {% if archivo %}<p class="aviso">Esta página es de archivo y puede estar desfasada. <a href="/archivo/">Ver el archivo</a></p>{% endif %}
