@@ -4,8 +4,8 @@ import fs from 'node:fs';
 import { feature } from 'topojson-client';
 import { geoConicConformal, geoNaturalEarth1, geoPath } from 'd3-geo';
 const lee = f => JSON.parse(fs.readFileSync(`${process.env.GEO || 'node_modules'}/${f}`));
-// Alcalá va algo desplazada para que no la tape el círculo de Madrid
-const C = { 'Alcalá de Henares': [-2.95, 40.93], Barcelona: [2.17, 41.39], Madrid: [-3.70, 40.42], Murcia: [-1.13, 37.99], Zaragoza: [-0.88, 41.65], 'Santiago de Compostela': [-8.54, 42.78], Granada: [-3.60, 37.18], Tarragona: [1.15, 41.05], Valencia: [-0.38, 39.47], 'San Sebastián': [-1.98, 43.32], Salamanca: [-5.66, 40.97], Pamplona: [-1.64, 42.76], Sevilla: [-5.99, 37.39], 'A Coruña': [-8.30, 43.36], León: [-5.57, 42.60], 'Ciudad Real': [-3.93, 38.99], Alicante: [-0.48, 38.35], Mallorca: [2.85, 39.66] };
+// España va por provincias. La ciudad de cada ficha se asigna a su provincia en src/_data/provincias.json
+const C = { 'A Coruña': [-8.42, 43.12], León: [-5.57, 42.60], Gipuzkoa: [-2.1, 43.2], Navarra: [-1.64, 42.70], Zaragoza: [-0.88, 41.65], Barcelona: [2.17, 41.39], Tarragona: [1.15, 41.05], Salamanca: [-5.66, 40.97], Madrid: [-3.70, 40.42], 'Ciudad Real': [-3.93, 38.99], Valencia: [-0.38, 39.47], Alicante: [-0.48, 38.35], Murcia: [-1.13, 37.99], Baleares: [2.95, 39.62], Sevilla: [-5.99, 37.39], Granada: [-3.60, 37.18] };
 const X = { París: [2.35, 48.86, 'Francia'], Grenoble: [5.72, 45.19, 'Francia'], Londres: [0.0, 51.45, 'Reino Unido'], Oxford: [-1.45, 51.85, 'Reino Unido'], Potsdam: [13.06, 52.40, 'Alemania'], Heidelberg: [8.69, 49.41, 'Alemania'], Múnich: [11.58, 48.14, 'Alemania'] };
 // Lejos: van en el mapa del mundo. Las dos de Estados Unidos, algo separadas para que no se pisen
 const L = { Filadelfia: [-73, 36.5, 'Estados Unidos'], 'Ann Arbor': [-92, 48, 'Estados Unidos'], Melbourne: [144.96, -37.81, 'Australia'] };
@@ -27,5 +27,5 @@ const arco = ({ x, y }) => { const [a, b] = origen; return `M${a.toFixed(1)} ${b
 const red = o => { const q = Object.values(o), d = (a, b) => Math.hypot(a.x - b.x, a.y - b.y), en = [q[0]], r = []; while (en.length < q.length) { let m; for (const a of en) for (const b of q) if (!en.includes(b) && (!m || d(a, b) < m[2])) m = [a, b, d(a, b)]; en.push(m[1]); r.push([m[0].x, m[0].y, m[1].x, m[1].y]); } return r; };
 const ciudades = pon(pe, C), europeas = pon(pw, X), lejanas = pon(pm, L), fuera = { ...europeas, ...Object.fromEntries(Object.entries(lejanas).map(([k, v]) => [k, { ...v, lejos: true }])) };
 const redEspana = red(ciudades), redFuera = red(europeas), arcos = Object.values(lejanas).map(arco);
-ciudades['La Laguna'] = pon(pc, { a: [-16.32, 28.48] }).a;
+ciudades.Tenerife = pon(pc, { a: [-16.32, 28.48] }).a;
 fs.writeFileSync('src/_data/mapa.json', JSON.stringify({ espana: reg.features.map(f => corta(ge(f))).filter(Boolean), canarias: can.features.map(f => corta(gc(f))).filter(Boolean), europa: paises.features.map(f => gw(f)).filter(Boolean).map(corta), redEspana, redFuera, mundo: mundo.features.map(f => gm(f)).filter(Boolean).map(corta), arcos, origen: origen.map(n => +n.toFixed(1)), ciudades, fuera }));

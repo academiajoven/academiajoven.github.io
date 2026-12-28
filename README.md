@@ -34,6 +34,6 @@ Para verla en tu ordenador: `npm install` y `npm start`.
 
 ## Datos que alimentan varias páginas
 
-En la ficha de cada académico, de número o correspondiente: `centro`, `ciudad`, `temas` (separados por punto y coma), `campos` y, si lo tiene, `premio_nacional: true`. Las temáticas están en `src/_data/campos.json`. De ahí salen Expertos para medios, el Mapa y las cifras de la portada. Si aparece una ciudad nueva hay que añadirla en `scripts/mapa.mjs` y volver a generarlo.
+En la ficha de cada académico, de número o correspondiente: `centro`, `ciudad`, `temas` (separados por punto y coma), `campos` y, si lo tiene, `premio_nacional: true`. Las temáticas están en `src/_data/campos.json`. De ahí salen Expertos para medios, el Mapa y las cifras de la portada. En el mapa, España va por provincias: si la ciudad no se llama igual que su provincia, se añade en `src/_data/provincias.json`. Si aparece una provincia o ciudad extranjera nueva, se añade en `scripts/mapa.mjs` y se vuelve a generar.
 
 Las tomas de posesión se agrupan con la línea «Fecha de toma de posesión» de cada ficha. Los datos ERC se cuentan en la lista de `src/paginas/erc.md`. Las jornadas anuales están en `src/_data/jornadas.json`, los patrocinadores en `src/_data/patrocinadores.json` y las redes sociales en `src/_data/redes.json`.

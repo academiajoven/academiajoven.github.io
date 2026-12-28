@@ -1,8 +1,8 @@
 ---
 centro: 'Centro de Neurociencias Cajal, CSIC'
 ciudad: 'Alcalá de Henares'
-temas: 'neuroimagen; actividad cerebral; epilepsia; alzhéimer'
-campos: 'cerebro salud'
+temas: 'neuroimagen; actividad cerebral; ingeniería biomédica; inteligencia artificial; epilepsia; alzhéimer'
+campos: 'cerebro salud ingenieria ia'
 area: fisicas
 title: Guiomar Niso
 date: 2022-07-13T15:34:53.000Z
