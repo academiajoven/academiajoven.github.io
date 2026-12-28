@@ -1,6 +1,6 @@
 ---
 centro: 'Centro de Neurociencias Cajal, CSIC'
-ciudad: 'Alcalá de Henares'
+ciudad: 'Madrid'
 temas: 'neuroimagen; actividad cerebral; ingeniería biomédica; inteligencia artificial; epilepsia; alzhéimer'
 campos: 'cerebro salud ingenieria ia'
 area: fisicas
