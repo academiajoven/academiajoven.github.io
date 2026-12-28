@@ -14,11 +14,13 @@ export default function (cfg) {
     });
   });
   cfg.addFilter('fecha', d => new Intl.DateTimeFormat('es-ES', { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' }).format(new Date(d)));
+  const SIN_FECHA = ['academicos', 'junta-de-gobierno', 'administracion', 'yo-academica', 'grupos-trabajo', 'programas', 'proximos'];
+  cfg.addFilter('conFecha', cs => !(cs || []).some(c => SIN_FECHA.some(s => c.startsWith(s))));
   cfg.addFilter('iso', d => new Date(d).toISOString().slice(0, 10));
   cfg.addFilter('destino', e => e.data.enlace || e.url);
   cfg.addFilter('grupos', (entradas, l) => l.grupos.flatMap(g => {
     const x = entradas.filter(e => (e.data.categorias || []).some(c => g.cats.includes(c)));
-    x.sort(l.orden === 'nombre' ? (a, b) => a.data.title.localeCompare(b.data.title, 'es') : (a, b) => b.date - a.date);
+    x.sort(l.orden === 'nombre' ? (a, b) => a.data.title.localeCompare(b.data.title, 'es') : l.orden === 'fecha_asc' ? (a, b) => a.date - b.date : (a, b) => b.date - a.date);
     if (!l.porAnio) return [{ titulo: g.titulo, entradas: x }];
     const m = new Map(); x.forEach(e => { const y = e.date.getUTCFullYear(); m.set(y, [...(m.get(y) || []), e]); });
     return [...m].map(([titulo, entradas]) => ({ titulo, entradas }));

@@ -21,54 +21,54 @@ La Academia Joven de España es una organización que busca promover la ciencia 
 
 ![](/wp-content/uploads/2025/03/Diapositiva1.jpg)
 
-[](https://www.uc3m.es/inicio)
+
 
 ![](/wp-content/uploads/2025/03/Diapositiva3.jpg)
 
-[](https://i3a.unizar.es/es)
+
 
 ![](/wp-content/uploads/2026/06/logo-xunta-web.jpg)
 
-[](http://gain.xunta.gal/artigos/380/programa+oportunius)
+
 
 ## Patrocinadores Plata
 
 ![](/wp-content/uploads/2025/03/Diapositiva5.jpg)
 
-[](https://www.unizar.es/)
+
 
 ![](/wp-content/uploads/2025/03/Diapositiva6.jpg)
 
-[](https://www.nebrija.com/)
+
 
 ![](/wp-content/uploads/2025/08/Diapositiva1.jpg)
 
-[](https://www.iata.csic.es/es)
+
 
 ## Patrocinadores Bronce
 
 ![](/wp-content/uploads/2026/06/Diapositiva2-1.jpg)
 
-[](https://i3a.unizar.es/es/catedras-unizar-i3a/catedra-enia-en-inteligencia-artificial-y-sostenibilidad)
+
 
 ![](/wp-content/uploads/2026/06/Diapositiva1.jpg)
 
-[](https://www.bsh-group.com/es/es/innovacion/catedrabsh-uz/)
+
 
 ![](/wp-content/uploads/2026/01/logo-araid.png)
 
-[](https://www.araid.es/)
+
 
 ![](/wp-content/uploads/2025/05/Diapositiva1.jpg)
 
-[](https://catedrasamcananotec.unizar.es/)
+
 
 ![](/wp-content/uploads/2025/08/Diapositiva3.jpg)
 
-[](https://webific.ific.uv.es/web/)
+
 
 ![](/wp-content/uploads/2025/08/Diapositiva2.jpg)
 
-[](https://www.icmol.es/)
+
 
 Puedes contactar con la Academia Joven de España en el correo: **info@academiajoven.es**

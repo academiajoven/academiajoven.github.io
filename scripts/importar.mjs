@@ -113,7 +113,7 @@ async function cuerpoPublico(ruta) { // HTML ya maquetado, para lo hecho con el 
   const $ = cheerio.load(await r.text());
   const z = $('.post-content .content-inner').first().length ? $('.post-content .content-inner').first()
     : $('.main-content > .row').last().length ? $('.main-content').first() : $('main').first();
-  z.find('h1').first().remove();
+  const h1 = z.find('h1').first(); if (!h1.find('a').length) h1.remove();
   return z.html() || '';
 }
 async function escribir(rel, datos, cuerpo) {

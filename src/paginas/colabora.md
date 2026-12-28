@@ -3,4 +3,6 @@ title: Colabora
 permalink: /colabora/
 ---
 
-# [Nuestras colaboraciones](/colabora-con-la-ajde/nuestras-colaboraciones/)
+## [Colabora con la AJdE](/colabora-con-la-ajde/)
+
+## [Nuestras colaboraciones](/colabora-con-la-ajde/nuestras-colaboraciones/)
