@@ -10,14 +10,20 @@ eleventyComputed:
 {% extends "base.njk" %}
 {% from "tarjeta.njk" import tarjeta %}
 {% block cuerpo %}
-<div class="ancho">
+{% set seccionUrl = l.seccion or l.url %}
+<div class="ancho interior">
+<div>
   <h1>{{ l.titulo }}</h1>
   {% if intros[l.url] %}<div class="texto intro">{{ intros[l.url] | markdown | safe }}</div>{% endif %}
   {% set gs = collections.entradas | grupos(l) %}
-  {% if gs.length > 1 %}<nav class="anios" aria-label="Años">{% for g in gs %}<a href="#g{{ g.titulo }}">{{ g.titulo }}</a>{% endfor %}</nav>{% endif %}
+  {% if l.porAnio or l.anio %}<nav class="anios" aria-label="Noticias por año"><a href="/noticias/"{% if l.porAnio %} aria-current="page"{% endif %}>Últimas</a>{% for y in collections.entradas | anios %}<a href="/noticias/{{ y }}/"{% if l.anio == y %} aria-current="page"{% endif %}>{{ y }}</a>{% endfor %}</nav>
+  {% elif gs.length > 1 %}<nav class="anios" aria-label="Años">{% for g in gs %}<a href="#g{{ g.titulo }}">{{ g.titulo }}</a>{% endfor %}</nav>{% endif %}
+  {% if l.estilo == "personas" and gs.length and gs[0].entradas.length > 12 %}<label class="filtro">Buscar por nombre <input type="search" id="filtro"></label><p id="sin-resultados" hidden>No hay nadie con ese nombre en esta lista.</p>{% endif %}
   {% for g in gs %}
     {% if g.titulo and gs.length > 1 %}<h2 id="g{{ g.titulo }}">{{ g.titulo }}</h2>{% endif %}
-    <ul class="rejilla {{ l.estilo }}">{% for e in g.entradas %}{{ tarjeta(e, l.estilo) }}{% endfor %}</ul>
-  {% else %}<p>No hay publicaciones en este apartado.</p>{% endfor %}
+    <ul class="rejilla {{ l.estilo }}{% if l.url == '/actividades/proximos-eventos/' or l.url == '/actividades/eventos-pasados/' %} carteles{% endif %}">{% for e in g.entradas %}{{ tarjeta(e, l.estilo) }}{% endfor %}</ul>
+  {% else %}<p>Ahora mismo no hay nada publicado en este apartado.</p>{% endfor %}
+</div>
+{% include "lateral.njk" %}
 </div>
 {% endblock %}

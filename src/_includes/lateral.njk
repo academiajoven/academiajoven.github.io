@@ -1,0 +1,1 @@
+{% set sec = menu | seccion(seccionUrl) %}{% if sec %}<nav class="lateral" aria-label="{{ sec.t }}"><b>{{ sec.t }}</b><ul>{% for h in sec.h %}<li><a href="{{ h[1] }}"{% if h[1] == seccionUrl %} aria-current="page"{% endif %}>{{ h[0] }}</a></li>{% endfor %}</ul></nav>{% endif %}

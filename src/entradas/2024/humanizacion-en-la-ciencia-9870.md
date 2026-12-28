@@ -1,5 +1,5 @@
 ---
-title: HUMANIZACIÓN EN LA CIENCIA
+title: Humanización en la ciencia
 date: 2024-01-08T10:54:50.000Z
 categorias:
   - grupos-trabajo

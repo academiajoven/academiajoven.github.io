@@ -1,5 +1,5 @@
 ---
-title: COLECTIVOS VULNERABLES EN LA CIENCIA
+title: Colectivos vulnerables en la ciencia
 date: 2024-01-08T10:44:09.000Z
 categorias:
   - grupos-trabajo

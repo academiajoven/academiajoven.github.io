@@ -1,9 +1,15 @@
 {% extends "base.njk" %}
 {% block cuerpo %}
-<article class="ancho texto" data-pagefind-body>
+{% set persona = (categorias | es("academicos-")) or (categorias | es("junta-de-gobierno")) or (categorias | es("administracion")) %}
+{% set seccionUrl = page.url %}
+{% if categorias | es("academicos-academicos") %}{% set seccionUrl = "/academicos/" %}{% elif categorias | es("academicos-correspondientes") %}{% set seccionUrl = "/academicos-correspondientes/" %}{% elif categorias | es("academicos-honor") %}{% set seccionUrl = "/academicos-de-honor/" %}{% elif categorias | es("junta-de-gobierno") %}{% set seccionUrl = "/junta-de-gobierno/" %}{% elif categorias | es("grupos-trabajo") %}{% set seccionUrl = "/grupos-trabajo/" %}{% elif categorias | es("yo-academica") %}{% set seccionUrl = "/actividades/yo-academica/" %}{% elif evento %}{% set seccionUrl = "/actividades/proximos-eventos/" %}{% elif categorias | es("eventos-") %}{% set seccionUrl = "/actividades/eventos-pasados/" %}{% elif categorias | es("tomas-de") %}{% set seccionUrl = "/tomas-de-posesion/" %}{% endif %}
+<div class="ancho interior{% if not (menu | seccion(seccionUrl)) %} sin-lateral{% endif %}">
+<article class="texto{% if persona %} ficha{% endif %}" data-pagefind-body>
   <h1>{{ title }}</h1>
-  {% if categorias and (categorias | conFecha) %}<p class="fecha"><time datetime="{{ page.date | iso }}">{{ page.date | fecha }}</time></p>{% endif %}
-  {% if categorias and imagen and not (content and imagen in content) and "<img" not in content %}<img class="destacada" src="{{ imagen }}" alt="{{ alt }}">{% endif %}
-  {{ content | safe }}
+  {% if evento %}<p class="cuando"><time datetime="{{ evento }}">{{ evento | dia }} de {{ evento | mes }}</time>{{ lugar }}</p>{% elif categorias and (categorias | conFecha) %}<p class="fecha"><time datetime="{{ page.date | iso }}">{{ page.date | fecha }}</time></p>{% endif %}
+  {% if categorias and imagen and "<img" not in content %}<img class="destacada" src="{{ imagen }}" alt="{{ alt or title }}">{% endif %}
+  {% if acordeon %}{{ content | acordeon | safe }}{% else %}{{ content | safe }}{% endif %}
 </article>
+{% include "lateral.njk" %}
+</div>
 {% endblock %}

@@ -24,13 +24,30 @@ export default function (cfg) {
   cfg.addFilter('conFecha', cs => !(cs || []).some(c => SIN_FECHA.some(s => c.startsWith(s))));
   cfg.addFilter('iso', d => new Date(d).toISOString().slice(0, 10));
   cfg.addFilter('destino', e => e.data.enlace || e.url);
-  cfg.addFilter('grupos', (entradas, l) => l.grupos.flatMap(g => {
-    const x = entradas.filter(e => (e.data.categorias || []).some(c => g.cats.includes(c)));
-    x.sort(l.orden === 'nombre' ? (a, b) => a.data.title.localeCompare(b.data.title, 'es') : l.orden === 'fecha_asc' ? (a, b) => a.date - b.date : (a, b) => b.date - a.date);
-    if (!l.porAnio) return [{ titulo: g.titulo, entradas: x }];
-    const m = new Map(); x.forEach(e => { const y = e.date.getUTCFullYear(); m.set(y, [...(m.get(y) || []), e]); });
-    return [...m].map(([titulo, entradas]) => ({ titulo, entradas }));
-  }).filter(g => g.entradas.length));
+  const hoy = new Date().toISOString().slice(0, 10), LIMITE = 24;
+  const cats = e => e.data.categorias || [];
+  const vencido = e => e.data.evento && e.data.evento < hoy;
+  const porAnio = x => { const m = new Map(); x.forEach(e => { const y = e.date.getUTCFullYear(); m.set(y, [...(m.get(y) || []), e]); }); return m; };
+  cfg.addFilter('grupos', (entradas, l) => {
+    if (l.agenda) { // próximos: solo los que no han pasado, por orden de celebración
+      const x = entradas.filter(e => cats(e).includes('proximos') && !vencido(e)).sort((a, b) => (a.data.evento || '9').localeCompare(b.data.evento || '9'));
+      return x.length ? [{ entradas: x }] : [];
+    }
+    return l.grupos.flatMap(g => {
+      let x = entradas.filter(e => cats(e).some(c => g.cats.includes(c)) || (vencido(e) && g.cats.includes('eventos-' + e.data.evento.slice(0, 4))));
+      x.sort(l.orden === 'nombre' ? (a, b) => a.data.title.localeCompare(b.data.title, 'es') : l.orden === 'fecha_asc' ? (a, b) => a.date - b.date : (a, b) => b.date - a.date);
+      if (l.anio) x = porAnio(x).get(l.anio) || [];
+      else if (l.porAnio) x = x.slice(0, LIMITE);
+      return [{ titulo: g.titulo, entradas: x }];
+    }).filter(g => g.entradas.length);
+  });
+  cfg.addFilter('anios', es => [...porAnio(es.filter(e => cats(e).includes('noticias'))).keys()].sort((a, b) => b - a));
+  cfg.addFilter('seccion', (menu, url) => menu.find(m => m.h && m.h.some(h => h[1] === url)));
+  cfg.addFilter('es', (cs, c) => (cs || []).some(x => x.startsWith(c)));
+  cfg.addFilter('acordeon', html => html.replace(/<h2>([\s\S]*?)<\/h2>([\s\S]*?)(?=<h2>|$)/g, (_, t, c) => {
+    const n = (c.match(/<iframe/g) || []).length;
+    return `<details class="tema"><summary>${t}${n ? `<small>${n} ${n === 1 ? 'vídeo' : 'vídeos'}</small>` : ''}</summary><div class="videos">${c}</div></details>`;
+  }));
   cfg.addCollection('entradas', c => c.getFilteredByGlob('src/entradas/**/*.md'));
   cfg.addCollection('ultimas', c => c.getFilteredByGlob('src/entradas/**/*.md').filter(e => (e.data.categorias || []).includes('noticias')).sort((a, b) => b.date - a.date).slice(0, 6));
   return { dir: { input: 'src', output: '_site' }, markdownTemplateEngine: false, htmlTemplateEngine: 'njk' };

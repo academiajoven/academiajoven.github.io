@@ -19,3 +19,14 @@ if (lista) {
     n.querySelector('title').textContent = nombre; n.querySelector('image').setAttribute('href', foto);
   });
 }
+
+const filtro = document.getElementById('filtro');
+if (filtro) {
+  const plano = s => s.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase();
+  const fichas = [...document.querySelectorAll('.rejilla li')];
+  filtro.addEventListener('input', () => {
+    const q = plano(filtro.value.trim());
+    fichas.forEach(f => { f.hidden = !plano(f.dataset.nombre).includes(q); });
+    document.getElementById('sin-resultados').hidden = fichas.some(f => !f.hidden);
+  });
+}

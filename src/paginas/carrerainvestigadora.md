@@ -1,5 +1,6 @@
 ---
 title: Carrera Investigadora
+acordeon: true
 permalink: /carrerainvestigadora/
 ---
 

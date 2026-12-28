@@ -1,5 +1,5 @@
 ---
-title: COMUNICACIÓN Y CIENCIA
+title: Comunicación y ciencia
 date: 2024-01-08T10:47:42.000Z
 categorias:
   - grupos-trabajo

@@ -1,5 +1,5 @@
 ---
-title: 'ESTUDIANTES DE PRIMARIA, SECUNDARIA Y UNIVERSIDAD'
+title: 'Estudiantes de primaria, secundaria y universidad'
 date: 2024-01-08T10:50:51.000Z
 categorias:
   - grupos-trabajo

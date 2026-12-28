@@ -1,5 +1,5 @@
 ---
-title: MENTORAZGO
+title: Mentorazgo
 date: 2024-01-08T10:59:47.000Z
 categorias:
   - grupos-trabajo

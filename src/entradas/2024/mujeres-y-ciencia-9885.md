@@ -1,5 +1,5 @@
 ---
-title: MUJERES Y CIENCIA
+title: Mujeres y ciencia
 date: 2024-01-08T11:08:13.000Z
 categorias:
   - grupos-trabajo

@@ -1,5 +1,5 @@
 ---
-title: AYUDA A LA PREPARACIÓN DE PROYECTOS
+title: Ayuda a la preparación de proyectos
 date: 2024-01-08T11:09:36.000Z
 categorias:
   - grupos-trabajo

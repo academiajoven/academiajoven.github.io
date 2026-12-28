@@ -1,5 +1,5 @@
 ---
-title: 'TRANSFERENCIA, EMPRENDIMIENTO E INNOVACCIÓN'
+title: 'Transferencia, emprendimiento e innovación'
 date: 2024-01-08T11:02:08.000Z
 categorias:
   - grupos-trabajo

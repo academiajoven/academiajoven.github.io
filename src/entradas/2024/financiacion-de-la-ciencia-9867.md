@@ -1,5 +1,5 @@
 ---
-title: FINANCIACIÓN DE LA CIENCIA
+title: Financiación de la ciencia
 date: 2024-01-08T10:53:07.000Z
 categorias:
   - grupos-trabajo
