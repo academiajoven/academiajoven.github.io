@@ -1,4 +1,8 @@
 ---
+centro: 'Centro de Biología Molecular Severo Ochoa, CSIC-UAM'
+ciudad: 'Madrid'
+temas: 'linfomas; metabolismo del cáncer; envejecimiento'
+campos: 'cancer salud'
 area: vida
 title: Ana Ortega Molina
 date: 2024-07-11T19:00:00.000Z

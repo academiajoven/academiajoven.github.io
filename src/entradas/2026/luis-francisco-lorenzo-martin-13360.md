@@ -1,4 +1,8 @@
 ---
+centro: 'Centro de Investigación del Cáncer, Universidad de Salamanca'
+ciudad: 'Salamanca'
+temas: 'cáncer; modelos de tumores en laboratorio'
+campos: 'cancer salud'
 area: vida
 title: Luis Francisco Lorenzo Martín
 date: 2026-07-13T16:40:30.000Z

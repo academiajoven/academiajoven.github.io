@@ -18,3 +18,5 @@ El académico correspondiente Javier M. Moguerza asistió, en representación de
 La presencia de la Academia Joven de España en este acto refleja su relación con las instituciones académicas del país y su vínculo con el conjunto de las academias.
 
 ![Imagen de PRESENTACIÓN DE LA 24.ª EDICIÓN DEL DICCIONARIO DE LA LENGUA ESPAÑOLA](/wp-content/uploads/2026/10/Moguerza_RAE.jpeg)
+
+Más información: [el Diccionario en línea](https://dle.rae.es/).

@@ -1,4 +1,8 @@
 ---
+centro: 'Universidad Católica de Murcia'
+ciudad: 'Murcia'
+temas: 'sensores químicos; química analítica'
+campos: 'materiales'
 area: fisicas
 title: María Cuartero
 date: 2022-07-13T15:42:06.000Z

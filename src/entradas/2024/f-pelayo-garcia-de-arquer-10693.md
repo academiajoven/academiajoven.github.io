@@ -1,4 +1,9 @@
 ---
+centro: 'ICFO'
+ciudad: 'Barcelona'
+temas: 'hidrógeno; captura y conversión de CO2; combustibles solares; energía solar'
+campos: 'clima materiales'
+premio_nacional: true
 area: fisicas
 title: F. Pelayo García de Arquer
 date: 2024-07-11T19:00:00.000Z

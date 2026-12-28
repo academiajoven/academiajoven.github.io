@@ -15,7 +15,7 @@
 <meta property="og:image" content="{{ sitio.url }}{{ imagen or "/wp-content/uploads/2024/11/IMG_20221027_165209-scaled.jpg" }}">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#13233f">
-{% if page.url == "/" %}<script type="application/ld+json">{"@context":"https://schema.org","@type":"Organization","name":"Academia Joven de España","alternateName":["AJdE","Young Academy of Spain"],"url":"https://academiajoven.es/","logo":"https://academiajoven.es/marca/emblema.png","email":"info@academiajoven.es","sameAs":["https://twitter.com/academia_joven","https://www.youtube.com/c/AcademiaJoven"]}</script>{% endif %}
+{% if page.url == "/" %}<script type="application/ld+json">{"@context":"https://schema.org","@type":"Organization","name":"Academia Joven de España","alternateName":["AJdE","Young Academy of Spain"],"url":"https://academiajoven.es/","logo":"https://academiajoven.es/marca/emblema.png","email":"info@academiajoven.es","sameAs":[{% for r in redes %}"{{ r.url }}"{% if not loop.last %},{% endif %}{% endfor %}]}</script>{% endif %}
 {% if page.url == "/" or page.url == "/en/" %}<link rel="alternate" hreflang="es" href="{{ sitio.url }}/"><link rel="alternate" hreflang="en" href="{{ sitio.url }}/en/">
 {% endif %}<link rel="icon" href="/marca/emblema.png">
 <link rel="stylesheet" href="{{ '/css/estilo.css' | version }}">
@@ -41,7 +41,7 @@
     <div><a href="https://www.ciencia.gob.es/"><img src="/wp-content/uploads/2024/01/Ministerio.png" alt="Ministerio de Ciencia, Innovación y Universidades" loading="lazy" width="260"></a></div>
     <div>
       <p>{{ sitio.direccion }}<br><a href="mailto:{{ sitio.correo }}">{{ sitio.correo }}</a></p>
-      <p><a href="https://twitter.com/academia_joven">X</a> · <a href="https://www.youtube.com/c/AcademiaJoven">YouTube</a></p>
+      <ul class="redes" aria-label="Redes sociales">{% for r in redes %}<li><a href="{{ r.url }}"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="{{ r.icono }}"/></svg>{{ r.nombre }}</a></li>{% endfor %}</ul>
       <label>Idioma <select id="idioma"><option value="">Español</option><option value="en">English</option><option value="fr">Français</option><option value="de">Deutsch</option><option value="zh-CN">中文</option><option value="ar">العربية</option></select></label>
     </div>
   </div>

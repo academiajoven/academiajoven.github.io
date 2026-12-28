@@ -1,4 +1,8 @@
 ---
+centro: 'Hospital del Mar Research Institute'
+ciudad: 'Barcelona'
+temas: 'cannabis; sistema endocannabinoide; memoria y conducta'
+campos: 'cerebro salud'
 area: vida
 title: Arnau Busquets-García
 date: 2022-07-13T15:31:12.000Z

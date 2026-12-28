@@ -1,4 +1,8 @@
 ---
+centro: 'ICREA'
+ciudad: 'Barcelona'
+temas: 'literatura global; traducción; historia cultural; redes culturales iberoamericanas'
+campos: 'cultura'
 area: sociales
 title: Diana Roig
 date: 2023-07-28T14:00:00.000Z

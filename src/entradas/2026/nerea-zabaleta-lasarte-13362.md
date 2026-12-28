@@ -1,4 +1,8 @@
 ---
+centro: 'Cima Universidad de Navarra'
+ciudad: 'Pamplona'
+temas: 'terapia génica; enfermedades renales; enfermedades hereditarias'
+campos: 'salud'
 area: vida
 title: Nerea Zabaleta Lasarte
 date: 2026-07-13T16:42:14.000Z

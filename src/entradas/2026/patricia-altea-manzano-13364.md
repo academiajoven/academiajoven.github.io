@@ -1,4 +1,9 @@
 ---
+centro: 'Centro Andaluz de Biología Molecular y Medicina Regenerativa (CABIMER)'
+ciudad: 'Sevilla'
+temas: 'cáncer; metástasis; metabolismo'
+campos: 'cancer salud'
+premio_nacional: true
 area: vida
 title: Patricia Altea Manzano
 date: 2026-07-13T16:42:08.000Z

@@ -1,4 +1,8 @@
 ---
+centro: 'Universidad Autónoma de Madrid'
+ciudad: 'Madrid'
+temas: 'vivienda; vejez; longevidad; desigualdad'
+campos: 'sociedad'
 area: sociales
 title: Irene Lebrusán Murillo
 date: 2024-07-11T19:00:00.000Z

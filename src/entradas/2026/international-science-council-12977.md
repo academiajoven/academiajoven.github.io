@@ -20,3 +20,5 @@ El Expresidente de la Academia Joven, Javier García, y la académica de número
 El programa incluyó espacios para la colaboración con organismos afiliador, foros previos para miembros y academias jóvenes, y reuniones regionales enfocadas en América Latina, África y Asia-Pacífico. También hubo sesiones especializadas para investigadores en diferentes etapas de su carrera, promoviendo el intercambio de conocimientos y el networking.
 
 ![Imagen de INTERNATIONAL SCIENCE COUNCIL](/wp-content/uploads/2026/01/Imagen19.jpg)
+
+Más información: [la web del International Science Council](https://council.science/).

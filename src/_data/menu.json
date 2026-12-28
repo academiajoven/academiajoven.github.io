@@ -30,6 +30,14 @@
    [
     "Tomas de posesión",
     "/tomas-de-posesion/"
+   ],
+   [
+    "Expertos para medios",
+    "/expertos/"
+   ],
+   [
+    "Mapa",
+    "/mapa/"
    ]
   ]
  },
@@ -43,6 +51,10 @@
    [
     "Agenda",
     "/agenda/"
+   ],
+   [
+    "Jornadas anuales",
+    "/jornadas/"
    ],
    [
     "Grupos de trabajo",

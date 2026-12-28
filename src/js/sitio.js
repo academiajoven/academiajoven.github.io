@@ -66,3 +66,16 @@ document.addEventListener('click', e => {
   f.referrerPolicy = 'strict-origin-when-cross-origin';
   a.replaceWith(f); f.focus();
 });
+
+// Buscador de expertos
+const experto = document.getElementById('experto');
+if (experto) {
+  const llano = t => t.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase(), campo = document.getElementById('campo'), n = document.getElementById('cuantos-expertos');
+  const li = [...document.querySelectorAll('.expertos>li')].map(e => [e, llano(e.textContent)]);
+  const ver = () => {
+    const q = llano(experto.value).split(/\s+/).filter(Boolean); let k = 0;
+    li.forEach(([e, t]) => { e.hidden = !(q.every(p => t.includes(p)) && (!campo.value || e.dataset.campos.split(' ').includes(campo.value))); if (!e.hidden) k++; });
+    n.textContent = k ? `${k} ${k === 1 ? 'persona' : 'personas'}` : 'No hay nadie con ese tema. Prueba con otra palabra o escríbenos.';
+  };
+  experto.addEventListener('input', ver); campo.addEventListener('change', ver);
+}

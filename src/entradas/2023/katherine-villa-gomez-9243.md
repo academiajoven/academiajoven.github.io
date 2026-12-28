@@ -1,4 +1,8 @@
 ---
+centro: 'Instituto Catalán de Investigación Química (ICIQ)'
+ciudad: 'Tarragona'
+temas: 'fotocatálisis; nanomotores; descontaminación ambiental; energía'
+campos: 'clima materiales'
 area: fisicas
 title: Katherine Villa Gómez
 date: 2023-07-28T14:00:00.000Z

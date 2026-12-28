@@ -1,4 +1,8 @@
 ---
+centro: 'Universidad de Zaragoza, I3A'
+ciudad: 'Zaragoza'
+temas: 'electrónica de potencia; eficiencia energética; electrodomésticos; vehículo eléctrico'
+campos: 'clima ingenieria'
 area: fisicas
 title: Óscar Lucía Gil
 date: 2022-07-13T15:45:02.000Z

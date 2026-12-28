@@ -1,0 +1,23 @@
+---
+permalink: /mapa/
+title: Mapa de académicos
+extracto: Ciudades y centros donde trabajan los académicos y académicas de número de la Academia Joven de España.
+---
+{% set cs = collections.entradas | ciudades(mapa) %}
+{% extends "base.njk" %}
+{% block cuerpo %}
+{% set seccionUrl = page.url %}
+<div class="ancho interior">
+<div data-pagefind-body data-pagefind-filter="Tipo:Páginas">
+  {% include "migas.njk" %}
+  <h1>{{ title }}</h1>
+  {% set c = collections.entradas | cifras(mapa) %}
+  <p>Los {{ c.numero }} miembros de número trabajan en {{ c.ciudades }} ciudades de {{ c.paises }} países. Pulsa en una ciudad para ver quién está allí.</p>
+  <svg class="mapa" viewBox="0 0 700 520" role="group" aria-label="Mapa de España con las ciudades donde hay académicos">{% for d in mapa.espana %}<path d="{{ d }}"/>{% endfor %}{% for x in collections.entradas | ciudades(mapa) %}{% if not x.fuera %}{% set r = 11 + x.personas.length * 1.1 %}<a href="#{{ x.ciudad | slug_es }}"><circle cx="{{ x.x }}" cy="{{ x.y }}" r="{{ r }}"/><text class="num" x="{{ x.x }}" y="{{ x.y + 5 }}">{{ x.personas.length }}</text> {% if x.ciudad == "Santiago de Compostela" %}<text x="{{ x.x + r + 5 }}" y="{{ x.y + 5 }}">Santiago</text>{% elif x.ciudad in ["Tarragona", "San Sebastián"] %}<text class="iz" x="{{ x.x - r - 5 }}" y="{{ x.y + 5 }}">{{ x.ciudad }}</text>{% else %}<text x="{{ x.x + r + 5 }}" y="{{ x.y + 5 }}">{{ x.ciudad }}</text>{% endif %}</a>{% endif %}{% endfor %}</svg>
+  <div class="fuera"><svg class="mapa" viewBox="0 0 420 300" role="group" aria-label="Mapa de Europa occidental con las ciudades donde hay académicos">{% for d in mapa.europa %}<path d="{{ d }}"/>{% endfor %}{% for x in collections.entradas | ciudades(mapa) %}{% if x.fuera and x.x > 0 %}<a href="#{{ x.ciudad | slug_es }}"><circle cx="{{ x.x }}" cy="{{ x.y }}" r="10"/><text class="num" x="{{ x.x }}" y="{{ x.y + 4 }}">{{ x.personas.length }}</text> {% if x.ciudad == "Oxford" %}<text class="iz" x="{{ x.x - 14 }}" y="{{ x.y }}">Oxford</text>{% elif x.ciudad == "Potsdam" %}<text class="iz" x="{{ x.x - 14 }}" y="{{ x.y + 4 }}">Potsdam</text>{% else %}<text x="{{ x.x + 14 }}" y="{{ x.y + 5 }}">{{ x.ciudad }}</text>{% endif %}</a>{% endif %}{% endfor %}</svg>
+  <div><h2>Fuera de España</h2><p>{% for x in collections.entradas | ciudades(mapa) %}{% if x.fuera %}<a href="#{{ x.ciudad | slug_es }}">{{ x.ciudad }}</a> ({{ x.pais }}){% if x.personas.length > 1 %}, {{ x.personas.length }} personas{% endif %}<br>{% endif %}{% endfor %}</p></div></div>
+  <dl class="por-ciudad">{% for x in collections.entradas | ciudades(mapa) %}<dt id="{{ x.ciudad | slug_es }}">{{ x.ciudad }}{% if x.fuera %}<small>{{ x.pais }}</small>{% endif %}</dt><dd>{% for e in x.personas %}<p><a href="{{ e | destino }}">{{ e.data.title }}</a><span>{{ e.data.centro }}</span></p>{% endfor %}</dd>{% endfor %}</dl>
+</div>
+{% include "lateral.njk" %}
+</div>
+{% endblock %}

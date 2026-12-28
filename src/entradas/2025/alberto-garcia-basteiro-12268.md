@@ -1,4 +1,8 @@
 ---
+centro: 'ISGlobal'
+ciudad: 'Barcelona'
+temas: 'tuberculosis; vacunas; salud global; VIH; África'
+campos: 'salud'
 area: vida
 title: Alberto García-Basteiro
 date: 2025-07-16T18:30:00.000Z

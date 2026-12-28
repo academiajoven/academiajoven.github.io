@@ -1,4 +1,8 @@
 ---
+centro: 'Instituto de Biología Evolutiva, CSIC-UPF'
+ciudad: 'Barcelona'
+temas: 'evolución de los animales; biodiversidad; genómica'
+campos: 'clima'
 area: vida
 title: Rosa Fernández
 date: 2024-07-11T19:00:00.000Z

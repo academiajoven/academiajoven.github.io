@@ -1,4 +1,8 @@
 ---
+centro: 'Universidad Carlos III de Madrid'
+ciudad: 'Madrid'
+temas: 'Unión Europea; justicia europea; confianza en los tribunales'
+campos: 'sociedad'
 area: sociales
 title: Juan Antonio Mayoral Díaz-Asensio
 date: 2022-07-13T15:39:22.000Z

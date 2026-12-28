@@ -1,0 +1,19 @@
+---
+permalink: /jornadas/
+title: Jornadas anuales
+extracto: Todas las ediciones de la Jornada de la Academia Joven de España, con su programa, sus vídeos y sus patrocinadores.
+---
+{% extends "base.njk" %}
+{% block cuerpo %}
+{% set seccionUrl = page.url %}
+<div class="ancho interior">
+<div data-pagefind-body data-pagefind-filter="Tipo:Páginas">
+  {% include "migas.njk" %}
+  <h1>{{ title }}</h1>
+  <p>Cada otoño la Academia reúne a investigadores, instituciones y estudiantes en torno a un gran tema.</p>
+  <ol class="jornadas">{% for j in jornadas %}{% for e in collections.entradas %}{% if e.url == j.url %}<li><a class="img" href="{{ j.url }}" tabindex="-1" aria-hidden="true"><img src="{{ j.imagen or e.data.imagen }}" alt="" loading="lazy"></a><div><span class="ed">{{ j.n }} Jornada, {{ j.anio }}</span><h2><a href="{{ j.url }}">{{ j.lema }}</a></h2><p>{{ j.fecha }}. {{ j.lugar }}.</p>{% if j.videos %}<p><a href="{{ j.url }}">Ver los {{ j.videos }} vídeos de la jornada</a></p>{% endif %}{% if j.apoyo %}<p class="s">Con el apoyo de {{ j.apoyo }}.</p>{% endif %}</div></li>{% endif %}{% endfor %}{% endfor %}</ol>
+  <p>¿Quieres apoyar la próxima edición? <a href="/colabora/">Consulta las modalidades de patrocinio</a>.</p>
+</div>
+{% include "lateral.njk" %}
+</div>
+{% endblock %}

@@ -1,4 +1,8 @@
 ---
+centro: 'Universidade de Santiago de Compostela'
+ciudad: 'Santiago de Compostela'
+temas: 'evolución humana; prehistoria; antropología biológica'
+campos: 'historia'
 area: sociales
 title: Edgard Camarós
 date: 2023-07-28T14:00:00.000Z

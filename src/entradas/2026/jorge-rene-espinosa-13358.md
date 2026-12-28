@@ -1,4 +1,8 @@
 ---
+centro: 'Universidad Complutense de Madrid'
+ciudad: 'Madrid'
+temas: 'simulación molecular; descubrimiento de fármacos con IA; biofísica'
+campos: 'ia fisica salud'
 area: fisicas
 title: Jorge Reñé Espinosa
 date: 2026-07-13T16:41:00.000Z

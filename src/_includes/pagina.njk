@@ -10,7 +10,8 @@
   {% if archivo %}<p class="aviso">Esta página es de archivo y puede estar desfasada. <a href="/archivo/">Ver el archivo</a></p>{% endif %}
   {% if evento %}<p class="cuando"><time datetime="{{ evento }}">{{ evento | dia }} de {{ evento | mes }}</time>{{ lugar }}</p>{% if inscripcion and (evento | pendiente) %}<p><a class="boton" href="{{ inscripcion }}">Inscribirse</a></p>{% endif %}{% elif categorias and (categorias | conFecha) %}<p class="fecha"><time datetime="{{ page.date | iso }}">{{ page.date | fecha }}</time></p>{% endif %}
   {% if categorias and imagen and "<img" not in content %}<img class="destacada" src="{{ imagen }}" alt="{{ alt or title }}">{% endif %}
-  {% if acordeon %}{{ content | acordeon | safe }}{% else %}{% for p in content | partes %}{% if p.lista %}<ul class="rejilla {{ p.lista.estilo }}">{% for e in collections.entradas | seleccion(p.lista) %}{{ tarjeta(e, p.lista.estilo) }}{% endfor %}</ul>{% elif p.entrada %}{{ collections.entradas | cuerpoDe(p.entrada) | safe }}{% else %}{{ p.html | safe }}{% endif %}{% endfor %}{% endif %}
+  {% if acordeon %}{{ content | acordeon | safe }}{% else %}{% for p in content | resumenErc(collections.entradas) | partes %}{% if p.lista %}<ul class="rejilla {{ p.lista.estilo }}">{% for e in collections.entradas | seleccion(p.lista) %}{{ tarjeta(e, p.lista.estilo) }}{% endfor %}</ul>{% elif p.entrada %}{{ collections.entradas | cuerpoDe(p.entrada) | safe }}{% else %}{{ p.html | safe }}{% endif %}{% endfor %}{% endif %}
+  {% for j in jornadas %}{% if j.url == page.url %}{% if j.apoyo %}<p class="apoyo"><b>Con el apoyo de</b> {{ j.apoyo }}.</p>{% endif %}<nav class="ediciones-nav" aria-label="Otras ediciones"><b>Jornadas anuales</b>{% for k in jornadas %}<a href="{{ k.url }}"{% if k.url == page.url %} aria-current="page"{% endif %}>{{ k.anio }}</a>{% endfor %}<a href="/jornadas/">Ver todas</a></nav>{% endif %}{% endfor %}
 </article>
 {% include "lateral.njk" %}
 </div>

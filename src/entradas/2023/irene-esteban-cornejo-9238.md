@@ -1,4 +1,8 @@
 ---
+centro: 'Universidad de Granada'
+ciudad: 'Granada'
+temas: 'ejercicio físico y cerebro; alzhéimer; cognición'
+campos: 'cerebro salud'
 area: vida
 title: Irene Esteban Cornejo
 date: 2023-07-28T14:00:00.000Z

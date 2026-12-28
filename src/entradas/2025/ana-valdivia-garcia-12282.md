@@ -1,4 +1,8 @@
 ---
+centro: 'Universidad de Oxford'
+ciudad: 'Oxford'
+temas: 'inteligencia artificial; justicia algorítmica; impacto ambiental de la IA; políticas digitales'
+campos: 'ia sociedad'
 area: sociales
 title: Ana Valdivia García
 date: 2025-07-16T18:30:00.000Z

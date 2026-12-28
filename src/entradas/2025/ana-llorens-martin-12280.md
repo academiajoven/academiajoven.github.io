@@ -1,4 +1,8 @@
 ---
+centro: 'Universidad Complutense de Madrid'
+ciudad: 'Madrid'
+temas: 'musicología; análisis musical; Pau Casals; música y datos'
+campos: 'cultura'
 area: sociales
 title: Ana Llorens Martín
 date: 2025-07-16T18:30:00.000Z

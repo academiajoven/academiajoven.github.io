@@ -1,4 +1,8 @@
 ---
+centro: 'Universidad de Heidelberg'
+ciudad: 'Heidelberg'
+temas: 'impresión 3D y 4D; polímeros sostenibles'
+campos: 'materiales'
 area: fisicas
 title: Eva Blasco Pomar
 date: 2026-07-13T16:40:43.000Z

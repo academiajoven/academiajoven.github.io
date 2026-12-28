@@ -1,4 +1,8 @@
 ---
+centro: 'Universidad Autónoma de Madrid y CERN'
+ciudad: 'Madrid'
+temas: 'gravedad cuántica; teoría de cuerdas; cosmología; física de partículas'
+campos: 'fisica'
 area: fisicas
 title: Irene Valenzuela
 date: 2022-07-13T15:36:23.000Z

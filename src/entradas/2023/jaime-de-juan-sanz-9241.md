@@ -1,4 +1,8 @@
 ---
+centro: 'Paris Brain Institute'
+ciudad: 'París'
+temas: 'neuronas y sinapsis; energía del cerebro'
+campos: 'cerebro'
 area: vida
 title: Jaime de Juan Sanz
 date: 2023-07-28T14:00:00.000Z

@@ -22,3 +22,5 @@ Actualmente forman parte de la GYA: Rubén Darío Costa Riquelme, César de la F
 El 5 de junio, Estrella Díaz, acudió a la reunión ENYA 2025 y a la Asamblea General de YASAS en Berna, Suiza. Este año ambos eventos se centraron en la importancia de la diplomacia científica, y en su papel crucial para la colaboración internacional, en cómo la ciencia puede informar para la formulación de políticas y cómo los jóvenes científicos pueden contribuir a resolver problemas mundiales.
 
 ![Imagen de GLOBAL YOUNG ACADEMY](/wp-content/uploads/2026/01/Imagen21.jpg)
+
+Más información: [la web de la Global Young Academy](https://globalyoungacademy.net/).

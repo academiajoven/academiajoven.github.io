@@ -1,4 +1,8 @@
 ---
+centro: 'Instituto Cajal, CSIC'
+ciudad: 'Madrid'
+temas: 'neuroimagen; actividad cerebral; epilepsia; alzhéimer'
+campos: 'cerebro salud'
 area: fisicas
 title: Guiomar Niso
 date: 2022-07-13T15:34:53.000Z

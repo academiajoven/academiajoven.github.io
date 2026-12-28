@@ -63,6 +63,37 @@ export default function (cfg) {
       actos: actos.filter(e => e.data.title.trim().endsWith(anio)).map(e => ({ e, dia: e.data.title.match(/: (\d+ de \w+)/)[1] })).sort((a, b) => parseInt(a.dia) - parseInt(b.dia))
     }));
   });
+  // Personas de número con los datos de su ficha: centro, ciudad, temas y campos
+  const numero = es => es.filter(e => cats(e).includes('academicos-academicos')).sort((a, b) => a.data.title.localeCompare(b.data.title, 'es'));
+  cfg.addFilter('numero', numero);
+  cfg.addFilter('trozos', (t, sep) => (t || '').split(sep).map(x => x.trim()).filter(Boolean));
+  cfg.addFilter('ciudades', (entradas, mapa) => {
+    const m = new Map(); numero(entradas).forEach(e => { if (e.data.ciudad) m.set(e.data.ciudad, [...(m.get(e.data.ciudad) || []), e]); });
+    return [...m].map(([ciudad, personas]) => { const f = mapa.fuera[ciudad], p = f || mapa.ciudades[ciudad]; if (!p) throw new Error(`Falta la ciudad «${ciudad}» en scripts/mapa.mjs`); return { ciudad, personas, fuera: !!f, ...p }; }).sort((a, b) => b.personas.length - a.personas.length || a.ciudad.localeCompare(b.ciudad, 'es'));
+  });
+  // Datos ERC: se cuentan en la lista de src/paginas/erc.md
+  const datosErc = entradas => {
+    const t = fs.readFileSync('src/paginas/erc.md', 'utf8').split('## Académicos con ayudas ERC')[1], mod = { StG: 0, CoG: 0, PoC: 0, SyG: 0 }, area = [], quien = new Set(); let s = '';
+    for (const l of t.split('\n')) {
+      const h = l.match(/^### (.+)/); if (h) { s = h[1].trim(); if (!/Proof|Synergy/.test(s)) area.push([s, 0]); continue; }
+      const x = l.match(/^\d+\.\s+\[[^\]]+\]\(([^)]+)\)(.*)/); if (!x) continue;
+      quien.add(x[1]);
+      if (/Proof/.test(s)) mod.PoC++; else if (/Synergy/.test(s)) mod.SyG++; else { area.at(-1)[1]++; for (const k of ['StG', 'CoG']) if (x[2].split('_')[0].includes(k)) mod[k]++; }
+    }
+    const n = numero(entradas);
+    return { total: quien.size, numero: n.length, numeroErc: n.filter(e => quien.has(e.url)).length, mod, area };
+  };
+  cfg.addFilter('datosErc', datosErc);
+  cfg.addFilter('resumenErc', (html, entradas) => {
+    if (!html || !html.includes('<!--resumen-erc-->')) return html;
+    const d = datosErc(entradas), nom = { 'Life Sciences': 'Ciencias de la vida', 'Social Sciences and Humanities': 'Ciencias sociales y humanidades', 'Physical Sciences and Engineering': 'Ciencias físicas e ingeniería' };
+    const barras = (t, f) => { const mx = Math.max(...f.map(x => x[1])); return `<div><h3>${t}</h3><dl class="barras">${f.map(([a, b]) => `<dt>${a}</dt><dd><i style="width:${Math.round(b / mx * 100)}%"></i><b>${b}</b></dd>`).join('')}</dl></div>`; };
+    return html.replace('<!--resumen-erc-->', `<section class="datos-erc" aria-label="La Academia en datos ERC"><p class="gran"><b>${d.total}</b> académicas y académicos han conseguido una ayuda ERC</p><p class="gran"><b>${d.numeroErc} de ${d.numero}</b> miembros de número tienen o han tenido una</p>${barras('Por modalidad', [['Starting Grant', d.mod.StG], ['Consolidator Grant', d.mod.CoG], ['Proof of Concept', d.mod.PoC], ['Synergy Grant', d.mod.SyG]])}${barras('Por área', d.area.map(([a, b]) => [nom[a] || a, b]).sort((a, b) => b[1] - a[1]))}<p class="nota">Son personas, contadas en la lista de esta página. Quien ha tenido varias modalidades suma en cada una. Por área se cuentan las Starting y Consolidator.</p></section>`);
+  });
+  cfg.addFilter('cifras', (entradas, mapa) => {
+    const n = numero(entradas), c = new Set(n.map(e => e.data.ciudad));
+    return { numero: n.length, erc: datosErc(entradas).numeroErc, premio: n.filter(e => e.data.premio_nacional).length, ciudades: c.size, paises: new Set([...c].map(x => (mapa.fuera[x] || mapa.ciudades[x] || {}).pais)).size };
+  });
   cfg.addFilter('sesiones', entradas => {
     const M = ['enero','febrero','marzo','abril','mayo','junio','julio','agosto','septiembre','octubre','noviembre','diciembre'];
     const f = e => { const x = e.data.title.replace(/\s+/g, ' ').match(/(\d+) de (\w+) de (\d{4})/); return x ? Date.UTC(x[3], M.indexOf(x[2]), x[1]) : 0; };

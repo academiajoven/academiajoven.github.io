@@ -1,4 +1,9 @@
 ---
+centro: 'Universidad Carlos III de Madrid'
+ciudad: 'Madrid'
+temas: 'materiales inteligentes; biomecánica; impactos en el cerebro; robótica blanda'
+campos: 'materiales ingenieria'
+premio_nacional: true
 area: fisicas
 title: Daniel García González
 date: 2023-07-28T14:00:00.000Z

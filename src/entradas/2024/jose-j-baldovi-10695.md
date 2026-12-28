@@ -1,4 +1,8 @@
 ---
+centro: 'Instituto de Ciencia Molecular (ICMol)'
+ciudad: 'Valencia'
+temas: 'materiales magnéticos; espintrónica; computación cuántica'
+campos: 'materiales fisica'
 area: fisicas
 title: José J. Baldoví
 date: 2024-07-11T19:00:00.000Z

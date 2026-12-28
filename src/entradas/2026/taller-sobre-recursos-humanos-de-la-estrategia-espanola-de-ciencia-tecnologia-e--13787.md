@@ -18,3 +18,5 @@ Las académicas de número Rosa M. Fernández (Institut de Biologia Evolutiva, I
 La sesiones, de carácter eminentemente participativo, formaron parte de los trabajos de reflexión que el Ministerio desarrolla con los distintos agentes del ecosistema español de I+D+I para recoger de primera mano sus perspectivas y propuestas. Tras la presentación del contexto de la Estrategia y del bloque temático, las personas asistentes trabajaron en una dinámica conjunta cuyas aportaciones se incorporarán al proceso de elaboración de la nueva estrategia. Con su participación, la Academia Joven de España contribuyó a trasladar la visión del personal investigador joven sobre los retos de la carrera investigadora en España.
 
 ![Imagen de TALLERES SOBRE LA ESTRATEGIA ESPAÑOLA DE CIENCIA, TECNOLOGÍA E INNOVACIÓN](/wp-content/uploads/2026/10/EECTI_2026.jpg)
+
+Más información: [la Estrategia, en la web del Ministerio](https://www.ciencia.gob.es/Estrategias-y-Planes/Estrategias/Estrategia-Espanola-de-Ciencia-Tecnologia-e-Innovacion-2021-2027.html).

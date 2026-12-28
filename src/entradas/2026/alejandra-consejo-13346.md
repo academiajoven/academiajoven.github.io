@@ -1,4 +1,8 @@
 ---
+centro: 'Universidad de Zaragoza, I3A'
+ciudad: 'Zaragoza'
+temas: 'visión; enfermedades del ojo; óptica biomédica; diagnóstico precoz'
+campos: 'salud'
 area: vida
 title: Alejandra Consejo
 date: 2026-07-13T16:37:21.000Z

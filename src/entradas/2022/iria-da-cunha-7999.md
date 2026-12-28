@@ -1,4 +1,8 @@
 ---
+centro: 'UNED'
+ciudad: 'Madrid'
+temas: 'lingüística; terminología; tecnologías del lenguaje'
+campos: 'cultura'
 area: sociales
 title: Iria da Cunha
 date: 2022-07-13T15:37:53.000Z

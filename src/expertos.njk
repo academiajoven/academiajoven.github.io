@@ -1,0 +1,20 @@
+---
+permalink: /expertos/
+title: Expertos para medios
+extracto: Encuentra a un académico o académica que pueda explicar un tema de actualidad científica.
+---
+{% extends "base.njk" %}
+{% block cuerpo %}
+{% set seccionUrl = page.url %}
+<div class="ancho interior">
+<div data-pagefind-body data-pagefind-filter="Tipo:Páginas">
+  {% include "migas.njk" %}
+  <h1>{{ title }}</h1>
+  <p>Busca por tema y encuentra a quien pueda explicarlo. Para concertar una entrevista escribe a <a href="mailto:{{ sitio.correo }}?subject=Consulta%20de%20prensa">{{ sitio.correo }}</a> con el asunto «Consulta de prensa».</p>
+  <div class="filtros"><label class="filtro">Tema, nombre o ciudad <input type="search" id="experto"></label><label class="filtro">Campo <select id="campo"><option value="">Todos</option>{% for c in [["ia","Inteligencia artificial"],["cancer","Cáncer"],["cerebro","Cerebro"],["salud","Salud y medicina"],["clima","Energía, clima y naturaleza"],["alimentos","Alimentación"],["materiales","Materiales y química"],["ingenieria","Ingeniería y espacio"],["fisica","Física"],["historia","Historia y prehistoria"],["cultura","Lengua, arte y música"],["sociedad","Sociedad y política"]] %}<option value="{{ c[0] }}">{{ c[1] }}</option>{% endfor %}</select></label></div>
+  <p id="cuantos-expertos" role="status">{{ (collections.entradas | numero).length }} personas</p>
+  <ul class="expertos">{% for e in collections.entradas | numero %}<li data-campos="{{ e.data.campos }}"><img src="{{ e.data.imagen }}" alt="" loading="lazy"><div><a class="n" href="{{ e | destino }}">{{ e.data.title }}</a><span class="d">{{ e.data.centro }}{% if e.data.ciudad not in e.data.centro %}, {{ e.data.ciudad }}{% endif %}</span><ul class="temas">{% for t in e.data.temas | trozos(";") %}<li>{{ t }}</li>{% endfor %}</ul></div></li>{% endfor %}</ul>
+</div>
+{% include "lateral.njk" %}
+</div>
+{% endblock %}

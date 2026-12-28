@@ -1,4 +1,8 @@
 ---
+centro: 'Instituto Catalán de Nanociencia y Nanotecnología (ICN2)'
+ciudad: 'Barcelona'
+temas: 'interfaces neurales; materiales 2D'
+campos: 'materiales cerebro'
 area: fisicas
 title: Elena del Corro
 date: 2024-07-11T19:00:00.000Z

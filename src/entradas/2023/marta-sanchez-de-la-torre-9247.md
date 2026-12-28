@@ -1,4 +1,8 @@
 ---
+centro: 'Universitat de Barcelona'
+ciudad: 'Barcelona'
+temas: 'prehistoria; Pirineos; movilidad humana en la glaciación'
+campos: 'historia'
 area: sociales
 title: Marta Sánchez de la Torre
 date: 2023-07-28T14:00:00.000Z

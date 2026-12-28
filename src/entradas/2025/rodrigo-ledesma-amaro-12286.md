@@ -1,4 +1,8 @@
 ---
+centro: 'Imperial College London'
+ciudad: 'Londres'
+temas: 'biotecnología; proteínas sostenibles; hongos y microorganismos; alimentos'
+campos: 'alimentos clima'
 area: vida
 title: Rodrigo Ledesma Amaro
 date: 2025-07-16T18:30:00.000Z

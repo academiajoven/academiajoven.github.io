@@ -1,4 +1,8 @@
 ---
+centro: 'Universidad de Michigan'
+ciudad: 'Ann Arbor'
+temas: 'inteligencia artificial; aeronáutica; turbulencia; sostenibilidad'
+campos: 'ia ingenieria'
 area: fisicas
 title: Ricardo Vinuesa Motilva
 date: 2023-07-28T14:00:00.000Z

@@ -1,4 +1,8 @@
 ---
+centro: 'CiQUS, Universidade de Santiago de Compostela'
+ciudad: 'Santiago de Compostela'
+temas: 'baterías orgánicas; polímeros; almacenamiento de energía'
+campos: 'materiales clima'
 area: fisicas
 title: Manuel Souto Salom
 date: 2025-07-16T18:30:00.000Z

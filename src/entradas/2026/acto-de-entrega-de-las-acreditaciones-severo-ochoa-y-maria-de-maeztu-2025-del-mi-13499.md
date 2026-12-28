@@ -21,3 +21,5 @@ El académico de número José Jaime Baldoví y las académicas correspondientes
 La participación de la Academia Joven de España en este acto reafirma su compromiso con el fortalecimiento del sistema científico español y con el reconocimiento de los centros y equipos de investigación que sitúan a España en la vanguardia científica internacional.
 
 ![Imagen de ACTO DE ENTREGA DE LAS ACREDITACIONES «SEVERO OCHOA» Y «MARÍA DE MAEZTU» 2025 DEL MICIU](/wp-content/uploads/2026/08/Baldovi_Laura_Emma_Entrega-de-acreditacion-Maetszu_1.jpeg)
+
+Más información: [la entrega de acreditaciones, en la web del Ministerio](https://www.ciencia.gob.es/Noticias/2026/julio/Morant-entrega-acreditaciones-Severo-Ochoa-Mar-a-Maeztu-2025.html).

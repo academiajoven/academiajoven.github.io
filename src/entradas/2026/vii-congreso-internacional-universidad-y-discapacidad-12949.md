@@ -21,3 +21,5 @@ El objetivo general del congreso fue analizar, debatir y aportar conocimiento so
 Laura Laguna, participó en la mesa “Investigación inclusiva, para y con las personas”, moderada por Carmen Lafuente, y con la participación de Anabel Moriña, Mercedes Serrato y Pedro Almaia.
 
 ![Imagen de VII CONGRESO INTERNACIONAL UNIVERSIDAD Y DISCAPACIDAD](/wp-content/uploads/2026/01/Imagen10r.png)
+
+Más información: [la crónica del congreso en la revista de la ONCE](https://www.once.es/dejanos-ayudarte/la-discapacidad-visual/revista-red-visual/numeros-publicados-red-visual/2026-red-visual-87/vii-congreso-internacional-universidad-y-discapacidad-tendencias-y-desafios-para-una-universidad-inclusiva-la-educacion-superior-un-pasaporte-a-la-ciudadania-plena).

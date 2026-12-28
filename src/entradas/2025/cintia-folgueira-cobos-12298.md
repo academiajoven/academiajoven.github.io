@@ -1,4 +1,8 @@
 ---
+centro: 'CIMUS, Universidade de Santiago de Compostela'
+ciudad: 'Santiago de Compostela'
+temas: 'obesidad; diabetes; metabolismo'
+campos: 'salud alimentos'
 area: vida
 title: Cintia Folgueira Cobos
 date: 2025-07-16T18:30:00.000Z

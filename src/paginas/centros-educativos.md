@@ -13,7 +13,7 @@ Es una iniciativa en constante crecimiento, se irán incluyendo más rincones ci
 
 Si quieres más información, puedes contactarnos en nuestro correo de información: info@academiajoven.es
 
-**[Dossier de rincones para descargar](/wp-content/uploads/2026/11/Dossier-Rincones-Cientificos_MVS_HQ.pdf)**
+**[Dossier de rincones para descargar](/wp-content/uploads/2026/11/Dossier-Rincones-Cientificos.pdf)** (PDF, 10 MB). También hay una [versión para imprenta](/wp-content/uploads/2026/11/Dossier-Rincones-Cientificos_MVS_HQ.pdf) (62 MB).
 
 ### Ciencias experimentales e ingeniería
 

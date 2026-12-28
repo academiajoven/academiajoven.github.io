@@ -1,4 +1,8 @@
 ---
+centro: 'Basque Center on Cognition, Brain and Language (BCBL)'
+ciudad: 'San Sebastián'
+temas: 'percepción; neurociencia computacional; neuroimagen'
+campos: 'cerebro ia'
 area: sociales
 title: Alejandro Tabas Díaz
 date: 2026-07-13T16:36:55.000Z

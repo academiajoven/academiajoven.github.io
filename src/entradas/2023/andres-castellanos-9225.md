@@ -1,4 +1,9 @@
 ---
+centro: 'Instituto de Ciencia de Materiales de Madrid, CSIC'
+ciudad: 'Madrid'
+temas: 'materiales 2D; nanodispositivos; optoelectrónica'
+campos: 'materiales'
+premio_nacional: true
 area: fisicas
 title: Andrés Castellanos Gómez
 date: 2023-07-28T14:00:00.000Z

@@ -1,4 +1,8 @@
 ---
+centro: 'Universitat Rovira i Virgili e ICIQ'
+ciudad: 'Tarragona'
+temas: 'fotosíntesis artificial; combustibles solares; catálisis'
+campos: 'clima materiales'
 area: fisicas
 title: Carla Casadevall Serrano
 date: 2026-07-13T16:35:26.000Z

@@ -1,4 +1,8 @@
 ---
+centro: 'Instituto Catalán de Nanociencia y Nanotecnología (ICN2)'
+ciudad: 'Barcelona'
+temas: 'electrocatálisis; combustibles verdes; energía renovable; nanomateriales'
+campos: 'clima materiales'
 area: fisicas
 title: María Escudero Escribano
 date: 2022-07-13T15:43:41.000Z

@@ -1,4 +1,8 @@
 ---
+centro: 'Instituto Aragonés de Ciencias de la Salud'
+ciudad: 'Zaragoza'
+temas: 'envejecimiento; células senescentes'
+campos: 'salud'
 area: vida
 title: Carlos Anerillas Aljama
 date: 2026-07-13T16:35:32.000Z

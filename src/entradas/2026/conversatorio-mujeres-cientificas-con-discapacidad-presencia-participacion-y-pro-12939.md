@@ -21,3 +21,5 @@ La académica de número, Laura Laguna, participó en el evento organizado por e
 La actividad científica e investigadora sigue presentando severos obstáculos para las mujeres, y cuando se añade el factor de la discapacidad, las barreras se multiplican. Por eso se planteó desde CERMI este conversatorio, en el que seis mujeres, cuatro científicas con discapacidad y dos expertas en derechos humanos y educación, iluminaron el asunto con sus testimonios nacidos de la experiencia.
 
 ![Imagen de CONVERSATORIO “MUJERES CIENTÍFICAS CON DISCAPACIDAD: PRESENCIA, PARTICIPACIÓN Y PROGRESO](/wp-content/uploads/2026/01/Imagen84.png)
+
+Más información: [la ficha del evento en Discapnet](https://discapnet.es/evento/mujeres-cientificas-con-discapacidad-presencia-participacion-y-progreso).

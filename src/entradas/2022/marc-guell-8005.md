@@ -1,4 +1,9 @@
 ---
+centro: 'Universitat Pompeu Fabra'
+ciudad: 'Barcelona'
+temas: 'biología sintética; edición genética CRISPR; terapia génica; microbioma de la piel'
+campos: 'salud'
+premio_nacional: true
 area: vida
 title: Marc Güell
 date: 2022-07-13T15:40:54.000Z

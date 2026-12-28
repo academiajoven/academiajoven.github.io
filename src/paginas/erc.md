@@ -5,6 +5,8 @@ permalink: /erc/
 
 En esta sección de nuestra página web puedes encontrar todos aquellos miembros de la Academia Joven de España perceptores de una ayuda de la European Research Council, y una serie de ponencias sobre las experiencias de algunos de ellos al solicitarlas.
 
+<!--resumen-erc-->
+
 ## Experiencias en vídeo
 
 <details class="tema"><summary>Initial general tips: myths, worries, fears<small>1 vídeo</small></summary>
@@ -78,7 +80,7 @@ En esta sección de nuestra página web puedes encontrar todos aquellos miembros
 5.  [Diana Roig Sanz:](/academicos/academicos-academicos/diana-roig/) StG \_ SH05: Cultures and Cultural Production
 6.  [Marta Sánchez de la Torre:](/academicos/academicos-academicos/marta-sanchez-de-la-torre/) StG \_ SH06: The Study of the Human Past
 7.  [Alejandro Tabas Díaz](/academicos/academicos-academicos/alejandro-tabas-diaz/): StG \_ SH04: The Human Mind and Its Complexity
-8.  [Carlos Tonero Dacasa](/academicos/academicos-academicos/carlos-tornero-dacasa/): CoG \_ SH06: The Study of the Human Past
+8.  [Carlos Tornero Dacasa](/academicos/academicos-academicos/carlos-tornero-dacasa/): CoG \_ SH06: The Study of the Human Past
 
 ### Physical Sciences and Engineering
 
@@ -109,7 +111,7 @@ En esta sección de nuestra página web puedes encontrar todos aquellos miembros
 
 1.  [Lino Camprubí](/academicos/academicos-correspondientes/lino-camprubi-bueno/)
 2.  [Andrés Castellanos Gómez](/academicos/academicos-academicos/andres-castellanos/)
-3.  [Rubén Dario Costa Riquelme](/academicos/academicos-correspondientes/ruben-dario-costa-riquelme/)
+3.  [Rubén Darío Costa Riquelme](/academicos/academicos-correspondientes/ruben-dario-costa-riquelme/)
 4.  [Toni Gabaldón](/academicos/academicos-correspondientes/toni-gabaldon/)
 5.  [Daniel García González](/academicos/academicos-academicos/daniel-garcia-gonzalez/)
 6.  [Rodrigo Ledesma Amaro](/academicos/academicos-academicos/rodrigo-ledesma-amaro/)
@@ -120,4 +122,4 @@ En esta sección de nuestra página web puedes encontrar todos aquellos miembros
 ### Synergy Grant
 
 1.  [Andrés Castellanos Gómez:](/academicos/academicos-academicos/andres-castellanos/) Physical Sciences and Engineering
-2.  [Ignacio Palomo:](/academicos/ignacio-palomo/) Life Sciencies
+2.  [Ignacio Palomo:](/academicos/ignacio-palomo/) Life Sciences

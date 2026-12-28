@@ -30,7 +30,7 @@ actividades: ["-13126.md", "-11930.md", "-10590.md", "-12087.md"]
 </ul>
 <p class="nota">El patrocinio es anual. Las cantidades no incluyen IVA.</p></section>
 
-<section><div class="titulo-fila"><h2>Actividades de la Academia</h2><a href="/agenda/">Ver la agenda</a></div>
+<section><div class="titulo-fila"><h2>Actividades de la Academia</h2><a href="/jornadas/">Todas las jornadas anuales</a></div>
 <ul class="rejilla carteles">{% for id in actividades %}{% for e in collections.entradas %}{% if id in e.inputPath and e.data.imagen %}<li><a href="{{ e | destino }}"><img src="{{ e.data.imagen }}" alt="" loading="lazy"><span class="t">{{ e.data.corto or e.data.title }}</span></a></li>{% endif %}{% endfor %}{% endfor %}</ul></section>
 
 <section class="patros"><h2>Quienes ya nos apoyan</h2>

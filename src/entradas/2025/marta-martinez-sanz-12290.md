@@ -1,4 +1,9 @@
 ---
+centro: 'Instituto de Investigación en Ciencias de la Alimentación (CIAL), CSIC-UAM'
+ciudad: 'Madrid'
+temas: 'estructura de los alimentos; digestión; envases; aprovechamiento de residuos'
+campos: 'alimentos'
+premio_nacional: true
 area: vida
 title: Marta Martínez Sanz
 date: 2025-07-16T18:30:00.000Z

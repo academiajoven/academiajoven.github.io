@@ -1,4 +1,8 @@
 ---
+centro: 'Centro Nacional de Investigaciones Oncológicas (CNIO)'
+ciudad: 'Madrid'
+temas: 'cáncer; inmunoterapia; sistema inmunitario'
+campos: 'cancer salud'
 area: vida
 title: María Casanova Acebes
 date: 2023-07-28T14:00:00.000Z

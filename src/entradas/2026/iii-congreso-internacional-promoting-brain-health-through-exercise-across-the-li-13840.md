@@ -21,3 +21,5 @@ La académica de número Irene Esteban-Cornejo, de la Universidad de Granada, pr
 La Academia Joven de España colaboró con el congreso y aportó las obras de arte que se entregaron como premios. Con esta colaboración, la Academia apoya la difusión de la investigación de excelencia que lideran sus miembros y el encuentro entre la comunidad científica nacional e internacional.
 
 ![Imagen de III CONGRESO INTERNACIONAL «PROMOTING BRAIN HEALTH THROUGH EXERCISE ACROSS THE LIFESPAN»](/wp-content/uploads/2026/11/Irene-Esteban_HUgQvIfWEAAqSVh.jpg)
+
+Más información: [el congreso en la web del grupo PROFITH](https://profith.ugr.es/eventos/11266/).

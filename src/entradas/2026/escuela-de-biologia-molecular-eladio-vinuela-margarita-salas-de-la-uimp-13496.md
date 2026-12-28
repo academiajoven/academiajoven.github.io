@@ -19,3 +19,5 @@ La académica de número de la Academia Joven de España, Ana Ortega Molina, par
 Durante su intervención, Ortega Molina hizo mención de la Academia Joven de España, lo que pone de manifiesto el compromiso de la institución con la formación de nuevas generaciones de investigadores y con la proyección pública de la ciencia española de excelencia.
 
 ![Imagen de ESCUELA DE BIOLOGÍA MOLECULAR «ELADIO VIÑUELA-MARGARITA SALAS» DE LA UIMP](/wp-content/uploads/2026/08/Ana-Ortega_1.jpeg)
+
+Más información: [el programa de la Escuela en la UIMP (PDF)](https://wapps001.uimp.es/uxxiconsultas/ficheros/7/74421669Y-.E.Biologia-.OK.pdf).
