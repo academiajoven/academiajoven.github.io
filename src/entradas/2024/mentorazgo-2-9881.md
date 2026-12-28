@@ -1,4 +1,5 @@
 ---
+fusionada: '/grupos-trabajo/#transferencia-emprendimiento-e-innovacion'
 title: 'Transferencia, emprendimiento e innovación'
 date: 2024-01-08T11:02:08.000Z
 categorias:

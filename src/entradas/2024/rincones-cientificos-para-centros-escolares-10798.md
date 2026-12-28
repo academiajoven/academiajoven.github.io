@@ -1,4 +1,5 @@
 ---
+fusionada: '/centros-educativos/'
 title: Rincones científicos para centros escolares
 date: 2024-07-04T13:35:47.000Z
 categorias:

@@ -2,6 +2,7 @@
 title: Premios de Investigación e Innovación del Gobierno de Castilla-La Mancha
 date: 2022-05-06T13:07:00.000Z
 categorias:
+  - pr22
   - sin-categoria
 imagen: /wp-content/uploads/2022/05/6-de-mayo.jpg
 extracto: >-

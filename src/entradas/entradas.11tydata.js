@@ -1,2 +1,3 @@
-// Las entradas con "enlace" apuntan a otro sitio y no generan página propia.
-export default { layout: 'pagina.njk', eleventyComputed: { permalink: d => (d.enlace ? false : d.permalink) } };
+// "enlace": la entrada apunta a otro sitio. "fusionada": su contenido se lee dentro de otra página.
+// En los dos casos no se genera página propia.
+export default { layout: 'pagina.njk', eleventyComputed: { permalink: d => (d.enlace || d.fusionada ? false : d.permalink) } };

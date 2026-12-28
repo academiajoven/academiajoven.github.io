@@ -1,4 +1,5 @@
 ---
+fusionada: '/grupos-trabajo/#asesoramiento-cientifico'
 title: Asesoramiento científico
 date: 2025-07-17T09:47:18.000Z
 categorias:

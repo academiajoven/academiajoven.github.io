@@ -7,24 +7,16 @@
     "/historia/"
    ],
    [
-    "Junta de gobierno",
-    "/junta-de-gobierno/"
+    "Gobierno y administración",
+    "/gobierno/"
    ],
    [
-    "Administración",
-    "/administracion/"
+    "Documentos",
+    "/documentos/"
    ],
    [
-    "Reglamentos y normativa",
-    "/reglamentos-y-normativa/"
-   ],
-   [
-    "Relaciones institucionales",
-    "/home/relaciones-institucionales/"
-   ],
-   [
-    "Anuarios",
-    "/anuario/"
+    "Relaciones y colaboraciones",
+    "/relaciones/"
    ]
   ]
  },
@@ -32,24 +24,8 @@
   "t": "Académicos",
   "h": [
    [
-    "Académicos de número",
+    "Directorio",
     "/academicos/"
-   ],
-   [
-    "Académicos correspondientes",
-    "/academicos-correspondientes/"
-   ],
-   [
-    "Académicos de honor",
-    "/academicos-de-honor/"
-   ],
-   [
-    "In memoriam",
-    "/academicos-de-honor-in-memoriam/"
-   ],
-   [
-    "Características",
-    "/caracteristicas-de-los-academicos-jovenes/"
    ],
    [
     "Tomas de posesión",
@@ -65,24 +41,16 @@
   "t": "Actividades",
   "h": [
    [
-    "Próximos eventos",
-    "/actividades/proximos-eventos/"
-   ],
-   [
-    "Eventos pasados",
-    "/actividades/eventos-pasados/"
+    "Agenda",
+    "/agenda/"
    ],
    [
     "Grupos de trabajo",
     "/grupos-trabajo/"
    ],
    [
-    "Visitas a centros educativos",
-    "/programas/programa-de-visitas-a-centros-educativos/"
-   ],
-   [
-    "Rincones científicos",
-    "/rincones-cientificos-2/"
+    "Para centros educativos",
+    "/centros-educativos/"
    ]
   ]
  },
@@ -94,24 +62,12 @@
     "/carrerainvestigadora/"
    ],
    [
-    "Nuestras ERC",
-    "/nuestrasercs/"
+    "Ayudas ERC",
+    "/erc/"
    ],
    [
-    "Experiencias ERC",
-    "/experiencias-erc/"
-   ],
-   [
-    "Programa de mentoraje",
-    "/programas/mentor-aje/programa-de-mentoraje/"
-   ],
-   [
-    "Buzón: la Academia responde",
-    "/programas/mentor-aje/buzon-de-la-academia-joven-de-espana/"
-   ],
-   [
-    "Informes",
-    "/informes/"
+    "Mentoraje y Buzón",
+    "/mentoraje/"
    ]
   ]
  },
@@ -123,24 +79,8 @@
     "/noticias/"
    ],
    [
-    "Premios y reconocimientos",
-    "/premios-y-reconocimientos/"
-   ],
-   [
-    "Representación institucional",
-    "/representacion-institucional/"
-   ],
-   [
     "Yo Académica",
     "/actividades/yo-academica/"
-   ],
-   [
-    "Divulgación",
-    "/divulgacion/"
-   ],
-   [
-    "Archivo",
-    "/archivo/"
    ]
   ]
  }

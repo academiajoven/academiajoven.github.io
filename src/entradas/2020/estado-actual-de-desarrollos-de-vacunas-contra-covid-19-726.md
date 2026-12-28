@@ -1,4 +1,5 @@
 ---
+fusionada: '/documentos/#estado-actual-de-desarrollos-de-vacunas-contra-covid-19'
 title: Estado actual de desarrollos de vacunas contra COVID-19
 date: 2020-05-11T00:11:49.000Z
 categorias:

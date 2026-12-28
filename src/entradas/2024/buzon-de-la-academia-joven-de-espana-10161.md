@@ -1,4 +1,5 @@
 ---
+fusionada: '/mentoraje/#buzon'
 title: 'Buzón: «La Academia Joven responde»'
 date: 2024-03-22T20:00:58.000Z
 categorias:

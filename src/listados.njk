@@ -16,13 +16,19 @@ eleventyComputed:
   <h1>{{ l.titulo }}</h1>
   {% if intros[l.url] %}<div class="texto intro">{{ intros[l.url] | cierre("2027-02-28") | markdown | safe }}</div>{% endif %}
   {% set gs = collections.entradas | grupos(l) %}
-  {% if l.porAnio or l.anio %}<nav class="anios" aria-label="Noticias por año"><a href="/noticias/"{% if l.porAnio %} aria-current="page"{% endif %}>Últimas</a>{% for y in collections.entradas | anios %}<a href="/noticias/{{ y }}/"{% if l.anio == y %} aria-current="page"{% endif %}>{{ y }}</a>{% endfor %}</nav>
-  {% elif gs.length > 1 %}<nav class="anios" aria-label="Años">{% for g in gs %}<a href="#g{{ g.titulo }}">{{ g.titulo }}</a>{% endfor %}</nav>{% endif %}
-  {% if l.estilo == "personas" and gs.length and gs[0].entradas.length > 12 %}<div class="filtros"><label class="filtro">Buscar por nombre <input type="search" id="filtro"></label>{% if gs[0].entradas[0].data.area %}<label class="filtro">Área <select id="area"><option value="">Todas</option><option value="vida">Ciencias de la vida</option><option value="fisicas">Ciencias físicas e ingeniería</option><option value="sociales">Ciencias sociales y humanidades</option></select></label>{% endif %}</div><p id="sin-resultados" hidden>No hay nadie en esta lista con esos criterios.</p>{% endif %}
-  {% for g in gs %}
-    {% if g.titulo and gs.length > 1 %}<h2 id="g{{ g.titulo }}">{{ g.titulo }}</h2>{% endif %}
-    <ul{% if l.estilo == "tarjetas" %} data-tandas{% endif %} class="rejilla {{ l.estilo }}{% if l.url == '/actividades/proximos-eventos/' or l.url == '/actividades/eventos-pasados/' %} carteles{% endif %}">{% for e in g.entradas %}{{ tarjeta(e, l.estilo) }}{% endfor %}</ul>
-  {% else %}<p>Ahora mismo no hay nada publicado en este apartado.</p>{% endfor %}
+  {% if l.tipo %}
+  <nav class="tipos" aria-label="Tipo de noticia">{% for t in [["todas","Todas","/noticias/"],["medios","En los medios","/noticias/en-los-medios/"],["premios","Premios","/premios-y-reconocimientos/"],["representacion","Representación","/representacion-institucional/"],["divulgacion","Divulgación","/divulgacion/"]] %}<a href="{{ t[2] }}"{% if l.tipo == t[0] %} aria-current="{{ "true" if l.anio else "page" }}"{% endif %}>{{ t[1] }}</a>{% endfor %}</nav>
+  {% endif %}
+  {% if l.tipo == "todas" %}<nav class="anios" aria-label="Noticias por año"><a href="/noticias/"{% if l.ultimas %} aria-current="page"{% endif %}>Últimas</a>{% for y in collections.entradas | anios %}<a href="/noticias/{{ y }}/"{% if l.anio == y %} aria-current="page"{% endif %}>{{ y }}</a>{% endfor %}</nav>
+  {% elif gs.length > 1 and not l.directorio and not l.agenda %}<nav class="anios" aria-label="En esta página">{% for g in gs %}<a href="#{{ g.titulo | slug_es if l.grupos else "g" + g.titulo }}">{{ g.titulo }}</a>{% endfor %}</nav>{% endif %}
+  {% if l.directorio %}<div class="filtros"><label class="filtro">Buscar por nombre <input type="search" id="filtro"></label><label class="filtro">Tipo <select id="tipo"><option value="">Todos</option>{% for g in gs %}<option value="{{ g.titulo | slug_es }}">{{ g.titulo }} ({{ g.entradas.length }})</option>{% endfor %}</select></label><label class="filtro">Área <select id="area"><option value="">Todas</option><option value="vida">Ciencias de la vida</option><option value="fisicas">Ciencias físicas e ingeniería</option><option value="sociales">Ciencias sociales y humanidades</option></select></label></div><p id="sin-resultados" hidden>No hay nadie en el directorio con esos criterios.</p>
+  {% elif l.estilo == "personas" %}<div class="filtros"><label class="filtro">Buscar por nombre <input type="search" id="filtro"></label></div><p id="sin-resultados" hidden>No hay nadie con ese nombre.</p>{% endif %}
+  {% for g in gs %}{% if l.agenda and not loop.first %}{% if loop.index == 2 %}<h2 id="pasados">Eventos pasados</h2>{% endif %}<section class="grupo"><details class="tema" id="g{{ g.titulo }}"><summary>Eventos {{ "anteriores a 2021" if g.titulo == "Anteriores" else "de " + g.titulo }}<small>{{ g.entradas.length }} eventos</small></summary><ul class="rejilla carteles">{% for e in g.entradas %}{{ tarjeta(e, l.estilo) }}{% endfor %}</ul></details>
+  {% else %}<section class="grupo"{% if l.directorio %} data-tipo="{{ g.titulo | slug_es }}"{% endif %}>
+    {% if g.titulo and gs.length > 1 %}<h2 id="{% if l.agenda %}proximos{% elif l.grupos %}{{ g.titulo | slug_es }}{% else %}g{{ g.titulo }}{% endif %}">{{ g.titulo }}</h2>{% endif %}
+    {% if g.entradas.length %}<ul{% if l.estilo == "tarjetas" %} data-tandas{% endif %} class="rejilla {{ l.estilo }}{% if l.agenda %} carteles{% endif %}">{% for e in g.entradas %}{{ tarjeta(e, l.estilo) }}{% endfor %}</ul>{% else %}<p>Ahora mismo no hay eventos anunciados.</p>{% endif %}
+  {% endif %}
+  </section>{% else %}<p>Ahora mismo no hay nada publicado en este apartado.</p>{% endfor %}
 </div>
 {% include "lateral.njk" %}
 </div>

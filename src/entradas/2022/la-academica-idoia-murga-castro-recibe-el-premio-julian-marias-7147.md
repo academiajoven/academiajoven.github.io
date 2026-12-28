@@ -2,6 +2,7 @@
 title: La académica Idoia Murga Castro recibe el premio «Julián Marías»
 date: 2022-02-08T18:03:46.000Z
 categorias:
+  - pr22
   - sin-categoria
 imagen: /wp-content/uploads/2022/02/IdoiaMurgaIH-CSIC3.jpg
 extracto: >-

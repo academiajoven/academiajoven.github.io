@@ -2,6 +2,10 @@ import fs from 'node:fs';
 import MarkdownIt from 'markdown-it';
 export default function (cfg) {
   const md = new MarkdownIt({ html: true, linkify: false }).disable('code');
+  // Los títulos llevan un identificador para poder enlazarlos
+  const slug = t => t.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
+  md.core.ruler.push('ids', st => { const v = new Set(); st.tokens.forEach((t, i) => { if (t.type !== 'heading_open') return; const id = slug((st.tokens[i + 1].children || []).filter(c => c.type === 'text').map(c => c.content).join('')); if (id && !v.has(id)) { v.add(id); t.attrSet('id', id); } }); });
+  cfg.addFilter('slug_es', slug);
   cfg.setLibrary('md', md);
   cfg.addFilter('markdown', s => md.render(s || ''));
   cfg.addPassthroughCopy({ 'src/css': 'css', 'src/js': 'js', 'src/wp-content': 'wp-content', 'node_modules/@fontsource/open-sans/files/open-sans-latin-{400,600,700}-normal.woff2': 'fuentes', 'node_modules/@fontsource/jost/files/jost-latin-{500,600}-normal.woff2': 'fuentes', 'src/marca': 'marca' });
@@ -23,31 +27,78 @@ export default function (cfg) {
   const SIN_FECHA = ['academicos', 'junta-de-gobierno', 'administracion', 'yo-academica', 'grupos-trabajo', 'programas', 'proximos'];
   cfg.addFilter('conFecha', cs => !(cs || []).some(c => SIN_FECHA.some(s => c.startsWith(s))));
   cfg.addFilter('iso', d => new Date(d).toISOString().slice(0, 10));
-  cfg.addFilter('destino', e => e.data.enlace || e.url);
+  cfg.addFilter('destino', e => e.data.enlace || e.data.fusionada || e.url);
   const hoy = new Date().toISOString().slice(0, 10), LIMITE = 24;
   const cats = e => e.data.categorias || [];
   const vencido = e => e.data.evento && e.data.evento < hoy;
   const porAnio = x => { const m = new Map(); x.forEach(e => { const y = e.date.getUTCFullYear(); m.set(y, [...(m.get(y) || []), e]); }); return m; };
+  const TIPOS = {
+    medios: /^noticias$/, premios: /^pr\d\d$/, representacion: /^(representacion-institucional|ri\d{4})$/,
+    divulgacion: /^(fundacion-muy-interesante|radio-uned|el-pais-con-tu-futuro)$/
+  };
+  TIPOS.todas = { test: c => ['medios', 'premios', 'representacion', 'divulgacion'].some(t => TIPOS[t].test(c)) };
+  const deTipo = (es, t) => es.filter(e => cats(e).some(c => TIPOS[t].test(c)));
+  const recientes = (a, b) => b.date - a.date;
+  // La misma publicación dada de alta en dos secciones sale una sola vez en "Todas"
+  const sinRepetir = es => { const v = new Set(); return es.filter(e => { const k = e.data.title + '|' + (e.data.enlace || e.url); return v.has(k) ? false : v.add(k); }); };
   cfg.addFilter('grupos', (entradas, l) => {
-    if (l.agenda) { // próximos: solo los que no han pasado, por orden de celebración
-      const x = entradas.filter(e => cats(e).includes('proximos') && !vencido(e)).sort((a, b) => (a.data.evento || '9').localeCompare(b.data.evento || '9'));
-      return x.length ? [{ entradas: x }] : [];
+    if (l.agenda) {
+      const prox = entradas.filter(e => cats(e).includes('proximos') && !vencido(e)).sort((a, b) => (a.data.evento || '9').localeCompare(b.data.evento || '9'));
+      const anios = new Map();
+      entradas.forEach(e => {
+        const c = vencido(e) ? 'eventos-' + e.data.evento.slice(0, 4) : cats(e).find(x => /^eventos-(\d{4}|anteriores)$/.test(x));
+        if (c && !prox.includes(e)) anios.set(c, [...(anios.get(c) || []), e]);
+      });
+      const pasados = [...anios].sort(([a], [b]) => (a === 'eventos-anteriores' ? 1 : b === 'eventos-anteriores' ? -1 : b.localeCompare(a)))
+        .map(([c, x]) => ({ titulo: c === 'eventos-anteriores' ? 'Anteriores' : c.slice(8), entradas: x.sort((a, b) => new Date(b.data.evento || b.date) - new Date(a.data.evento || a.date)) }));
+      return [{ titulo: 'Próximos eventos', entradas: prox }, ...pasados];
     }
-    return l.grupos.flatMap(g => {
-      let x = entradas.filter(e => cats(e).some(c => g.cats.includes(c)) || (vencido(e) && g.cats.includes('eventos-' + e.data.evento.slice(0, 4))));
-      x.sort(l.orden === 'nombre' ? (a, b) => a.data.title.localeCompare(b.data.title, 'es') : l.orden === 'fecha_asc' ? (a, b) => a.date - b.date : (a, b) => b.date - a.date);
-      if (l.anio) x = porAnio(x).get(l.anio) || [];
-      else if (l.porAnio) x = x.slice(0, LIMITE);
-      return [{ titulo: g.titulo, entradas: x }];
+    if (l.tipo && !l.grupos) {
+      const x = deTipo(entradas, l.tipo).sort(recientes);
+      if (l.anio) return [{ entradas: sinRepetir(porAnio(x).get(l.anio) || []) }];
+      if (l.ultimas) return [{ entradas: sinRepetir(x).slice(0, LIMITE) }];
+      const anio = e => { for (const c of cats(e)) { const m = c.match(/^(?:pr|ri)(\d{2,4})$/); if (m) return m[1].length === 2 ? '20' + m[1] : m[1]; if (c === 'representacion-institucional') return '2025'; } return String(e.date.getUTCFullYear()); };
+      const m = new Map(); x.forEach(e => m.set(anio(e), [...(m.get(anio(e)) || []), e]));
+      return [...m].sort(([a], [b]) => b - a).map(([titulo, entradas]) => ({ titulo, entradas }));
+    }
+    return l.grupos.map(g => {
+      const x = entradas.filter(e => cats(e).some(c => g.cats.includes(c)));
+      x.sort(l.orden === 'nombre' ? (a, b) => a.data.title.localeCompare(b.data.title, 'es') : recientes);
+      return { titulo: g.titulo, entradas: x };
     }).filter(g => g.entradas.length);
   });
-  cfg.addFilter('anios', es => [...porAnio(es.filter(e => cats(e).includes('noticias'))).keys()].sort((a, b) => b - a));
+  cfg.addFilter('anios', es => [...porAnio(deTipo(es, 'todas')).keys()].sort((a, b) => b - a));
+  // Páginas compuestas: <!--lista cats="..." estilo="..." orden="..."--> y <!--entrada ID-->
+  cfg.addFilter('partes', html => html.split(/(<!--(?:lista|entrada) [^>]*-->)/).map(h => {
+    let m = h.match(/^<!--entrada (\d+)-->$/); if (m) return { entrada: m[1] };
+    m = h.match(/^<!--lista (.*)-->$/); if (m) return { lista: Object.fromEntries([...m[1].matchAll(/(\w+)="([^"]*)"/g)].map(x => [x[1], x[2]])) };
+    return { html: h };
+  }));
+  cfg.addFilter('seleccion', (es, l) => { const c = l.cats.split(','); return es.filter(e => cats(e).some(x => c.includes(x))).sort(l.orden === 'fecha_asc' ? (a, b) => a.date - b.date : recientes); });
+  cfg.addFilter('cuerpoDe', (es, id) => { const e = es.find(x => x.inputPath.endsWith(`-${id}.md`)); if (!e) throw new Error('No existe la entrada ' + id); 
+    // La portada de la entrada se añade si no está ya dentro del texto
+    const base = u => u.split('/').pop().replace(/\.\w+$/, '').replace(/-\d+x\d+$|-\d$|-scaled$/g, '').toLowerCase();
+    const i = e.data.imagen, ya = !i || [...e.rawInput.matchAll(/\]\((\/wp-content[^)]+)\)/g)].some(m => base(m[1]) === base(i));
+    return (ya ? '' : `<img src="${i}" alt="" loading="lazy">`) + md.render(e.rawInput);
+  });
+  cfg.addFilter('seccionDe', (cs, url, archivo, evento) => {
+    const c = cs || [], hay = r => c.some(x => r.test(x));
+    if (archivo) return '';
+    if (hay(/^academicos-/)) return '/academicos/';
+    if (hay(/^(junta-de-gobierno|administracion)$/)) return '/gobierno/';
+    if (hay(/^yo-academica$/)) return '/actividades/yo-academica/';
+    if (hay(/^tomas-de-posesion$/)) return '/tomas-de-posesion/';
+    if (evento || hay(/^(eventos-|proximos)/)) return '/agenda/';
+    if (hay(/^(cc-|ciencias-)/)) return '/centros-educativos/';
+    if (c.some(x => TIPOS.todas.test(x))) return '/noticias/';
+    return url;
+  });
   cfg.addFilter('futuro', e => !!e.data.evento && e.data.evento >= hoy);
   cfg.addFilter('pendiente', d => !!d && d >= hoy);
   cfg.addFilter('cierre', (t, d) => (d >= hoy ? t : t.replace('Convocatoria 2027, abierta', 'Convocatoria 2027, cerrada').replace('se reciben **hasta', 'se recibieron **hasta').replace(', y ese plazo no se ampliará', '').replace('Las solicitudes se envían a', 'Las solicitudes se enviaban a')));
   cfg.addFilter('seccion', (menu, url) => menu.find(m => m.h && m.h.some(h => h[1] === url)));
   cfg.addFilter('es', (cs, c) => (cs || []).some(x => x.startsWith(c)));
-  cfg.addFilter('acordeon', html => html.replace(/<h2>([\s\S]*?)<\/h2>([\s\S]*?)(?=<h2>|$)/g, (_, t, c) => {
+  cfg.addFilter('acordeon', html => html.replace(/<h2[^>]*>([\s\S]*?)<\/h2>([\s\S]*?)(?=<h2|$)/g, (_, t, c) => {
     const n = (c.match(/<iframe/g) || []).length;
     return `<details class="tema"><summary>${t}${n ? `<small>${n} ${n === 1 ? 'vídeo' : 'vídeos'}</small>` : ''}</summary><div class="videos">${c}</div></details>`;
   }));

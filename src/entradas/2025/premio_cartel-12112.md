@@ -4,6 +4,7 @@ title: >-
   LA ACADEMIA JOVEN DE ESPAÑA
 date: 2025-05-29T11:44:59.000Z
 categorias:
+  - noticias
   - sin-categoria
 extracto: >-
   “En Junta de Gobierno de la Academia Joven de España, celebrada el lunes 26 de

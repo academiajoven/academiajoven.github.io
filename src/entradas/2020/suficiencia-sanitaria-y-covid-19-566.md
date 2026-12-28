@@ -1,4 +1,5 @@
 ---
+fusionada: '/documentos/#suficiencia-sanitaria-y-covid-19'
 title: Suficiencia Sanitaria y COVID-19
 date: 2020-03-30T20:33:36.000Z
 categorias:

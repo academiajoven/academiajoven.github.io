@@ -20,17 +20,19 @@ if (lista) {
   });
 }
 
-const filtro = document.getElementById('filtro'), area = document.getElementById('area');
+const filtro = document.getElementById('filtro'), area = document.getElementById('area'), tipo = document.getElementById('tipo');
 if (filtro) {
   const plano = s => s.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase();
   const fichas = [...document.querySelectorAll('.rejilla li')];
   const filtrar = () => {
     const q = plano(filtro.value.trim());
     fichas.forEach(f => { f.hidden = !plano(f.dataset.nombre).includes(q) || !!(area && area.value && f.dataset.area !== area.value); });
+    document.querySelectorAll('.grupo').forEach(g => { if (tipo && tipo.value && g.dataset.tipo !== tipo.value) g.querySelectorAll('li').forEach(f => { f.hidden = true; }); g.hidden = !g.querySelector('li:not([hidden])'); });
     document.getElementById('sin-resultados').hidden = fichas.some(f => !f.hidden);
   };
   filtro.addEventListener('input', filtrar);
   if (area) area.addEventListener('change', filtrar);
+  if (tipo) tipo.addEventListener('change', filtrar);
 }
 
 // Listas largas: se muestran de 24 en 24
@@ -48,3 +50,7 @@ document.querySelectorAll('[data-tandas]').forEach(ul => {
   b.addEventListener('click', () => { const primero = n; n += TANDA; pintar(); li[primero].querySelector('a').focus(); });
   ul.after(b); pintar();
 });
+
+// Abre el desplegable al que apunta la dirección
+const abrir = () => { const d = location.hash && document.getElementById(decodeURIComponent(location.hash.slice(1))); if (d && d.tagName === 'DETAILS') { d.open = true; d.scrollIntoView(); } };
+addEventListener('hashchange', abrir); abrir();

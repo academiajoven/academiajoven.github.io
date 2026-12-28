@@ -10,7 +10,7 @@ nodos: [[205, 205, 64], [430, 140, 54], [105, 400, 52], [340, 395, 68], [545, 33
 </section>
 {% set proximo = collections.agenda[0] %}
 {% if proximo %}<section class="agenda-portada"><div class="ancho">
-  <div class="titulo-fila"><h2>Agenda</h2><a href="/actividades/proximos-eventos/">Todos los próximos eventos</a></div>
+  <div class="titulo-fila"><h2>Agenda</h2><a href="/agenda/">Todos los próximos eventos</a></div>
   <div class="agenda-cuerpo">
     <div><a class="proximo" href="{{ proximo.url }}"><img src="{{ proximo.data.imagen }}" alt=""><span class="proximo-datos"><time datetime="{{ proximo.data.evento }}"><b>{{ proximo.data.evento | dia }}</b> de {{ proximo.data.evento | mes }}</time><span class="t">{{ proximo.data.title }}</span><span class="s">{{ proximo.data.lugar }}</span></span></a>{% if proximo.data.inscripcion %}<a class="boton" href="{{ proximo.data.inscripcion }}">Inscribirse</a>{% endif %}</div>
     <ol class="agenda">{% for e in collections.agenda %}{% if loop.index > 1 and loop.index <= 5 %}<li><a href="{{ e.url }}"><time datetime="{{ e.data.evento }}">{{ e.data.evento | dia }} de {{ e.data.evento | mes }}</time><span class="t">{{ e.data.title }}</span><span class="s">{{ e.data.lugar }}</span></a>{% if e.data.inscripcion %}<a class="inscribirse" href="{{ e.data.inscripcion }}">Inscribirse<span class="oculto"> en {{ e.data.title }}</span></a>{% endif %}</li>{% endif %}{% endfor %}</ol>
@@ -32,9 +32,9 @@ nodos: [[205, 205, 64], [430, 140, 54], [105, 400, 52], [340, 395, 68], [545, 33
 <div class="ancho">
   <section class="bloque"><h2>Qué puedes encontrar aquí</h2>
   <dl class="publicos">
-    <dt>Si investigas</dt><dd><a href="/carrerainvestigadora/">Curso de carrera investigadora</a><a href="/nuestrasercs/">Ayudas ERC</a><a href="/programas/mentor-aje/programa-de-mentoraje/">Mentoraje</a><a href="/programas/mentor-aje/buzon-de-la-academia-joven-de-espana/">Pregunta a la Academia</a></dd>
-    <dt>Si das clase</dt><dd><a href="/rincones-cientificos-2/">Rincones científicos</a><a href="/programas/programa-de-visitas-a-centros-educativos/">Visitas a centros educativos</a></dd>
-    <dt>Si representas a una entidad</dt><dd><a href="/colabora/">Patrocina la Academia</a><a href="/informes/">Informes</a><a href="/anuario/">Anuarios</a></dd>
+    <dt>Si investigas</dt><dd><a href="/carrerainvestigadora/">Curso de carrera investigadora</a><a href="/erc/">Ayudas ERC</a><a href="/mentoraje/">Mentoraje</a><a href="/mentoraje/#buzon">Pregunta a la Academia</a></dd>
+    <dt>Si das clase</dt><dd><a href="/centros-educativos/">Rincones científicos</a><a href="/centros-educativos/#visitas-a-centros-educativos">Visitas a centros educativos</a></dd>
+    <dt>Si representas a una entidad</dt><dd><a href="/colabora/">Patrocina la Academia</a><a href="/documentos/#informes">Informes</a><a href="/documentos/#anuarios">Anuarios</a></dd>
   </dl></section>
   <section class="bloque"><h2>Con quién trabajamos</h2>
   <p>Estamos asociados al Instituto de España y pertenecemos a ALLEA, al ISC y al IAP.</p>

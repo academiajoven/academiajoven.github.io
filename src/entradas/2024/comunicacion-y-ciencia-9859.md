@@ -1,4 +1,5 @@
 ---
+fusionada: '/grupos-trabajo/#comunicacion-y-ciencia'
 title: Comunicación y ciencia
 date: 2024-01-08T10:47:42.000Z
 categorias:

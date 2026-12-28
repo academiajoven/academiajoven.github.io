@@ -1,4 +1,5 @@
 ---
+fusionada: '/centros-educativos/#visitas-a-centros-educativos'
 title: Programa de visitas a centros educativos
 date: 2024-04-11T11:02:29.000Z
 categorias:

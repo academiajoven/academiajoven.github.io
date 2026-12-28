@@ -41,4 +41,4 @@ Para patrocinar una actividad o proponer una colaboración, escribe a [info@acad
 
 ## Otras colaboraciones
 
-Consulta las [entidades con las que colaboramos](/colabora-con-la-ajde/nuestras-colaboraciones/) y nuestras [relaciones institucionales](/home/relaciones-institucionales/).
+Consulta las [entidades con las que colaboramos](/relaciones/) y nuestras [relaciones institucionales](/relaciones/#convenios-firmados).

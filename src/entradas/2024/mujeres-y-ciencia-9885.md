@@ -1,4 +1,5 @@
 ---
+fusionada: '/grupos-trabajo/#mujeres-y-ciencia'
 title: Mujeres y ciencia
 date: 2024-01-08T11:08:13.000Z
 categorias:

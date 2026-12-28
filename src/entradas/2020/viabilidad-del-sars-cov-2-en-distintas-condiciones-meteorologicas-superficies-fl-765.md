@@ -1,4 +1,5 @@
 ---
+fusionada: '/documentos/#viabilidad-del-sars-cov-2-en-distintas-condiciones-meteorologicas-superficies-fluidos-y-transmision-entre-animales'
 title: >-
   Viabilidad del SARS-CoV-2 en distintas condiciones meteorológicas,
   superficies, fluidos y transmisión entre animales

@@ -2,7 +2,7 @@
 
 Web estática hecha con Eleventy y alojada en GitHub Pages. Cada cambio en `main` se publica solo.
 
-Las noticias, eventos y fichas están en `src/entradas`, las páginas en `src/paginas`, el menú en `src/_data/menu.json` y los listados en `src/_data/listados.json`.
+Las noticias, eventos y fichas están en `src/entradas`, las páginas en `src/paginas`, el menú en `src/_data/menu.json` y los listados en `src/_data/listados.mjs`.
 
 Para añadir una noticia crea un archivo en `src/entradas/2026/`:
 
@@ -17,6 +17,10 @@ enlace: https://periodico.es/articulo
 ```
 
 Con `enlace`, la tarjeta lleva a ese sitio. Sin `enlace`, escribe el texto debajo y añade `permalink: /noticias/mi-noticia/`.
+
+Categorías que deciden dónde sale cada entrada: `noticias` (en los medios), `pr27` (premios de 2027), `ri2027` (representación institucional), `fundacion-muy-interesante`, `radio-uned`, `eventos-2027`, `proximos`, `yo-academica`, `academicos-academicos`, `academicos-correspondientes`, `academicos-honor`. Los años nuevos aparecen solos. Para una entrada del año siguiente, usa la carpeta y la categoría de ese año.
+
+Una entrada con `fusionada: /pagina/#apartado` se lee dentro de esa página y su dirección redirige allí. En las páginas, `<!--entrada 1234-->` inserta el texto de una entrada y `<!--lista cats="..." estilo="personas"-->` un listado.
 
 Campos opcionales: `corto` es el titular breve que se ve en las tarjetas (el completo sigue en `title`). En los eventos, `evento` es la fecha (`2027-03-17`), `lugar` el sitio e `inscripcion` el enlace al formulario. En las fichas de académicos, `area` puede ser `vida`, `fisicas` o `sociales`.
 

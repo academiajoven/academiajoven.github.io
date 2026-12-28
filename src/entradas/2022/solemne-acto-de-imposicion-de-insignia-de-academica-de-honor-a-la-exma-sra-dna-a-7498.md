@@ -5,6 +5,7 @@ title: >-
   Académico de Número al Prof. Dr. Antonio Verdejo García
 date: 2022-05-23T15:09:21.000Z
 categorias:
+  - noticias
   - sin-categoria
 imagen: /wp-content/uploads/2022/05/IMG_0761-scaled.jpg
 extracto: >-
